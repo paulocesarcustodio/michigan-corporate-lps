@@ -22,6 +22,10 @@ export function applicationImports(ts, entries, cwd) {
     const source = fs.readFileSync(full, 'utf8');
 
     function follow(spec, names = ['*']) {
+      if (spec.startsWith(packageName + '/')) {
+        const item = core[spec.slice(packageName.length + 1)];
+        if (item && !names.includes('*') && !names.includes(item[1])) return;
+      }
       if (spec === packageName) {
         for (const name of names) {
           if (sharedNames.has(name)) imports.add(packageName + '/' + sharedNames.get(name));

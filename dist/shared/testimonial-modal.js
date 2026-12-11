@@ -3,18 +3,11 @@ import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-run
 // Adapted from SmoothUI VideoModal (Eduardo Calvo, MIT).
 // Source, license and integration notes: public/assets/vendor/testimonial-modal-reference.md.
 import { AnimatePresence, motion, useIsPresent } from 'motion/react';
-import { useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-const reducedQuery = '(prefers-reduced-motion: reduce)';
-const subscribeReduced = callback => {
-    const query = window.matchMedia(reducedQuery);
-    query.addEventListener('change', callback);
-    return () => query.removeEventListener('change', callback);
-};
-const getReduced = () => window.matchMedia(reducedQuery).matches;
-const serverReduced = () => true;
+import { campaignEase, useCampaignReducedMotion } from './campaign-motion.js';
 const focusableSelector = 'button:not(:disabled), a[href], video[controls], [tabindex="0"]';
-const morphTransition = { duration: .5, ease: [.22, 1, .36, 1] };
+const morphTransition = { duration: .5, ease: campaignEase };
 function ModalPanel({ item, onClose, reduced }) {
     const layerRef = useRef(null);
     const panelRef = useRef(null);
@@ -238,7 +231,7 @@ function ModalPanel({ item, onClose, reduced }) {
 }
 export default function VideoTestimonialModal({ item, onClose }) {
     const [mounted, setMounted] = useState(false);
-    const reduced = useSyncExternalStore(subscribeReduced, getReduced, serverReduced);
+    const reduced = useCampaignReducedMotion();
     useEffect(() => setMounted(true), []);
     if (!mounted)
         return null;

@@ -63,3 +63,14 @@ export function VideoTestimonials<T extends Testimonial>(props: {
   description?: ReactNode;
 }): ReactElement;
 export function VideoTestimonialModal(props: { item: Testimonial | null; onClose: () => void }): ReactElement | null;
+export { ThreeCsDiagram, threeCsChoices } from './three-cs.js';
+export type { ThreeCsChoice } from './three-cs.js';
+export { useLenis } from 'lenis/react';
+export function SmoothScroll(props: { children: ReactNode }): ReactElement;
+export function StageTransition(props: {
+  stageKey: string | number;
+  direction?: 'forward' | 'back';
+  onEnter?: (panel: HTMLDivElement) => void;
+  children: ReactNode;
+}): ReactElement;
+export function SectionReveal(props: { children: ReactNode; className?: string; delay?: number }): ReactElement;

@@ -7,6 +7,7 @@ import { spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { applicationImports } from '../scripts/imports.mjs';
 import { root,packageName } from '../scripts/catalog.mjs';
+import { threeCsChoices } from '../src/three-cs-choices.js';
 
 const ts = createRequire(import.meta.url)('typescript');
 function app(t) {
@@ -85,6 +86,49 @@ test('native 3Cs composes reproducibly, resolves images and protects local edits
   fs.appendFileSync(target,'<!-- local change -->');
   assert.match(run(dir,'compose',id).stderr,/Conflito/);
   assert.ok(fs.readFileSync(target,'utf8').endsWith('<!-- local change -->'));
+});
+
+test('Lenis verification requires its provider and a direct or profile stylesheet',t=>{
+  const {dir,write}=app(t);
+  write('package.json','{"private":true}');
+  for(const dep of ['react','react-dom'])write('node_modules/'+dep+'/package.json','{"version":"19.2.6"}');
+  fs.mkdirSync(path.join(dir,'node_modules/@michigan'),{recursive:true});
+  fs.symlinkSync(root,path.join(dir,'node_modules/@michigan/corporate-lps'),'dir');
+  write('corporate-lps.config.json',JSON.stringify({pages:[{entries:['page.jsx'],items:['smooth-scroll']}]}));
+  const provider=`import { SmoothScroll } from '@michigan/corporate-lps/smooth-scroll'; export default function Page(){return <SmoothScroll>Teste</SmoothScroll>}`;
+  write('page.jsx',`import '@michigan/corporate-lps/professor.css'; import { useLenis } from '@michigan/corporate-lps/smooth-scroll'; export default function Page(){useLenis(); return null;}`);
+  assert.match(run(dir,'check').stderr,/não importa a peça canônica/);
+  write('page.jsx',provider);
+  assert.match(run(dir,'check').stderr,/CSS canônico ausente: lenis/);
+  for(const css of ['lenis/dist/lenis.css','@michigan/corporate-lps/professor.css']){
+    write('page.jsx',`import '${css}';`+provider);
+    const resultado=run(dir,'check');
+    assert.equal(resultado.status,0,resultado.stderr);
+  }
+  write('node_modules/lenis/package.json','{"version":"1.2.0"}');
+  assert.match(run(dir,'check').stderr,/lenis esperado 1.3.26/);
+});
+
+test('the portable choices preserve all three original outcomes in order',()=>{
+  const read=file=>fs.readFileSync(path.join(root,'registry/professor/static/3cs',file),'utf8');
+  const flow=ts.createSourceFile('flow.js',read('flow.js'),ts.ScriptTarget.Latest,true);
+  const choices=flow.statements[0].statements[0].declarationList.declarations[0].initializer.elements;
+  const descriptions=[...read('start.html').matchAll(/<strong>[^<]+<\/strong><span>([^<]+)<\/span>/g)].map(m=>m[1]);
+  const competencies=[...read('program.html').matchAll(/<div class="c"><h2>.*?<\/h2><p>([^<]+)<\/p>/g)].map(m=>m[1]);
+  const originals=Array.from(choices,(node,i)=>{
+    const {k,h,f,r}=Object.fromEntries(node.properties.map(p=>[p.name.text,p.initializer.text]));
+    return {name:k,description:descriptions[i],headline:h,feedback:f,reflection:r,competency:competencies[i]};
+  });
+  assert.deepEqual(threeCsChoices,originals);
+});
+
+test('using only the decision data does not verify the campaign diagram',t=>{
+  const {dir,write}=app(t);
+  const spec=packageName+'/professor/three-cs-diagram';
+  write('page.jsx',`import { threeCsChoices } from '${spec}'; export default () => threeCsChoices[0].name;`);
+  assert.ok(!applicationImports(ts,['page.jsx'],dir).imports.has(spec));
+  write('page.jsx',`import { ThreeCsDiagram as Diagram } from '${spec}'; export default () => <Diagram/>;`);
+  assert.ok(applicationImports(ts,['page.jsx'],dir).imports.has(spec));
 });
 
 test('a composition requiring the gallery fails before creating partial files',t=>{

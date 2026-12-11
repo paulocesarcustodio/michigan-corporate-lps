@@ -6,3 +6,7 @@ export { ClosingSurface } from './ending.jsx';
 export { ClientLogos } from './client-logos.jsx';
 export { VideoTestimonials } from './testimonials.jsx';
 export { default as VideoTestimonialModal } from './testimonial-modal.jsx';
+export { ThreeCsDiagram, threeCsChoices } from './three-cs.js';
+export { SmoothScroll, useLenis } from './smooth-scroll.jsx';
+export { StageTransition } from './stage-transition.jsx';
+export { SectionReveal } from './section-reveal.jsx';

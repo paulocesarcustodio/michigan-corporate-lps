@@ -626,7 +626,12 @@
 }
 
 .corporate-testimonials { --gold:#c2a56c; --mist:#b3bbd3; color:#f3f1ec; background:#0a142e; }
-@media (prefers-reduced-motion: reduce) { .corporate-navbar *, .corporate-action, .corporate-action * { animation-duration: 0s; transition-duration: 0s; } }
+@media (prefers-reduced-motion: reduce) {
+  .corporate-navbar *, .corporate-action, .corporate-action * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
 .corporate-footer .container {
   width: min(1280px, calc(100% - 112px));
   margin-inline: auto;
@@ -661,4 +666,39 @@
 .corporate-ending > section:last-of-type { background-color: var(--corporate-section-navy); }
 .corporate-ending > section.grain:last-of-type::after {
   mask-image: linear-gradient(to bottom, black 70%, transparent);
+}
+
+.corporate-three-cs {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.corporate-three-cs text {
+  font-family: Lora, Georgia, serif;
+  font-weight: 500;
+  pointer-events: none;
+}
+.corporate-three-cs [role="button"] {
+  cursor: pointer;
+  outline: none;
+}
+.corporate-three-cs .three-cs-ring {
+  fill: none;
+  stroke: #e2c483;
+  stroke-width: 2;
+  opacity: 0;
+}
+.corporate-three-cs [role="button"]:is(:hover, :focus-visible) .three-cs-ring {
+  opacity: 1;
+}
+
+/* El Professor's below-the-fold reveal, scoped for routes using only the shared sheet. */
+.corporate-section-reveal[data-reveal] {
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .3, 1);
+}
+.corporate-section-reveal[data-reveal="pending"] { opacity: 0; transform: translateY(22px); }
+.corporate-section-reveal[data-reveal="visible"] { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .corporate-section-reveal[data-reveal] { opacity: 1; transform: none; transition: none; }
 }

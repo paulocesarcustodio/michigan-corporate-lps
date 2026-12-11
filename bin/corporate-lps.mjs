@@ -14,7 +14,12 @@ const relativeImport=(dir,target)=>{
   return rel.startsWith('.')?rel:'./'+rel;
 };
 function stackFor(id) {
-  if(core[id])return {react:manifest.peerDependencies.react,'react-dom':manifest.peerDependencies['react-dom'],...(/^(navbar|testimonials?$|testimonial-modal$)/.test(id)?{motion:manifest.dependencies.motion}:{})};
+  if(core[id]){
+    const versions={react:manifest.peerDependencies.react,'react-dom':manifest.peerDependencies['react-dom']};
+    if(['navbar','testimonials','testimonial-modal','stage-transition','professor/three-cs-diagram'].includes(id))versions.motion=manifest.dependencies.motion;
+    if(id==='smooth-scroll')versions.lenis=manifest.dependencies.lenis;
+    return versions;
+  }
   const key=resolveId(id),profile=key.split('/')[0],versions=catalog.profiles[profile].versions;
   if(key.startsWith('professor/static/'))return {};
   const stack=exactStack(key);
@@ -26,7 +31,11 @@ function stackFor(id) {
   return stack;
 }
 function lookup(id){
-  if(core[id])return {id,import:packageName+'/'+id,symbol:core[id][1],css:packageName+'/styles.css',stack:stackFor(id)};
+  if(core[id]){
+    const [,symbol,...additional]=core[id];
+    const css=id==='smooth-scroll'?'lenis/dist/lenis.css':packageName+'/styles.css';
+    return {id,import:packageName+'/'+id,symbol,...(additional.length?{symbols:[symbol,...additional]}:{}),css,stack:stackFor(id)};
+  }
   const key=resolveId(id),row=catalog.modules[key],p=key.split('/')[0],name=publicId(key);
   const sources=catalog.profiles[p];
   const result={id:name,symbols:row.exports,source:sources.repository+'/blob/'+sources.commit+'/'+sources.sourceRoot+(row.sourceFile??key.slice(p.length+1)),snapshot:row.snapshot,referenceSha256:row.sourceHash,css:packageName+'/'+p+'.css',stack:stackFor(id)};
@@ -48,7 +57,16 @@ function installed(name) {
   try{
     const appRequire=createRequire(path.join(app,'package.json'));
     const libraryRequire=createRequire(appRequire.resolve(packageName));
-    return libraryRequire(name+'/package.json').version;
+    let directory=path.dirname(libraryRequire.resolve(name));
+    while(directory!==path.dirname(directory)){
+      const file=path.join(directory,'package.json');
+      if(fs.existsSync(file)){
+        const metadata=JSON.parse(fs.readFileSync(file));
+        if(metadata.name===name)return metadata.version;
+      }
+      directory=path.dirname(directory);
+    }
+    return null;
   }catch{return null;}
 }
 function verifyStack(stack) {
@@ -170,7 +188,9 @@ function verify(id,entries){
     for(const [file,expected] of materialize(id,config()))if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==expected)issues.push('Fonte alterada ou ausente: '+path.relative(app,file));
     if(!fs.existsSync(receipt(id)))issues.push('Instalação sem recibo do catálogo');
   }
-  if(item.css&&!result.imports.has(item.css))issues.push('CSS canônico ausente: '+item.css);
+  const profileSuppliesCss=item.css==='lenis/dist/lenis.css' &&
+    Object.keys(catalog.profiles).some(profile=>result.imports.has(packageName+'/'+profile+'.css'));
+  if(item.css&&!result.imports.has(item.css)&&!profileSuppliesCss)issues.push('CSS canônico ausente: '+item.css);
   if(issues.length)throw Error(issues.join('\n'));
   console.log('Import, CSS e versões conferidos: '+id);
 }

@@ -4,10 +4,14 @@ Biblioteca compartilhada das páginas El Professor, Webinar Idiomas com ROI e Ca
 
 ## Usar em um projeto
 
-Instale a versão pelo GitHub, dentro do aplicativo, e versione o lockfile. Os três projetos de referência usam React 19. O comando `info` mostra as versões exatas do perfil e as dependências de cada peça.
+Baixe o ZIP da skill na release para enviar ao time. No Claude, abra **Plugins → Add → Upload plugin** e selecione o ZIP. Na interface com **Customize → Skills**, escolha **Create skill → Upload a skill**. No Claude Code, extraia a pasta `michigan-corporate-lps/` em `.claude/skills/` do projeto ou em `~/.claude/skills/` para uso pessoal. [ZIP da skill para Claude](https://github.com/paulocesarcustodio/michigan-corporate-lps/releases/download/v1.2.2/michigan-corporate-lps-claude.zip) · [Guia do Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Claude Code](https://code.claude.com/docs/en/skills)
+
+O ZIP inclui a biblioteca em `assets/`. Também é possível instalá-la pela tag abaixo. Fixe a versão no lockfile do aplicativo. Os três projetos de referência usam React 19. O comando `info` mostra as versões exatas do perfil e as dependências de cada peça.
+
+Para reexportar a skill a partir desta revisão, rode `npm run build`, `npm pack` e `python3 scripts/export-skill.py michigan-corporate-lps-1.2.2.tgz michigan-corporate-lps-claude.zip`.
 
 ```sh
-npm install github:paulocesarcustodio/michigan-corporate-lps#v1.0.0
+npm install github:paulocesarcustodio/michigan-corporate-lps#v1.2.2
 npx corporate-lps list
 npx corporate-lps info navbar
 npx corporate-lps info webinar/Agenda
@@ -81,7 +85,7 @@ Quando houver `appProvided`, a implementação original precisa estar presente n
 }
 ```
 
-O 3Cs também está disponível como documento HTML autônomo. Use `npx corporate-lps compose professor/static/3Cs`. A saída inclui o fluxo, os estilos e as URLs públicas de mídia. O catálogo lista os fragmentos de cabeçalho, etapas, programa e rodapé para uso individual. [Fontes do 3Cs](registry/professor/static)
+Para recompor o diagnóstico dos 3 Cs, importe `ThreeCsDiagram` e `threeCsChoices` de `@michigan/corporate-lps/professor/three-cs-diagram`. A entrada fornece o diagrama selecionável e os textos originais das três escolhas. A página consumidora posiciona as escolhas e usa o cabeçalho, as ações e o rodapé da biblioteca. Para uma cópia histórica integral, `npx corporate-lps compose professor/static/3Cs` materializa o documento HTML com o fluxo e as URLs de mídia. [Fontes do 3Cs](registry/professor/static) · [Benchmark de composição](docs/benchmark-3cs.md)
 
 ## Conferir a rota no CI
 

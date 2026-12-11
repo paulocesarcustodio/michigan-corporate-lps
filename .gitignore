@@ -5,3 +5,4 @@ node_modules/
 .env
 .env.*
 .DS_Store
+/experimentos/3cs/

@@ -11,6 +11,10 @@ export const core = {
   ending: ['ending.jsx', 'ClosingSurface'], 'client-logos': ['client-logos.jsx', 'ClientLogos'],
   testimonials: ['testimonials.jsx', 'VideoTestimonials'],
   'testimonial-modal': ['testimonial-modal.jsx', 'default'],
+  'professor/three-cs-diagram': ['three-cs.js', 'ThreeCsDiagram', 'threeCsChoices'],
+  'smooth-scroll': ['smooth-scroll.jsx', 'SmoothScroll', 'useLenis'],
+  'stage-transition': ['stage-transition.jsx', 'StageTransition'],
+  'section-reveal': ['section-reveal.jsx', 'SectionReveal'],
 };
 export function closure(entry) {
   const seen = new Set();
