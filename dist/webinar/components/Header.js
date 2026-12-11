@@ -1,0 +1,4 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export default function Header() {
+    return (_jsx("header", { className: "executive-header", children: _jsx("div", { className: "top executive-navbar", "data-hidden": "false", children: _jsxs("div", { className: "wrap executive-nav-body", "data-compact": "false", children: [_jsx("a", { className: "logo executive-nav-brand", "aria-label": "Michigan \u2014 in\u00EDcio", href: "#topo", children: _jsx("img", { className: "michigan-official-brand", src: "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/michigan-official.svg", alt: "Michigan", width: "145", height: "29" }) }), _jsx("div", { className: "top-right", children: _jsx("span", { className: "registration-closed-status", children: "Inscri\u00E7\u00F5es encerradas" }) })] }) }) }));
+}

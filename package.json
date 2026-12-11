@@ -1,0 +1,209 @@
+{
+  "name": "@michigan/corporate-lps",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Componentes reutilizáveis das landing pages Michigan Corporate",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paulocesarcustodio/michigan-corporate-lps.git"
+  },
+  "bin": {
+    "corporate-lps": "./bin/corporate-lps.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "peerDependencies": {
+    "react": "19.2.6 || 19.3.0",
+    "react-dom": "19.2.6 || 19.3.0",
+    "@base-ui/react": "1.7.0",
+    "@number-flow/react": "0.6.2",
+    "@pdf-lib/fontkit": "1.1.1",
+    "@visx/scale": "4.0.0",
+    "@visx/shape": "4.0.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "cobe": "0.6.5",
+    "gsap": "3.15.0",
+    "lenis": "1.3.26",
+    "lucide-react": "1.31.0",
+    "next": "16.4.0 || 16.4.4",
+    "ogl": "1.0.11",
+    "pdf-lib": "1.17.1",
+    "shadcn": "4.18.0",
+    "tailwind-merge": "3.6.0 || 3.7.0",
+    "tailwindcss": "4.2.1 || 4.3.3",
+    "three": "0.185.1",
+    "tw-animate-css": "1.4.0"
+  },
+  "dependencies": {
+    "motion": "12.43.0",
+    "typescript": "5.9.3"
+  },
+  "files": [
+    "dist",
+    "src",
+    "registry",
+    "catalog.json",
+    "assets",
+    "bin",
+    "skills",
+    "licenses",
+    "docs",
+    "scripts",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./dist/shared/index.js",
+    "./styles.css": "./src/styles.css",
+    "./catalog": "./catalog.json",
+    "./assets": "./assets/catalog.json",
+    "./navbar": "./dist/shared/navbar.js",
+    "./footer": "./dist/shared/footer.js",
+    "./action": "./dist/shared/action.js",
+    "./divider": "./dist/shared/divider.js",
+    "./ending": "./dist/shared/ending.js",
+    "./client-logos": "./dist/shared/client-logos.js",
+    "./testimonials": "./dist/shared/testimonials.js",
+    "./testimonial-modal": "./dist/shared/testimonial-modal.js",
+    "./professor/brand": "./dist/professor/components/brand.js",
+    "./professor/el-professor-client-logos": "./dist/professor/components/el-professor-client-logos.js",
+    "./professor/kokonutui/gradient-button": "./dist/professor/components/kokonutui/gradient-button.js",
+    "./professor/leadership-promotion-scene": "./dist/professor/components/leadership-promotion-scene.js",
+    "./professor/leadership-promotion": "./dist/professor/components/leadership-promotion.js",
+    "./professor/leadership-promotion.worker": "./dist/professor/components/leadership-promotion.worker.js",
+    "./professor/magic-ui/globe": "./dist/professor/components/magic-ui/globe.js",
+    "./professor/michigan-footer": "./dist/professor/components/michigan-footer.js",
+    "./professor/partner-client-hatch": "./dist/professor/components/partner-client-hatch.js",
+    "./professor/partner-client-logos": "./dist/professor/components/partner-client-logos.js",
+    "./professor/planning-faq": "./dist/professor/components/planning-faq.js",
+    "./professor/scrim-ui/voice-waveform": "./dist/professor/components/scrim-ui/voice-waveform.js",
+    "./professor/smooth-scroll": "./dist/professor/components/smooth-scroll.js",
+    "./professor/sora-ui/effects/logo-carousel-swapper": "./dist/professor/components/sora-ui/effects/logo-carousel-swapper.js",
+    "./professor/ui/accordion": "./dist/professor/components/ui/accordion.js",
+    "./professor/ui/badge": "./dist/professor/components/ui/badge.js",
+    "./professor/ui/button": "./dist/professor/components/ui/button.js",
+    "./professor/ui/card": "./dist/professor/components/ui/card.js",
+    "./professor/ui/sheet": "./dist/professor/components/ui/sheet.js",
+    "./professor/ui/skeleton": "./dist/professor/components/ui/skeleton.js",
+    "./webinar/Agenda": "./dist/webinar/components/Agenda.js",
+    "./webinar/AgendaEntrance": "./dist/webinar/components/AgendaEntrance.js",
+    "./webinar/AgendaTimeline": "./dist/webinar/components/AgendaTimeline.js",
+    "./webinar/AnimatedArtwork": "./dist/webinar/components/AnimatedArtwork.js",
+    "./webinar/Audience": "./dist/webinar/components/Audience.js",
+    "./webinar/AudienceDiagrams": "./dist/webinar/components/AudienceDiagrams.js",
+    "./webinar/AudienceGlobe": "./dist/webinar/components/AudienceGlobe.js",
+    "./webinar/CalendarActions": "./dist/webinar/components/CalendarActions.js",
+    "./webinar/Closing": "./dist/webinar/components/Closing.js",
+    "./webinar/CompactHeroSpeaker": "./dist/webinar/components/CompactHeroSpeaker.js",
+    "./webinar/CountUp": "./dist/webinar/components/CountUp.js",
+    "./webinar/Evidence": "./dist/webinar/components/Evidence.js",
+    "./webinar/Faq": "./dist/webinar/components/Faq.js",
+    "./webinar/Footer": "./dist/webinar/components/Footer.js",
+    "./webinar/Header": "./dist/webinar/components/Header.js",
+    "./webinar/HeroImage": "./dist/webinar/components/HeroImage.js",
+    "./webinar/HeroSpeakerIdentity": "./dist/webinar/components/HeroSpeakerIdentity.js",
+    "./webinar/MichiganClients": "./dist/webinar/components/MichiganClients.js",
+    "./webinar/Registration": "./dist/webinar/components/Registration.js",
+    "./webinar/RegistrationAction": "./dist/webinar/components/RegistrationAction.js",
+    "./webinar/Speaker": "./dist/webinar/components/Speaker.js",
+    "./webinar/VideoTestimonialModal": "./dist/webinar/components/VideoTestimonialModal.js",
+    "./webinar/WebinarSeal": "./dist/webinar/components/WebinarSeal.js",
+    "./roi/CalculatorNumber": "./dist/roi/components/CalculatorNumber.js",
+    "./roi/CalculatorSlider": "./dist/roi/components/CalculatorSlider.js",
+    "./roi/CompactHeroSpeaker": "./dist/roi/components/CompactHeroSpeaker.js",
+    "./roi/Footer": "./dist/roi/components/Footer.js",
+    "./roi/HeroImage": "./dist/roi/components/HeroImage.js",
+    "./roi/HeroSpeakerIdentity": "./dist/roi/components/HeroSpeakerIdentity.js",
+    "./roi/InvestmentStackedBar": "./dist/roi/components/InvestmentStackedBar.js",
+    "./roi/NavbarEffects": "./dist/roi/components/NavbarEffects.js",
+    "./roi/PremiseItem": "./dist/roi/components/PremiseItem.js",
+    "./roi/Premises": "./dist/roi/components/Premises.js",
+    "./roi/PricingToggle": "./dist/roi/components/PricingToggle.js",
+    "./roi/RegistrationAction": "./dist/roi/components/RegistrationAction.js",
+    "./roi/SmoothScroll": "./dist/roi/components/SmoothScroll.js",
+    "./roi/WebinarSeal": "./dist/roi/components/WebinarSeal.js",
+    "./roi/charts/chart-config-context": "./dist/roi/components/charts/chart-config-context.js",
+    "./roi/charts/chart-context": "./dist/roi/components/charts/chart-context.js",
+    "./roi/charts/chart-formatters": "./dist/roi/components/charts/chart-formatters.js",
+    "./roi/charts/indicator-fade": "./dist/roi/components/charts/indicator-fade.js",
+    "./roi/charts/tooltip/chart-tooltip": "./dist/roi/components/charts/tooltip/chart-tooltip.js",
+    "./roi/charts/tooltip/date-ticker": "./dist/roi/components/charts/tooltip/date-ticker.js",
+    "./roi/charts/tooltip/tooltip-box": "./dist/roi/components/charts/tooltip/tooltip-box.js",
+    "./roi/charts/tooltip/tooltip-content": "./dist/roi/components/charts/tooltip/tooltip-content.js",
+    "./roi/charts/tooltip/tooltip-dot": "./dist/roi/components/charts/tooltip/tooltip-dot.js",
+    "./roi/charts/tooltip/tooltip-indicator": "./dist/roi/components/charts/tooltip/tooltip-indicator.js",
+    "./roi/charts/y-axis-scales": "./dist/roi/components/charts/y-axis-scales.js",
+    "./professor/parts/ReadingProgress": "./dist/professor/components/parts/ReadingProgress.js",
+    "./professor/parts/MobileMenu": "./dist/professor/components/parts/MobileMenu.js",
+    "./professor/parts/Reveal": "./dist/professor/components/parts/Reveal.js",
+    "./professor/parts/HeroAtmosphere": "./dist/professor/components/parts/HeroAtmosphere.js",
+    "./professor/parts/ExecutivePortrait": "./dist/professor/components/parts/ExecutivePortrait.js",
+    "./professor/parts/Authority": "./dist/professor/components/parts/Authority.js",
+    "./professor/parts/Planning": "./dist/professor/components/parts/Planning.js",
+    "./professor.css": "./dist/themes/professor.css",
+    "./webinar.css": "./dist/themes/webinar.css",
+    "./roi.css": "./dist/themes/roi.css"
+  },
+  "peerDependenciesMeta": {
+    "@base-ui/react": {
+      "optional": true
+    },
+    "@number-flow/react": {
+      "optional": true
+    },
+    "@pdf-lib/fontkit": {
+      "optional": true
+    },
+    "@visx/scale": {
+      "optional": true
+    },
+    "@visx/shape": {
+      "optional": true
+    },
+    "class-variance-authority": {
+      "optional": true
+    },
+    "clsx": {
+      "optional": true
+    },
+    "cobe": {
+      "optional": true
+    },
+    "gsap": {
+      "optional": true
+    },
+    "lenis": {
+      "optional": true
+    },
+    "lucide-react": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    },
+    "ogl": {
+      "optional": true
+    },
+    "pdf-lib": {
+      "optional": true
+    },
+    "shadcn": {
+      "optional": true
+    },
+    "tailwind-merge": {
+      "optional": true
+    },
+    "tailwindcss": {
+      "optional": true
+    },
+    "three": {
+      "optional": true
+    },
+    "tw-animate-css": {
+      "optional": true
+    }
+  }
+}

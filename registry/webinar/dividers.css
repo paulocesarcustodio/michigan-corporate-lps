@@ -1,0 +1,88 @@
+/* The client grid is the reference for all open content separators. */
+:root {
+  --divider-color: #c5a36533;
+  --divider-fade-x: 36px;
+  --divider-fade-y: 16px;
+}
+.light { --divider-color: #9a773b66; }
+:where(.stats, .stat, .agenda, .agenda li, .faq-item,
+       .hero-launch, .hero-launch-event, .speaker-caption .quote,
+       .speaker-facts, .speaker-facts > div) {
+  --divider-horizontal: linear-gradient(90deg,transparent,var(--divider-color) var(--divider-fade-x),var(--divider-color) calc(100% - var(--divider-fade-x)),transparent);
+  --divider-vertical: linear-gradient(180deg,transparent,var(--divider-color) var(--divider-fade-y),var(--divider-color) calc(100% - var(--divider-fade-y)),transparent);
+  background-repeat: no-repeat;
+}
+
+.stats, .agenda {
+  border-top-color: transparent;
+  background-image: var(--divider-horizontal);
+  background-position: center top;
+  background-size: 100% 1px;
+}
+.agenda li, .faq-item, .hero-launch {
+  border-bottom-color: transparent;
+  background-image: var(--divider-horizontal);
+  background-position: center bottom;
+  background-size: 100% 1px;
+}
+.stat + .stat, .hero-launch-event, #andre .speaker-caption .quote {
+  border-left-color: transparent;
+  background-image: var(--divider-vertical);
+  background-position: left center;
+  background-size: 1px 100%;
+}
+
+/* The top, bottom and column rules share the same bounds. Cell padding
+   supplies readable spacing without gaps between intersecting separators. */
+#andre .speaker-facts {
+  position: relative;
+  padding: 0;
+  border: 0;
+}
+#andre .speaker-facts::before,
+#andre .speaker-facts::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--divider-horizontal);
+  pointer-events: none;
+}
+#andre .speaker-facts::before { top: 0; }
+#andre .speaker-facts::after { bottom: 0; }
+#andre .speaker-facts > div { padding-block: 18px; }
+#andre .speaker-facts > div + div {
+  border: 0;
+  background-image: var(--divider-vertical);
+  background-position: left center;
+  background-size: 1px 100%;
+}
+.michigan-clients {
+  margin-top: 0;
+  border-top: 0;
+}
+.michigan-client-grid { --client-grid-line-color: var(--divider-color); }
+
+@media (max-width: 760px) {
+  .stat + .stat {
+    border-top-color: transparent;
+    background-image: var(--divider-horizontal);
+    background-position: center top;
+    background-size: 100% 1px;
+  }
+}
+@media (max-width: 720px) {
+  #andre .speaker-facts > div { padding-block: 16px; }
+  #andre .speaker-facts > div + div {
+    background-image: var(--divider-horizontal);
+    background-position: center top;
+    background-size: 100% 1px;
+  }
+}
+@media (max-width: 700px) {
+  :root { --divider-fade-x: 24px; }
+}
+@media (max-width: 640px) {
+  .hero-launch-event { background-image: none; }
+}

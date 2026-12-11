@@ -1,0 +1,174 @@
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('https://webinar.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+/* Match the inherited font in the reference without changing webinar typography. */
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action { font-family: 'Source Sans 3', Arial, sans-serif; font-optical-sizing: auto; }
+/* Direct CSS port from el-professor/site; shared across the webinar registration actions.
+ * Sources and preserved licenses: assets/vendor/hero-buttons-reference.md. */
+:is(.hero-kv .hero-ctas, .executive-navbar, .registration-flip, .closing) {
+  --action-gold-highlight: #f0d99c;
+  --action-gold: #d6b571;
+  --action-gold-shade: #ba9653;
+  --action-ink: #182139;
+  --action-navy: #15213c;
+  --action-navy-raised: #25334f;
+  --action-ivory: #f0eee9;
+  --action-edge-light: #ead6a6;
+  --action-edge-gold: #bc9a5c;
+  --action-focus: #f2d89a;
+}
+.hero-kv .hero-ctas {
+  container: hero-actions / inline-size;
+  gap: 16px;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-height: 60px;
+  padding: 17px 23px;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.15px;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action > [aria-hidden] {
+  position: absolute;
+  pointer-events: none;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action [data-icon] {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.65;
+  transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action {
+  min-width: 306px;
+  color: var(--action-ink);
+  background: var(--action-gold);
+  box-shadow: 0 8px 18px #00000030;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action-surface {
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    var(--action-gold-highlight) -20%,
+    var(--action-gold) 54%,
+    var(--action-gold-shade) 120%
+  );
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action-accent {
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(180deg, #fff9da26, transparent 55%, #7651260c);
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action-light {
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    #fff7d963 48%,
+    transparent 76%
+  );
+  opacity: 0;
+  transform: translateX(-70%);
+  transition:
+    opacity 220ms ease,
+    transform 650ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action:focus-visible {
+  outline: 2px solid var(--action-focus);
+  outline-offset: 5px;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action:focus-visible .gradient-action-light {
+  opacity: 1;
+  transform: translateX(30%);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action:where(:not(:disabled)):hover {
+    transform: translateY(-2px);
+  }
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action:where(:not(:disabled)):hover {
+    box-shadow: 0 12px 24px #00000036;
+  }
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action:where(:not(:disabled)):hover .gradient-action-light {
+    opacity: 1;
+    transform: translateX(30%);
+  }
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action:where(:not(:disabled)):hover [data-icon] {
+    transform: translate(2px, -2px);
+  }
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action:where(:not(:disabled)):active {
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 #080e1d,
+    0 3px 8px #00000025;
+}
+:is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action:where(:not(:disabled)):active {
+  box-shadow: 0 3px 8px #00000025;
+}
+@container hero-actions (max-width: 565px) {
+  :is(.hero-kv, .executive-navbar) .layered-action {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media (max-width: 640px) {
+  .hero-kv .hero-ctas {
+    align-items: stretch;
+    gap: 14px;
+  }
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 20px;
+  }
+}
+@media (max-width: 360px) {
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action {
+    padding-inline: 16px;
+  }
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action-content {
+    gap: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action,
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action > [aria-hidden],
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action [data-icon] {
+    transition: none;
+  }
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action:is(:hover, :active),
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .layered-action:is(:hover, :focus-visible) [data-icon],
+  :is(.hero-kv, .executive-navbar, .registration-flip, .closing) .gradient-action .gradient-action-light {
+    transform: none;
+  }
+}

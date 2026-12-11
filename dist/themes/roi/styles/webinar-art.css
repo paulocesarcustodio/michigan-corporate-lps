@@ -1,0 +1,7 @@
+/* Webinar artwork belongs to the closing invitation, immediately above the footer. */
+.webinar-art{scroll-margin-top:110px}
+.webinar-art .hero-eyebrow{text-transform:uppercase}
+.webinar-art .kv-title{margin:0;font-weight:800;text-wrap:balance}
+.webinar-art .kv-tag{margin:0}
+/* Keep the separator above the positioned portrait at the section boundary. */
+.webinar-art .kv-band{z-index:3;pointer-events:none}

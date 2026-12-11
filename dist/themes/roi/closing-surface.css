@@ -1,0 +1,12 @@
+:root { --corporate-section-navy: #0a142e; }
+.michigan-footer { background-color: var(--corporate-section-navy); }
+main > .dark:last-child { background-color: var(--corporate-section-navy); }
+main > .dark.grain:last-child::after { mask-image: linear-gradient(to bottom, black 70%, transparent); }
+main > .webinar-art:last-child {
+  --kv-bg: var(--corporate-section-navy);
+  background-color: var(--corporate-section-navy);
+}
+main > .webinar-art:last-child .kv-pieces {
+  mask-image: linear-gradient(to bottom, black calc(100% - 32px), transparent);
+}
+main > .webinar-art:last-child .kv-band { display: none; }

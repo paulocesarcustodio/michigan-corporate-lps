@@ -1,0 +1,45 @@
+/* Adapted from the El Professor audience cards; scoped to this section. */
+.audience-section .wrap { max-width: 1280px; }
+.audience-section h2 { max-width: 1040px; }
+.audience-grid { gap: 22px; margin-top: 44px; }
+.audience-profile.competency {
+  padding: 0; border-radius: 16px; border-color: #35435d;
+  background: radial-gradient(ellipse at 50% 8%, #25344f80, transparent 64%), linear-gradient(155deg, #111e38, #0b1530 70%);
+  box-shadow: 0 18px 35px -20px #101b3859, 0 1px 0 #ffffff24 inset;
+}
+.audience-profile.competency:hover { border-color: #c5a36588; }
+.audience-profile::after {
+  content: ''; position: absolute; inset: 0 18% auto; height: 1px;
+  background: linear-gradient(90deg, transparent, #d6ba8170, transparent); pointer-events: none;
+}
+.audience-profile-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 28px 0; min-height: 70px; }
+.audience-profile-role { max-width: 24ch; color: #d0b781; font-size: 12px; font-weight: 650; letter-spacing: .13em; line-height: 1.5; text-transform: uppercase; }
+.audience-profile-number { font-size: 30px; line-height: 1; letter-spacing: -.05em; color: #9eacc04d; }
+.audience-profile-visual { height: 230px; flex: 0 0 230px; margin: 8px 0 24px; position: relative; overflow: hidden; background: radial-gradient(ellipse 44% 38% at 50% 46%, #bfa26a14, transparent); }
+.audience-profile-copy { padding: 0 28px; }
+.audience-profile-copy h3 { font-size: clamp(25px, 2.2vw, 29px); line-height: 1.18; font-weight: 550; color: #f5f0e7; margin: 0 0 16px; text-wrap: balance; }
+.audience-profile-copy p { color: #cbd4e2; font-size: 18px; line-height: 1.6; }
+.audience-profile p.audience-profile-question { position: relative; min-height: 166px; margin: auto 28px 0; padding: 28px 0 26px; color: #f5f0e7; font-size: clamp(18px, 1.6vw, 20px); font-weight: 550; line-height: 1.45; letter-spacing: -.015em; text-wrap: pretty; }
+.audience-profile-question strong { color: #e1c58b; font-weight: 650; }
+.audience-profile-question::before { content: ''; display: block; height: 1px; margin-bottom: 20px; background: linear-gradient(90deg, transparent, #c5a36544 18%, #c5a36544 82%, transparent); }
+.audience-global { position: relative; width: 100%; height: 100%; }
+.audience-globe { position: absolute; top: -9px; left: 50%; transform: translateX(-50%); width: 246px; height: 246px; pointer-events: none; }
+.audience-globe canvas, .audience-globe-fallback { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity 400ms ease; }
+.audience-global-orbit { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.audience-visual-caption { position: absolute; inset: auto 0 4px; text-align: center; color: #96a4ba; font-size: 11px; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; }
+@media (min-width: 601px) and (max-width: 1000px) {
+  .audience-grid { grid-template-columns: 1fr; }
+  .audience-profile.competency { display: grid; grid-template-columns: minmax(220px, .85fr) minmax(0, 1.15fr); padding: 24px 0; }
+  .audience-profile-top { grid-column: 2; min-height: 38px; padding-top: 0; }
+  .audience-profile-visual { grid-column: 1; grid-row: 1 / 4; align-self: center; margin: 0; }
+  .audience-profile-copy { grid-column: 2; padding-top: 22px; }
+  .audience-profile p.audience-profile-question { grid-column: 2; padding-bottom: 0; min-height: 0; }
+}
+@media (max-width: 600px) {
+  .audience-grid { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
+  .audience-profile-top { padding-inline: 24px; }
+  .audience-profile-visual { height: 220px; flex-basis: 220px; margin-bottom: 18px; }
+  .audience-profile-copy { padding-inline: 24px; }
+  .audience-profile-copy h3 { font-size: 27px; }
+  .audience-profile p.audience-profile-question { margin-inline: 24px; min-height: 0; }
+}

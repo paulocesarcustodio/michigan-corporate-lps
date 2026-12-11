@@ -1,0 +1,73 @@
+/* Reused from webinar/styles.css .card, scoped to calculator surfaces.
+   This pointer hover is independent of numeric updates and has no glow pulse. */
+.webinar-card {
+  transition: transform .35s cubic-bezier(.2,.7,.2,1), border-color .3s ease, box-shadow .35s ease;
+}
+@media (hover:hover) and (pointer:fine) {
+  .webinar-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(194,165,108,.6);
+    box-shadow: 0 22px 40px -22px rgba(0,0,0,.7);
+  }
+}
+
+/* Images share the calculator's hero; this scene has no panel or separate copy. */
+.hero-layout:has(>.webinar-hero-scene) {
+  display:grid; grid-template-columns:minmax(0,1.22fr) minmax(0,.85fr);
+  gap:clamp(32px,4vw,56px); align-items:center;
+}
+.hero-introduction { position:relative; z-index:2; min-width:0; }
+.webinar-hero-scene {
+  position:relative; z-index:0; min-width:0; width:100%; height:370px;
+}
+.webinar-hero-scenery {
+  position:absolute; z-index:-1; inset:-70px -120px -50px -160px; pointer-events:none;
+  background:url('https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/hero-xadrez.jpg') right bottom / auto 100% no-repeat;
+  opacity:.48;
+  mask-image:linear-gradient(90deg,transparent,#000 28%,#000 78%,transparent),
+    linear-gradient(180deg,transparent,#000 24%,#000 72%,transparent);
+  mask-composite:intersect;
+  animation:webinar-photo-enter 1.5s ease-out .1s backwards;
+}
+.webinar-hero-portrait {
+  position:absolute; z-index:1; inset:auto 0 25px;
+  width:100%; height:360px; pointer-events:none; opacity:0;
+  mask-image:linear-gradient(180deg,#000 73%,#000b 84%,transparent);
+}
+.webinar-hero-portrait img {
+  display:block; width:100%; height:100%; object-fit:contain; object-position:center bottom;
+  transform:scaleX(-1); filter:url('https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/andre-tone.svg#speaker-tone');
+}
+.webinar-hero-portrait:has(img[data-image-ready='true']) {
+  opacity:1;
+  animation:webinar-portrait-enter 1.35s cubic-bezier(.22,1,.36,1) .18s backwards;
+}
+/* Original webinar medal, over the right-hand chessboard area indicated by the user. */
+.webinar-hero-scene .kv-seal {
+  position:absolute; z-index:3; right:0; bottom:34px;
+  width:clamp(100px,9vw,124px); height:auto; aspect-ratio:200/218;
+  display:block; background:transparent; border:0; border-radius:0;
+  filter:drop-shadow(0 5px 12px #0004);
+}
+.webinar-hero-scene .kv-seal > svg {
+  display:block; width:100%; height:auto; overflow:visible;
+}
+@keyframes webinar-photo-enter { from {opacity:0} }
+@keyframes webinar-portrait-enter { from {opacity:0;transform:translateX(28px)} to {opacity:1;transform:none} }
+@media (max-width:1000px) {
+  .hero-layout:has(>.webinar-hero-scene) { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .webinar-hero-scene { max-width:420px; height:330px; justify-self:center; }
+  .webinar-hero-portrait { height:330px; }
+  .webinar-hero-scene .kv-seal { width:112px; bottom:34px; }
+  .webinar-hero-scenery { inset:-60px -70px -40px -90px; }
+}
+@media (max-width:360px) {
+  .webinar-hero-scene { height:300px; }
+  .webinar-hero-portrait { height:295px; }
+  .webinar-hero-scene .kv-seal { width:96px; bottom:34px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .webinar-card,.webinar-hero-scene * { animation:none!important; transition:none; }
+  .webinar-card:hover { transform:none; box-shadow:none; }
+  .webinar-hero-portrait { opacity:1; }
+}

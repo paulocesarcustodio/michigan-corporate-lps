@@ -1,0 +1,2 @@
+:root { --corporate-section-navy: #0a142e; }
+.contact, .michigan-footer { --section-navy: var(--corporate-section-navy); }

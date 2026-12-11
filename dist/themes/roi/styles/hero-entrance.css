@@ -1,0 +1,47 @@
+/* Entrances exist in the server CSS, so F5 never paints the final state before
+   hydration. Transform only the portrait wrapper, preserving its mirror/filter. */
+@keyframes hero-copy-enter {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hero-fade-enter { from { opacity: 0; } }
+@keyframes hero-portrait-enter {
+  from { opacity: 0; transform: translateX(28px); }
+  to { opacity: 1; transform: none; }
+}
+
+.executive-nav-body { animation: hero-fade-enter .8s ease-out .05s backwards; }
+.hero-kv :is(.hero-eyebrow, .hero-launch, .kv-title, .kv-sub, .kv-tag, .hero-ctas, .scarcity, .hero-compact-presenter) {
+  animation: hero-copy-enter 1s cubic-bezier(.22, 1, .36, 1) var(--hero-entry-delay, 0s) backwards;
+}
+.hero-kv .hero-eyebrow { --hero-entry-delay: .08s; }
+.hero-kv .hero-launch { --hero-entry-delay: .16s; }
+.hero-kv .kv-title { --hero-entry-delay: .24s; }
+.hero-kv .kv-sub { --hero-entry-delay: .34s; }
+.hero-kv .kv-tag { --hero-entry-delay: .42s; }
+.hero-kv .hero-ctas { --hero-entry-delay: .50s; }
+.hero-kv .scarcity { --hero-entry-delay: .58s; }
+.hero-kv .hero-compact-presenter { --hero-entry-delay: .58s; }
+/* The seal keeps its own SVG contour/fill entrance; a wrapper fade would hide it. */
+.hero-kv .kv-pieces { animation: hero-fade-enter 1.5s ease-out .1s backwards; }
+.hero-atmosphere canvas { animation: hero-fade-enter 1.6s ease-out backwards; }
+
+.hero-speaker-image { opacity: 0; }
+.hero-speaker-image:has(img[data-image-ready='true']) {
+  opacity: 1;
+  animation: hero-portrait-enter 1.35s cubic-bezier(.22, 1, .36, 1) .18s backwards;
+}
+.hero-compact-avatar img[data-image-ready='false'] { opacity: 0; }
+.hero-compact-avatar img[data-image-ready='true'] { animation: hero-fade-enter .8s ease-out backwards; }
+
+/* Keyboard access must never land on an invisible control during the stagger. */
+.hero-kv :is(.hero-launch, .hero-ctas, .hero-compact-presenter):focus-within { animation: none; }
+.executive-nav-body[data-entered='true'] { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .executive-nav-body,
+  .hero-kv :is(.hero-eyebrow, .hero-launch, .kv-title, .kv-sub, .kv-tag, .hero-ctas, .scarcity, .hero-compact-presenter, .kv-seal, .kv-pieces, .kv-band),
+  .hero-atmosphere canvas,
+  .hero-speaker-image:has(img[data-image-ready='true']),
+  .hero-compact-avatar img[data-image-ready='true'] { animation: none; }
+  .hero-speaker-image, .hero-compact-avatar img { opacity: 1; }
+}

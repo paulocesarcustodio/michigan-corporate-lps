@@ -1,0 +1,99 @@
+/* El Professor's open 6 × 2 desktop / 3 × 4 mobile grid, Michigan clients only. */
+.michigan-clients {
+  margin-top: 64px;
+  padding: var(--section-space) 0 32px;
+  border-top: 1px solid var(--line-dark);
+}
+.michigan-clients-title {
+  font-size: clamp(30px,3vw,40px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  color: var(--text);
+}
+.michigan-clients-title em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--gold);
+}
+.michigan-client-grid {
+  --client-grid-columns: 6;
+  --client-grid-rows: 2;
+  --client-grid-overhang: 32px;
+  --client-grid-edge-fade: 36px;
+  --client-grid-line-color: #c5a36533;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--client-grid-columns),minmax(0,1fr));
+  gap: 0;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.michigan-client-grid::before,
+.michigan-client-grid::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+.michigan-client-grid::before {
+  top: calc(-1 * var(--client-grid-overhang));
+  bottom: calc(-1 * var(--client-grid-overhang));
+  left: calc(100% / var(--client-grid-columns));
+  right: 0;
+  background-image: linear-gradient(to right,var(--client-grid-line-color) 1px,transparent 1px);
+  background-size: calc(100% / (var(--client-grid-columns) - 1)) 100%;
+  background-repeat: repeat-x;
+  mask-image: linear-gradient(to bottom,transparent,#000 var(--client-grid-edge-fade),#000 calc(100% - var(--client-grid-edge-fade)),transparent);
+}
+.michigan-client-grid::after {
+  top: calc(100% / var(--client-grid-rows));
+  bottom: 0;
+  left: calc(-1 * var(--client-grid-overhang));
+  right: calc(-1 * var(--client-grid-overhang));
+  background-image: linear-gradient(to bottom,var(--client-grid-line-color) 1px,transparent 1px);
+  background-size: 100% calc(100% / (var(--client-grid-rows) - 1));
+  background-repeat: repeat-y;
+  mask-image: linear-gradient(to right,transparent,#000 var(--client-grid-edge-fade),#000 calc(100% - var(--client-grid-edge-fade)),transparent);
+}
+.michigan-client-grid li {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  height: 124px;
+}
+.michigan-client-grid img {
+  --client-logo-scale: .86;
+  display: block;
+  width: calc(100% * var(--client-logo-scale));
+  max-width: calc(180px * var(--client-logo-scale));
+  height: auto;
+  object-fit: contain;
+}
+/* Optical sizing accounts for ink density, wide wordmarks and Vale's internal
+   transparent margins. The same relative weights apply at every breakpoint. */
+.michigan-client-grid img[alt='BASF'] { --client-logo-scale: .78; }
+.michigan-client-grid img[alt='Lenovo'] { --client-logo-scale: .72; }
+.michigan-client-grid img[alt='Vale'] { --client-logo-scale: .92; }
+.michigan-client-grid img[alt='Ambev'],
+.michigan-client-grid img[alt='Omron'] { --client-logo-scale: .81; }
+.michigan-client-grid img[alt='Vallourec'],
+.michigan-client-grid img[alt='EagleBurgmann'],
+.michigan-client-grid img[alt='Weidmann'] { --client-logo-scale: .92; }
+.michigan-client-grid img[alt='Motorola'] { --client-logo-scale: .88; }
+.michigan-client-grid img[alt='CI&T'] { --client-logo-scale: .66; }
+.michigan-client-grid img[alt='Kemin'] { --client-logo-scale: .72; }
+@media (max-width: 700px) {
+  .michigan-clients { margin-top: 40px; padding: var(--section-space) 0 16px; }
+  .michigan-client-grid {
+    --client-grid-columns: 3;
+    --client-grid-rows: 4;
+    --client-grid-overhang: 16px;
+    --client-grid-edge-fade: 24px;
+    margin-top: 40px;
+  }
+}
+@media (max-width: 480px) {
+  .michigan-client-grid li { height: 94px; }
+}

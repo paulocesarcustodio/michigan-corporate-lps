@@ -1,0 +1,3 @@
+:root { --corporate-section-navy: #0a142e; }
+#inscricao.registration-closed, .michigan-footer { background-color: var(--corporate-section-navy); }
+#inscricao.registration-closed.grain::after { mask-image: linear-gradient(to bottom, black 70%, transparent); }

@@ -1,0 +1,42 @@
+/* Two authorial SVG narratives, sharing the globe's navy, ivory and gold. */
+.audience-artwork {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  color: #d9c08e;
+  pointer-events: none;
+  user-select: none;
+}
+.audience-artwork > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.audience-artwork .art-currency { font-family: var(--font-sans); font-size: 39px; font-weight: 550; letter-spacing: -.065em; }
+.audience-artwork .art-language { font-family: var(--font-sans); font-size: 27px; font-weight: 550; letter-spacing: -.035em; }
+.audience-artwork .art-label { font-family: var(--font-sans); font-size: 12px; font-weight: 550; letter-spacing: .08em; fill: #b7c2d3; }
+.audience-artwork-caption { position: absolute; inset: auto 5px 4px; text-align: center; color: #a9b4c7; font-size: 11px; font-weight: 500; letter-spacing: .07em; text-transform: uppercase; }
+.audience-artwork .art-flow path { animation: audience-flow 6s linear infinite; }
+.audience-artwork .art-flow path:last-child { animation-delay: -3s; }
+.audience-artwork .art-growth { stroke-dasharray: 100; stroke-dashoffset: 0; animation: audience-growth 6s ease-in-out infinite; }
+.audience-artwork .art-result-halo { transform-box: fill-box; transform-origin: center; animation: audience-result 3s ease-out infinite; }
+.audience-artwork .art-focus { opacity: 0; animation: audience-focus 9s ease-in-out infinite; }
+.audience-artwork .art-focus-0 { animation-delay: -6s; }
+.audience-artwork .art-focus-1 { animation-delay: 0s; }
+.audience-artwork .art-focus-2 { animation-delay: -3s; }
+.audience-artwork[data-motion='paused'] * { animation-play-state: paused !important; }
+.audience-artwork[data-motion='static'] * { animation: none !important; }
+.audience-artwork[data-motion='static'] .art-flow { opacity: 0; }
+.audience-artwork[data-motion='static'] .art-result-halo { opacity: .3; }
+.audience-artwork[data-motion='static'] .art-focus { opacity: 0; }
+.audience-artwork[data-motion='static'] .art-focus-1 { opacity: 1; }
+@keyframes audience-flow { to { stroke-dashoffset: -100; } }
+@keyframes audience-growth { 0%, 14% { stroke-dashoffset: 100; } 55%, 90% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes audience-result { 0% { opacity: .55; transform: scale(.6); } 75%, 100% { opacity: 0; transform: scale(1.7); } }
+@keyframes audience-focus { 0%, 24%, 100% { opacity: 1; } 33%, 97% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .audience-artwork * { animation: none !important; }
+  .audience-artwork .art-flow { opacity: 0; }
+  .audience-artwork .art-result-halo { opacity: .3; }
+  .audience-artwork .art-focus { opacity: 0; }
+  .audience-artwork .art-focus-1 { opacity: 1; }
+}
+@media (max-width: 600px) {
+  .audience-artwork-caption { font-size: 10px; letter-spacing: .05em; }
+}

@@ -1,0 +1,65 @@
+.agenda-intro { max-width: 780px; margin: 0 auto; text-align: center; }
+.agenda-intro .lead { max-width: 660px; margin-inline: auto; color: #344361; }
+.agenda-title-anchor { position: relative; }
+.agenda-entrance[data-prepared='true'] .agenda-intro :is(.eyebrow, h2, .lead) { opacity: 0; transform: translateY(26px); filter: blur(3px); transition: opacity .75s ease, transform .85s cubic-bezier(.22, 1, .36, 1), filter .75s ease; }
+.agenda-entrance[data-prepared='true'] .agenda-intro h2 { transition-delay: 90ms; }
+.agenda-entrance[data-prepared='true'] .agenda-intro .lead { transition-delay: 180ms; }
+.agenda-entrance[data-intro-visible='true'] .agenda-intro :is(.eyebrow, h2, .lead) { opacity: 1; transform: none; filter: none; }
+.agenda-stage { position: relative; max-width: 980px; margin: clamp(52px, 7vw, 88px) auto 0; }
+.agenda-timeline-reserve { position: relative; }
+.agenda-entrance[data-prepared='true'] .agenda-timeline-reserve { opacity: 0; pointer-events: none; }
+.agenda-stage > .agenda-timeline { position: absolute; inset: 0; margin: 0; max-width: none; animation: agenda-timeline-enter .95s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes agenda-timeline-enter {
+  from { opacity: 0; transform: translateY(28px); filter: blur(3px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+.agenda-timeline { position: relative; max-width: 980px; margin: clamp(52px, 7vw, 88px) auto 0; }
+.agenda-moments { list-style: none; padding: 0; margin: 0; }
+.agenda-track { position: absolute; top: var(--timeline-start, 19px); left: 50%; width: 2px; height: var(--timeline-length, calc(100% - 120px)); transform: translateX(-50%); background: linear-gradient(180deg, transparent, #c2a56c40 16px, #c2a56c40 calc(100% - 16px), transparent); }
+.agenda-track > span { display: block; height: 100%; transform-origin: top; transform: scaleY(var(--timeline-progress, 1)); background: linear-gradient(180deg, #dcc79a, #987239); border-radius: 2px; }
+.agenda-moment { position: relative; display: grid; grid-template-columns: 1fr 1fr; min-height: 210px; padding-bottom: 64px; }
+.agenda-moment:last-child { min-height: 0; padding-bottom: 0; }
+.agenda-marker { position: absolute; z-index: 1; top: 11px; left: 50%; width: 16px; height: 16px; transform: translateX(-50%) scale(1); border: 2px solid #c5bba8; border-radius: 50%; background: #c5bba8; transition: transform .5s cubic-bezier(.22, 1, .36, 1), border-color .5s, box-shadow .5s, background-color .5s; }
+.agenda-moment[data-reached='true'] .agenda-marker { transform: translateX(-50%) scale(1.25); border-color: var(--gold-deep); background: var(--ivory-card); box-shadow: 0 0 0 4px #c2a56c16; }
+.agenda-moment-copy { min-width: 0; padding-inline: 0 54px; text-align: right; opacity: 1; transform: translateY(0); transition: opacity .7s ease-out, transform .7s cubic-bezier(.22, 1, .36, 1); }
+.agenda-moment:nth-child(even) .agenda-moment-copy { grid-column: 2; padding-inline: 54px 0; text-align: left; }
+.agenda-moment-meta { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; margin-bottom: 16px; }
+.agenda-moment:nth-child(even) .agenda-moment-meta { justify-content: flex-start; }
+.agenda-moment-number { display: inline-block; padding: 4px 12px; border: 1px solid #9a773b33; border-radius: 100px; background: transparent; color: var(--gold-deep); font-size: 12px; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; line-height: 1.5; transition: color .5s ease, background-color .5s ease, border-color .5s ease; }
+.agenda-moment[data-reached='true'] .agenda-moment-number { background: var(--gold-deep); border-color: var(--gold-deep); color: #fff; }
+.agenda-case-label { position: relative; isolation: isolate; overflow: hidden; padding: 5px 10px; border-radius: 4px; background: #dac391; color: var(--on-gold); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; box-shadow: 0 0 0 1px #9a773b20; animation: agenda-case-glow 3.6s ease-in-out infinite; animation-play-state: paused; }
+.agenda-case-label::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(110deg, transparent 25%, #fff8df75 50%, transparent 75%); transform: translateX(-120%); animation: agenda-case-sheen 4.8s ease-in-out infinite; animation-play-state: paused; }
+.agenda-timeline[data-case-motion='running'] .agenda-case-label,
+.agenda-timeline[data-case-motion='running'] .agenda-case-label::after { animation-play-state: running; }
+@keyframes agenda-case-glow {
+  0%, 100% { box-shadow: 0 0 0 1px #9a773b20, 0 0 10px #b5934800; }
+  50% { box-shadow: 0 0 0 3px #b593481c, 0 0 14px #b5934820; }
+}
+@keyframes agenda-case-sheen {
+  0%, 20% { transform: translateX(-120%); }
+  65%, 100% { transform: translateX(120%); }
+}
+.agenda-moment h3 { font-size: clamp(28px, 2.5vw, 34px); line-height: 1.16; font-weight: 600; font-style: italic; letter-spacing: -.035em; color: #152c5a; }
+.agenda-moment p { margin: 16px 0 0; font-size: 18px; line-height: 1.65; font-weight: 500; font-style: italic; color: #243657; }
+.agenda-timeline[data-enhanced='true'][data-motion='scroll'] .agenda-moment:not([data-reached='true']) .agenda-moment-copy { opacity: .3; transform: translateY(32px); }
+@media (max-width: 700px) {
+  .agenda-intro { text-align: left; }
+  .agenda-timeline { margin-top: 48px; }
+  .agenda-stage { margin-top: 48px; }
+  .agenda-track, .agenda-marker { left: 10px; }
+  .agenda-moment { grid-template-columns: minmax(0, 1fr); min-height: 0; padding-bottom: 54px; }
+  .agenda-moment .agenda-moment-copy, .agenda-moment:nth-child(even) .agenda-moment-copy { grid-column: 1; padding-inline: 44px 0; text-align: left; }
+  .agenda-moment .agenda-moment-meta { justify-content: flex-start; gap: 6px; margin-bottom: 14px; }
+  .agenda-moment h3 { font-size: 28px; }
+  .agenda-moment p { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .agenda-entrance[data-prepared='true'] .agenda-intro :is(.eyebrow, h2, .lead) { opacity: 1; transform: none; filter: none; transition: none; }
+  .agenda-stage > .agenda-timeline { animation: none; }
+  .agenda-timeline .agenda-moment-copy { opacity: 1 !important; transform: none !important; transition: none; }
+  .agenda-track > span { transform: scaleY(1); }
+  .agenda-marker, .agenda-moment-number { transition: none; }
+  .agenda-moment[data-reached='true'] .agenda-marker { transform: translateX(-50%); }
+  .agenda-case-label, .agenda-case-label::after { animation: none; }
+  .agenda-case-label::after { display: none; }
+}

@@ -1,0 +1,15 @@
+/* Split Text: one short, staggered rise. Typography inherits from each title. */
+.title-accessible{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.title-word{display:inline-block;white-space:nowrap}
+.title-letter{display:inline-block}
+@keyframes title-letter-enter{from{opacity:0;transform:translateY(.32em)}to{opacity:1;transform:translateY(0)}}
+.animated-title[data-entrance='pending'] .title-letter{opacity:0;transform:translateY(.32em)}
+.animated-title[data-title-eager='true'] .title-letter,
+.animated-title[data-entrance='playing'] .title-letter{animation:title-letter-enter .68s cubic-bezier(.22,1,.36,1) var(--letter-delay) backwards}
+.hero-kv .kv-title.animated-title{animation:none}
+.calculator-hero .eyebrow{animation:hero-copy-enter .75s cubic-bezier(.22,1,.36,1) .06s backwards}
+.calculator-hero .lead{animation:hero-copy-enter .85s cubic-bezier(.22,1,.36,1) .32s backwards}
+@media(prefers-reduced-motion:reduce){
+  .animated-title .title-letter{animation:none!important;opacity:1!important;transform:none!important}
+  .calculator-hero .eyebrow,.calculator-hero .lead{animation:none}
+}

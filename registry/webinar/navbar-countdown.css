@@ -1,0 +1,55 @@
+/* Shared CTA surface; centered React Bits-style rolling countdown. */
+.top .wrap.executive-nav-body { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 20px; padding-block: 12px; }
+.executive-nav-brand { justify-self: start; }
+.executive-navbar .top-right { justify-self: end; margin-left: 0; }
+.executive-navbar .executive-nav-cta { width: auto; min-width: 208px; min-height: 54px; padding: 15px 18px; font-size: 16px; line-height: 1.35; border-radius: 12px; }
+.executive-navbar .executive-nav-cta .layered-action-content { gap: 18px; }
+.executive-navbar .executive-nav-cta [data-icon] { width: 20px; height: 20px; }
+.nav-countdown { position: relative; display: flex; align-items: flex-start; justify-content: center; gap: 18px; color: #f3f3f0; font-family: 'Source Sans 3',Arial,sans-serif; }
+.nav-countdown-intro { position: absolute; right: calc(100% + 16px); top: 50%; transform: translateY(-50%); color: #abb5c8; font-size: 11px; font-weight: 400; letter-spacing: .04em; line-height: 1.3; white-space: nowrap; }
+.nav-countdown-unit { position: relative; display: grid; justify-items: center; gap: 2px; min-width: 35px; }
+.nav-countdown-unit + .nav-countdown-unit::before { content: ':'; position: absolute; left: -12px; top: 1px; color: #c5a36588; font-size: 21px; line-height: 1.2; }
+.nav-countdown-value { display: flex; overflow: hidden; font-size: 27px; line-height: 1.12; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.035em; height: 1.12em; }
+.nav-countdown-label { font-size: 10px; line-height: 1.15; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #c5a365; }
+.countdown-digit { position: relative; display: block; width: .59em; height: 100%; }
+.countdown-number { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; will-change: transform; }
+@media (max-width: 1100px) and (min-width: 641px) {
+  .top .wrap.executive-nav-body { gap: 14px; padding-inline: 16px; }
+  .executive-nav-brand img { width: 160px; }
+  .executive-navbar .executive-nav-cta { min-width: 180px; padding-inline: 14px; font-size: 15px; }
+  .nav-countdown { gap: 13px; }
+  .nav-countdown-unit { min-width: 31px; }
+  .nav-countdown-unit + .nav-countdown-unit::before { left: -9px; }
+  .nav-countdown-value { font-size: 24px; }
+}
+@media (min-width: 641px) and (max-width: 767px) {
+  .executive-nav-brand img,.executive-nav-body[data-compact='true'] .executive-nav-brand img { width: 128px; }
+}
+@media (max-width: 640px) {
+  #andre, #agenda, #inscricao, #rodape { scroll-margin-top: 130px; }
+  .top .wrap.executive-nav-body { grid-template-columns: minmax(0,1fr) auto; column-gap: 10px; row-gap: 6px; padding: 7px 8px 8px; }
+  .executive-nav-brand img { width: 128px; }
+  .executive-nav-body[data-compact='true'] .executive-nav-brand img { width: 120px; }
+  .executive-navbar .top-right { grid-column: 2; grid-row: 1; }
+  .executive-navbar .executive-nav-cta { min-width: 0; min-height: 44px; padding: 12px 14px; font-size: 14px; }
+  .executive-navbar .executive-nav-cta .layered-action-content { gap: 10px; }
+  .executive-navbar .executive-nav-cta [data-icon] { width: 17px; height: 17px; }
+  .nav-countdown { grid-column: 1/-1; grid-row: 2; justify-self: center; gap: 18px; }
+  .nav-countdown-intro { right: calc(100% + 12px); font-size: 10px; }
+  .nav-countdown-unit { gap: 0; min-width: 30px; }
+  .nav-countdown-value { font-size: 21px; }
+  .nav-countdown-label { font-size: 8px; letter-spacing: 1px; }
+  .nav-countdown-unit + .nav-countdown-unit::before { top: 0; font-size: 18px; }
+}
+@media (max-width: 360px) {
+  .nav-countdown-intro { right: calc(100% + 10px); width: 33px; text-align: right; white-space: normal; }
+  .top .wrap.executive-nav-body { padding-inline: 7px; row-gap: 4px; column-gap: 7px; }
+  .executive-nav-brand img,.executive-nav-body[data-compact='true'] .executive-nav-brand img { width: 108px; }
+  .executive-navbar .executive-nav-cta { min-height: 40px; padding: 10px 11px; font-size: 12.5px; }
+  .executive-navbar .executive-nav-cta .layered-action-content { gap: 8px; }
+  .executive-navbar .executive-nav-cta [data-icon] { width: 15px; height: 15px; }
+  .nav-countdown-value { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .countdown-number { will-change: auto; }
+}

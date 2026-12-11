@@ -1,0 +1,2858 @@
+{
+  "professor": [
+    {
+      "path": "/assets/3cs/corp_hi.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/3cs/corp_hi.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/3cs/corp_hi.png",
+      "sha256": "2bea90d55de8e70220f32830f103228ea115c61043a14d0bc92b721abf217a5f",
+      "bytes": 129799,
+      "width": 1600,
+      "height": 408,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/3cs/elprof_hi.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/3cs/elprof_hi.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/3cs/elprof_hi.png",
+      "sha256": "e8bbbfffb3fb3730058baff8cc322a0fd5bcd9cd469a99356959522bedc9a0da",
+      "bytes": 16292,
+      "width": 627,
+      "height": 300,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/3cs/giovanni.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/3cs/giovanni.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/3cs/giovanni.jpg",
+      "sha256": "ebfdad8d89dbcd95621d873fc5b42e7e604b658213c0569f56029d120bc21c58",
+      "bytes": 40079,
+      "width": 758,
+      "height": 568,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/3cs/mich_hi.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/3cs/mich_hi.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/3cs/mich_hi.png",
+      "sha256": "0f2b780fe96cb13e546f7a1db623922ba459a156054c1bf970c399c7591970d3",
+      "bytes": 20884,
+      "width": 900,
+      "height": 180,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/biogen-oficial.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/biogen-oficial.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/biogen-oficial.svg",
+      "sha256": "a61fa082faf7c3be4be6aea5d677e451a9e34c5d082569019f56fad3134e386a",
+      "bytes": 16839,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/board-meeting.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/board-meeting.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/board-meeting.jpg",
+      "sha256": "92219b10183aa5a4202c30a2b87627119d83862777191fdfd169fc9a61785c6b",
+      "bytes": 117573,
+      "width": 1600,
+      "height": 912,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/client-grid-hatch.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/client-grid-hatch.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/client-grid-hatch.svg",
+      "sha256": "f6c35c4f12de89490342be771416ef379ab96faa71a737875a9fc23d282cd8f2",
+      "bytes": 178,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/albert-einstein.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/albert-einstein.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/albert-einstein.png",
+      "sha256": "ea499e11f95bcd664935ce37dc5c1427726652c5b1afb1df98abae0745316b59",
+      "bytes": 4680,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/baps.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/baps.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/baps.png",
+      "sha256": "fd7cefaaff7337005721df6e028c1091217bfd99c2c1e1f977bd575a01f84abf",
+      "bytes": 7514,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/belenergy.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/belenergy.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/belenergy.png",
+      "sha256": "dc528af21983a838c946d45a4ad5ac039bdb56435a21a92627dbfcc27439223c",
+      "bytes": 3927,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/biogen.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/biogen.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/biogen.png",
+      "sha256": "7806f8f896a4139bf85112d10f1571f89b9edcad50d8336dd6197ec9fb09ef5f",
+      "bytes": 28917,
+      "width": 800,
+      "height": 281,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/bope.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/bope.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/bope.svg",
+      "sha256": "3662ff337b19ab9cfb0f1e084cde00ca7052eb193a151ce13ad760a7cd7e17d4",
+      "bytes": 22004,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/ceape.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/ceape.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/ceape.png",
+      "sha256": "127e260e53e8b86200b7047c073ea87af1c33a32e060b5e5c13dce8d98d02702",
+      "bytes": 14367,
+      "width": 150,
+      "height": 150,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/espm.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/espm.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/espm.png",
+      "sha256": "003aa52bbb3c14a719a4d89eaf79e5791a28a4ddc642594d5c85e013d7e15d76",
+      "bytes": 4517,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/falconi.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/falconi.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/falconi.svg",
+      "sha256": "65fcf3a1f5468099be4bfccdd5cb2d98a7ce878a6f469619f97aadb3487409fa",
+      "bytes": 15969,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/gate.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/gate.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/gate.jpg",
+      "sha256": "06ccf23997ed358468e353ab57567943327c8b01bb12717fb1798cc9f26fb970",
+      "bytes": 14154,
+      "width": 209,
+      "height": 241,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/grupo-atto.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/grupo-atto.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/grupo-atto.png",
+      "sha256": "e67a490d532d5b0baa0df1cf9e15d18f80353cf9960fd8d2205e4b76723d1f63",
+      "bytes": 3969,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/housi-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/housi-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/housi-original.svg",
+      "sha256": "e3369a19c3e325606b090ad604215d0aef4ed737c9e4af2db8a96b0cc433b30f",
+      "bytes": 3588,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/housi.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/housi.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/housi.png",
+      "sha256": "eada6ef2a23b161dcc3260bfd2b12d85489806b2f0a44c6df4b1bb2614eb8fd0",
+      "bytes": 2901,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/ibmec.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/ibmec.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/ibmec.png",
+      "sha256": "088b140fede1e0aa8c07109a1d8e932a57fee171f7cb969e083e118a5b194d5a",
+      "bytes": 3342,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/ifl.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/ifl.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/ifl.png",
+      "sha256": "b8409fab7290c3e17c6586c943759ea69be6a046decb869041156f312506f8ad",
+      "bytes": 3921,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/janssen.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/janssen.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/janssen.png",
+      "sha256": "0a42bec1e8845f26ab50ee3aaa75ff55feb4721fd644f3cbed7c00864ef9a091",
+      "bytes": 3568,
+      "width": 240,
+      "height": 100,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/johnson-johnson.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/johnson-johnson.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/johnson-johnson.png",
+      "sha256": "a735f6c51493d5e39a1bfa053efc71688f114bb35c5c28454b10bb16e7e9e220",
+      "bytes": 12329,
+      "width": 1280,
+      "height": 243,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/kinsol.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/kinsol.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/kinsol.png",
+      "sha256": "2d783ed92014f870b73bded57898dc23fe10b2d9ce9f47f5534afdbc8fb444c6",
+      "bytes": 4994,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/loft.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/loft.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/loft.png",
+      "sha256": "d116bc4453dadd783193deefa183b74170bfefd7718d555c077a0a6858366e01",
+      "bytes": 2751,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/natalia-beauty.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/natalia-beauty.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/natalia-beauty.png",
+      "sha256": "01c467409765f5d24f2690c4b2803c6349e2da8b12e1ce10ef232435ce7fe6b2",
+      "bytes": 4567,
+      "width": 240,
+      "height": 100,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/novo-nordisk.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/novo-nordisk.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/novo-nordisk.svg",
+      "sha256": "eba20273fc7ce416bd21751e3a01f5b9c03b478031bb6c4ab2e8a265c3178f81",
+      "bytes": 9253,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/renovabr.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/renovabr.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/renovabr.png",
+      "sha256": "1e3a2deea407b0ba73f8e7bb1a42e512bc23e3c84344851a84d6969e1b06122c",
+      "bytes": 3337,
+      "width": 240,
+      "height": 100,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/rondonia.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/rondonia.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/rondonia.png",
+      "sha256": "bb6d0068d6bcb5bb8810efe1d3a039e154ba98ff6c06ab7036f5705fbd01a8bc",
+      "bytes": 6410,
+      "width": 240,
+      "height": 100,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/sebrae.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/sebrae.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/sebrae.png",
+      "sha256": "6d27586aa75dd27531a0f673f26cf41bf3d3a1c8f178b74d74d084fe078756af",
+      "bytes": 3845,
+      "width": 240,
+      "height": 100,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/usp.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/usp.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/usp.png",
+      "sha256": "cafe1fc3abddb0c90063d5b62b7fe85dfa091ea47729d4c30ab53e88a122063e",
+      "bytes": 3067,
+      "width": 217,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/vivo.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/vivo.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/vivo.png",
+      "sha256": "9a4ef13b9a6d5fd5921b7097af47b55f7800d4477c4af830e661606252b3d840",
+      "bytes": 3387,
+      "width": 240,
+      "height": 100,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-clientes/weg.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-clientes/weg.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-clientes/weg.png",
+      "sha256": "204b0cae51dc39a4140a08c7901cf15ef8a0377f8ad3c21eb8411499901f932a",
+      "bytes": 742,
+      "width": 202,
+      "height": 85,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-oficial.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-oficial.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-oficial.svg",
+      "sha256": "429f2fbdce50b679d2ea8817a12655dda8b72c201119473cd1130d7609b054ec",
+      "bytes": 21104,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/el-professor-on-light.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/el-professor-on-light.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/el-professor-on-light.svg",
+      "sha256": "49669a903be6076a6fa96ce27a8dc653bcba278e8691919b42dbb1ee1bbd46ff",
+      "bytes": 20991,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/falconi-oficial.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/falconi-oficial.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/falconi-oficial.png",
+      "sha256": "2aa217ea3cb29016f196dda9db2d47013b42f51e81377d3cfd35cbfd18aea86a",
+      "bytes": 4383,
+      "width": 200,
+      "height": 50,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/falconi-oficial.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/falconi-oficial.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/falconi-oficial.svg",
+      "sha256": "e029b4598d217cb5f8e236b05f85bd172c0f36f21c9acea77c37cb960d85ddd9",
+      "bytes": 1814,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/fonts/newsreader-latin.woff2",
+      "url": "https://elprofessor.michiganidiomas.com.br/assets/fonts/newsreader-latin.woff2",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/fonts/newsreader-latin.woff2",
+      "sha256": "6e4f2958c3a7c4a80acde4e5a679abe7e01bc1e30b92be3c7a8b696ef401d101",
+      "bytes": 132000,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/source-sans-3-latin.woff2",
+      "url": "https://elprofessor.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2",
+      "sha256": "7a19a7027e125257d310c6dbd78ae3a30b5ea1e3794d60b12bb28227a003bfda",
+      "bytes": 28740,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/giovanni-begossi.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-begossi.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-begossi.jpg",
+      "sha256": "43058b9bacb969b5193ef4653fe07d9796cbd3e624283938afd8ca7fd0285b39",
+      "bytes": 86463,
+      "width": 1024,
+      "height": 1280,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-hero-oficial.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-hero-oficial.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-hero-oficial.webp",
+      "sha256": "51a5b04f051f5fda0499bdbbe2ebe6e655b0ddfb54d74fd430fcf6b97f067221",
+      "bytes": 188836,
+      "width": 1600,
+      "height": 2400,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-palco-oficial.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-palco-oficial.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-palco-oficial.webp",
+      "sha256": "9c87e78bfedf8dd4364aafe240992572a0782fc1453850894e4d4e1c4a752921",
+      "bytes": 173836,
+      "width": 1600,
+      "height": 1067,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-palco/marcante-club.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-palco/marcante-club.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-palco/marcante-club.webp",
+      "sha256": "7768bf38ca8357404e0d9c88d993b45bdd3d6be2b0ea6efb5357fcd2a26b5cfa",
+      "bytes": 106606,
+      "width": 1200,
+      "height": 1800,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-palco/palco-apresentacao.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-palco/palco-apresentacao.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-palco/palco-apresentacao.webp",
+      "sha256": "63bfe196a9d40cc25e78e48c3684f4773d356bda5e6507ca2f563d98d8beab3c",
+      "bytes": 247760,
+      "width": 1800,
+      "height": 1200,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-palco/palco-comunicacao.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-palco/palco-comunicacao.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-palco/palco-comunicacao.webp",
+      "sha256": "3e58c6b63c60596b51ed871b87fabe7e5cf8ad9f693271f50c10110bee187a60",
+      "bytes": 151238,
+      "width": 1800,
+      "height": 1200,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-palco/palco-oratoria.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-palco/palco-oratoria.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-palco/palco-oratoria.webp",
+      "sha256": "53cdcc8f7c3deafb984652a9b983d329e90d8ddf59239923082a4b192de3abfe",
+      "bytes": 221062,
+      "width": 1800,
+      "height": 1200,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/giovanni-retrato-oficial.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/giovanni-retrato-oficial.webp",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/giovanni-retrato-oficial.webp",
+      "sha256": "3ec2f487ce02679e573f2842b80ea4d65294954934c8f12d3b686d638af9d9e2",
+      "bytes": 52146,
+      "width": 1100,
+      "height": 1650,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/hero-speaker.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/hero-speaker.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/hero-speaker.jpg",
+      "sha256": "0438583e7baf546d2c9f22008ae800985648a96a0ad5a8d28e8a5687e7cddfde",
+      "bytes": 104644,
+      "width": 1600,
+      "height": 1200,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/inter-latin.woff2",
+      "url": "https://elprofessor.michiganidiomas.com.br/assets/inter-latin.woff2",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/inter-latin.woff2",
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "bytes": 48256,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/johnson-johnson-oficial.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/johnson-johnson-oficial.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/johnson-johnson-oficial.svg",
+      "sha256": "f3f08c93ca7404ea061ae2581918b2d9bf4327d9cc9b70f28ecc753637ef98e4",
+      "bytes": 6412,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/manifesto-desktop-v2.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/manifesto-desktop-v2.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/manifesto-desktop-v2.jpg",
+      "sha256": "42e6749a200fb7e9805803f57de0350ce86a484e01ff127f18f94518a2f19e10",
+      "bytes": 31506,
+      "width": 1280,
+      "height": 720,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/manifesto-mobile-v2.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/manifesto-mobile-v2.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/manifesto-mobile-v2.jpg",
+      "sha256": "6ccaf1936d1aaa1827bb6f048e30eb46f1edf5f5cc24ccb8b7157539a537e2af",
+      "bytes": 20849,
+      "width": 540,
+      "height": 960,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/agis.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/agis.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/agis.png",
+      "sha256": "1cf9ff1d38885e4b8a57032fd290150f03c82ac0fc05b15e85c90981865c6991",
+      "bytes": 1968,
+      "width": 121,
+      "height": 73,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/agrosalles.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/agrosalles.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/agrosalles.png",
+      "sha256": "357f48a3fc8493528c0c271cc35fe5e750792ea9547ceefcbefa70f67dc87aa2",
+      "bytes": 3806,
+      "width": 244,
+      "height": 154,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/ambev-bees.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/ambev-bees.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/ambev-bees.png",
+      "sha256": "8abf922dfbbf323c0049103c62aa21ca94fdd952a74ee1bb4c29dbea11f8212c",
+      "bytes": 1905,
+      "width": 156,
+      "height": 106,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/ambev-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/ambev-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/ambev-original.svg",
+      "sha256": "baeb7db5ac26adf3f767bfe21b364e61003b1cceaee9e6d2e258008f6b5189a3",
+      "bytes": 1973,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/basf-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/basf-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/basf-original.svg",
+      "sha256": "6e38285e3fbfd59c74507422921c17cdf3aa1eea2361aa62c8b868eed19f3cbe",
+      "bytes": 11172,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/basf.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/basf.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/basf.png",
+      "sha256": "73e1ce9de2666c267e50d8521ffc9a6616a4f32d868f93b1c2c1b2f655189b7f",
+      "bytes": 1362,
+      "width": 142,
+      "height": 55,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/brascabos.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/brascabos.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/brascabos.png",
+      "sha256": "389ac28927ca78630d8baa8c9314665de3c5fdc9a416d2cdf148cc41f45e226e",
+      "bytes": 1804,
+      "width": 141,
+      "height": 66,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/brp-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/brp-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/brp-original.svg",
+      "sha256": "275cfa56864f2e984b5e021c27294e4dec1373ca064b5f0e2205114490b3fe65",
+      "bytes": 2213,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/brp.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/brp.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/brp.png",
+      "sha256": "f691d92a1b7c7cbf17ace0aca1e3317586cea16ef8d6d94021be24d95253d081",
+      "bytes": 1770,
+      "width": 87,
+      "height": 87,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/chr-hansen.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/chr-hansen.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/chr-hansen.png",
+      "sha256": "117f68d2e3d138078bc89c0867f5f958c90415e10386393c82da19ed84f60090",
+      "bytes": 817,
+      "width": 127,
+      "height": 38,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/ci-and-t-hires.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/ci-and-t-hires.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/ci-and-t-hires.png",
+      "sha256": "fab3ccba3a4706ea425e900bf5715cfaf334d42cd0c403ad9dfe124bf6c00c2c",
+      "bytes": 15456,
+      "width": 901,
+      "height": 507,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/ci-and-t.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/ci-and-t.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/ci-and-t.png",
+      "sha256": "fc8d99c74e0002a330f455a4c67b7126632629eb897ba0deaf2c076a2113b497",
+      "bytes": 993,
+      "width": 122,
+      "height": 68,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/eagleburgmann-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/eagleburgmann-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/eagleburgmann-original.svg",
+      "sha256": "5e370c302237c2fa3c9716bc41c33f0ae7f533efbdb6920f9877ee8d078f672f",
+      "bytes": 13940,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/eagleburgmann.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/eagleburgmann.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/eagleburgmann.png",
+      "sha256": "1cc090dba241064561574225fb08053d445b7f27c639b8fbc0005c29e69908ab",
+      "bytes": 1110,
+      "width": 149,
+      "height": 27,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/grupo-nc.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/grupo-nc.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/grupo-nc.png",
+      "sha256": "35e1881f836aa04fa7a5d92cf851d1ef254f1ef83000d337be0e3f10b01ae845",
+      "bytes": 1458,
+      "width": 209,
+      "height": 42,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/kemin-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/kemin-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/kemin-original.svg",
+      "sha256": "7ccc81164a175396d7101a2e9241a13bf29b6243b130e6a9485c2f2ec80d324e",
+      "bytes": 6164,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/kemin.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/kemin.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/kemin.png",
+      "sha256": "15b8ce449c6715532ffffb195303597abfbed1a2ed2ede73cfe1506f67400ae6",
+      "bytes": 1281,
+      "width": 144,
+      "height": 57,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/krebs-original.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/krebs-original.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/krebs-original.png",
+      "sha256": "1e3e053f210c4b5700a567c7608f2be3e1fff5065c58f8502e0647dd84179486",
+      "bytes": 1173,
+      "width": 220,
+      "height": 110,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/krebs.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/krebs.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/krebs.png",
+      "sha256": "27ed8f3afe5a34fd7409d075fcb99e49a0b6379f9c4ec1bc2baa5dd1372cc553",
+      "bytes": 2148,
+      "width": 266,
+      "height": 60,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/lenovo-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/lenovo-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/lenovo-original.svg",
+      "sha256": "57d0b0f267db4f5732738c26c98d944e4f1eb87672f8070d1a6eb75e2f40f18d",
+      "bytes": 2284,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/lenovo.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/lenovo.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/lenovo.png",
+      "sha256": "43baa24c21e914d81a71908db9221e1a9874093593d3333b0ef606191336b529",
+      "bytes": 858,
+      "width": 127,
+      "height": 42,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/motorola-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/motorola-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/motorola-original.svg",
+      "sha256": "e07b2fe3f0995c4f71a486cca127342a4332ee027b222c76452a481c447e2f3c",
+      "bytes": 10828,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/motorola.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/motorola.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/motorola.png",
+      "sha256": "600a515f10dda47b27acad088e6f1de514da7e30274d05c58fa527f34eff099b",
+      "bytes": 1371,
+      "width": 135,
+      "height": 34,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/omron-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/omron-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/omron-original.svg",
+      "sha256": "8b3c9a96ddabc1a379024e227bf26ee193a08605d1db260c75482993cc71e80a",
+      "bytes": 1117,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/omron.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/omron.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/omron.png",
+      "sha256": "bb7f84c45a43a4a475765134b4c610d088b9f3ebb5e22169e3bc12bdbfa5a4c2",
+      "bytes": 1076,
+      "width": 171,
+      "height": 43,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/sidi.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/sidi.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/sidi.png",
+      "sha256": "bf6837d3ae1a216685089d8000b76aff9e7dbd94478053b4ee3b5dc9f03f9d47",
+      "bytes": 9624,
+      "width": 1000,
+      "height": 348,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/tigabytes.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/tigabytes.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/tigabytes.png",
+      "sha256": "179453f3511f3f3ebdfd774d61f95743ef143de4420394a35df15f2ae8676356",
+      "bytes": 1881,
+      "width": 163,
+      "height": 32,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/vale-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/vale-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/vale-original.svg",
+      "sha256": "9df9e30540c41a9202d67784471914b8b0912bbf27d05c31bd544013383a97bf",
+      "bytes": 1841,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/vale.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/vale.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/vale.png",
+      "sha256": "5895184029c9dd7a0a54b1d4bc31c5708fb1037f0d1775a5f341a2e0e12e3b3b",
+      "bytes": 1429,
+      "width": 185,
+      "height": 87,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/vallourec.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/vallourec.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/vallourec.png",
+      "sha256": "223cffbe00ceb061fda2bf62fdbb8b8e68b011258a9c58870d130aff739aed92",
+      "bytes": 2168,
+      "width": 219,
+      "height": 51,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/venturus-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/venturus-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/venturus-original.svg",
+      "sha256": "69c4ca8869010e14c92aaed145ee70cb3fa4e2b903e85115b3fdf57fc99f1235",
+      "bytes": 6446,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/venturus.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/venturus.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/venturus.png",
+      "sha256": "0b23ffa3981527c051bca6a26efdfc43ac2a34d691f15505d5a96f6ba5615fa7",
+      "bytes": 6468,
+      "width": 1000,
+      "height": 562,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/vermeer-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/vermeer-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/vermeer-original.svg",
+      "sha256": "746822e499104595df1e99bad4d4e8f8cfef5d830d21ce5e9a5f9cb5e58a7d44",
+      "bytes": 25130,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/vermeer.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/vermeer.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/vermeer.png",
+      "sha256": "d97697fcf00d85de7ec5b5ba9357afa45f6703dda368c8cf2675e76497385f0f",
+      "bytes": 1437,
+      "width": 168,
+      "height": 45,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/weidmann-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/weidmann-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/weidmann-original.svg",
+      "sha256": "e3887d3a074baa0f4fd487f48cf20e42a246062fdce17a55e8911aa77f082d73",
+      "bytes": 1687,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/weidmann.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/weidmann.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/weidmann.png",
+      "sha256": "e064ac5d1be04806f2235870cb2cbaf4aa3dd89c58e9076ac085c7d95bb2135d",
+      "bytes": 993,
+      "width": 138,
+      "height": 21,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/westrock-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/westrock-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/westrock-original.svg",
+      "sha256": "6706b9d728f1351b5fc03d4e4ae102cc1280a4923574371603ec8a644eed31a5",
+      "bytes": 2648,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clientes/westrock.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-clientes/westrock.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-clientes/westrock.png",
+      "sha256": "2c3b8be91a5c593ccd41254feb7894f5c451fda077959cff791ac250f48112ef",
+      "bytes": 1474,
+      "width": 149,
+      "height": 33,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-corporate-light-background.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-corporate-light-background.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-corporate-light-background.svg",
+      "sha256": "7a40dbe1dd341fdcb1f3a3ef533ed770c5b2af1296bca93d4b5bed20a5cef624",
+      "bytes": 37455,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-corporate-official.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-corporate-official.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-corporate-official.svg",
+      "sha256": "3903138d9dcc43613d0141d07cdda80a9189c9ef80b5b48b0854a677a0ae0bf8",
+      "bytes": 37686,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/facebook.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-footer/facebook.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-footer/facebook.svg",
+      "sha256": "4135f46ad45dab6f44385a517dbc50a1af6d93b035b326065cd0d1417f9cecd4",
+      "bytes": 471,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/instagram.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-footer/instagram.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-footer/instagram.svg",
+      "sha256": "ad2122daf319b09545b350a20a6ce41fd2ddcdcb3328a5ed253658a8639a26b9",
+      "bytes": 2222,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/linkedin.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-footer/linkedin.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-footer/linkedin.svg",
+      "sha256": "5de25415585c55aa4ced5b4d58ac101a7c029d026e834759cd4c3c68d6825231",
+      "bytes": 1023,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/tiktok.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-footer/tiktok.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-footer/tiktok.svg",
+      "sha256": "ac764828a0c6b53a7f36dc573044e0437e2f6c0c1752c3b92d960948eb0449e1",
+      "bytes": 1097,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/wordmark.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-footer/wordmark.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-footer/wordmark.svg",
+      "sha256": "a7c1fa928c57b4c1ceca51b920efc9aca57cc31f1e12ccc02fd9b0f93eb8886d",
+      "bytes": 22907,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/youtube.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-footer/youtube.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-footer/youtube.svg",
+      "sha256": "4ee636aba49955d73d160bde28b19038508f9a0e92f1428d5e929c1b6f92912d",
+      "bytes": 800,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-official-dark.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-official-dark.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-official-dark.svg",
+      "sha256": "087531596ba93dc7080ce7dbe97abbb38226042c29e340a2ac52061a5a2e8c32",
+      "bytes": 13845,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-official.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/michigan-official.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/michigan-official.svg",
+      "sha256": "a8775d4d6df4e3d078e622e8731ae079b5c13daa3dd606948a5420d2f13343ae",
+      "bytes": 13875,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/ambev.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/ambev.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/ambev.svg",
+      "sha256": "34f86e00d0c133953290b7f66e047927f638385355fcf611c3d9c1dceb1bb070",
+      "bytes": 1998,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/basf.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/basf.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/basf.svg",
+      "sha256": "da88c387dbdf406254d087727e503335ddd6909afb8cf6d0d6a699cdf5ea23db",
+      "bytes": 1539,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/biogen.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/biogen.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/biogen.svg",
+      "sha256": "2e8801789b92610a7e53d108f9aea8abeca258836c4de18840c35a7e25b8ff3c",
+      "bytes": 53939,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/brp.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/brp.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/brp.svg",
+      "sha256": "bdf93cd2a175f5ee5d14b42514a84c449003ac9bc6e1cf672fc00940265edaa5",
+      "bytes": 2228,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/ci-and-t.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/ci-and-t.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/ci-and-t.svg",
+      "sha256": "17c117d82c248d0cb2b717ab46f818bd98b96e28cd96ea10c661d9493e5170d7",
+      "bytes": 28390,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/falconi.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/falconi.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/falconi.svg",
+      "sha256": "a0cee6b9ca2dc738211739e94599a9b7ff6b912420d412e6ce33b4a933722d0e",
+      "bytes": 15969,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/housi.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/housi.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/housi.svg",
+      "sha256": "2492368ee31d156cc5ff4f60a33ead15776290907a4786cd71fc0dfef3a50c55",
+      "bytes": 3588,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/johnson-johnson.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/johnson-johnson.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/johnson-johnson.svg",
+      "sha256": "638a8c3e13b28018f28c650e5cee727daae9424d8c339c5949fcb86acfb42d2e",
+      "bytes": 24204,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/lenovo-vector.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/lenovo-vector.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/lenovo-vector.svg",
+      "sha256": "7cabca586acc778458ffe10624c5b73ccfbce5394fb72830a93610c4ac2b2bb6",
+      "bytes": 2377,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/loft.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/loft.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/loft.svg",
+      "sha256": "6078671c4125b603e5853c36df5ac1fc14d1ce99d79ec558fb6c4c7c533a418d",
+      "bytes": 11445,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/motorola.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/motorola.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/motorola.svg",
+      "sha256": "569f8e15c252331288cf3a48437b8a3dc74e90c9ef51346d3307425fd89366e8",
+      "bytes": 10850,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/novo-nordisk.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/novo-nordisk.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/novo-nordisk.svg",
+      "sha256": "3905d5134ec518c8b97b250e2f1eebea23ac7bf5ca99ea9e3e9097ce239615bd",
+      "bytes": 9253,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/omron.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/omron.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/omron.svg",
+      "sha256": "28d6839616c1069ef3af37f6a9f9065ec8245195126eb11e95424cfbc967b7b9",
+      "bytes": 1117,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/vale.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/vale.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/vale.svg",
+      "sha256": "5df03df13dd9f5a0995189df0e0ebee12b6bf6f75adb62d2384ddbdcf7a21896",
+      "bytes": 1841,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/vallourec.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/vallourec.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/vallourec.svg",
+      "sha256": "7fb39879e0b9078a9ad280c77db8be7471b7545805c1b41a08b910c96002d76b",
+      "bytes": 18237,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/vermeer.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/vermeer.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/vermeer.svg",
+      "sha256": "eb82f81b2c1858aa46642b61f30efafede56cc5b7a0c60c9305c7fdca37a5e57",
+      "bytes": 25055,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/vivo.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/vivo.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/vivo.svg",
+      "sha256": "55e32689a69793ecb59be308697de5a567b3746bb17ce36b5754c5772dbd277a",
+      "bytes": 12276,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-gold/weg.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-gold/weg.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-gold/weg.svg",
+      "sha256": "ec84e24b1cc52430f9e71ce13dd78ebf63e5c8a2092ea28ed224b9f69c2b3c6d",
+      "bytes": 8748,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/ambev.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/ambev.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/ambev.svg",
+      "sha256": "d2aae2faf72d9f7ca945e69ed347153c1aad9b15664dd111e8e4f1d42cf0064c",
+      "bytes": 1998,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/basf.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/basf.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/basf.svg",
+      "sha256": "97bf6aa337c69538513c3aca666222b5b49dac4b6db58ee242237f6cedd466cf",
+      "bytes": 1539,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/biogen.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/biogen.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/biogen.svg",
+      "sha256": "77a99d983132237e076a13f6ffd013b4dc0286649e8140ed288cecd02e242d38",
+      "bytes": 39807,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/brp.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/brp.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/brp.svg",
+      "sha256": "4cacc56a4e41efa9bdc8f1cada733234f3044e8c51639c7d2d892efe01b34c9d",
+      "bytes": 2228,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/ci-and-t.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/ci-and-t.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/ci-and-t.svg",
+      "sha256": "0c953a74e5819821b777c1cc8a0f02e11df9455dca5708af0f400e178d4b24c6",
+      "bytes": 21324,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/falconi.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/falconi.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/falconi.svg",
+      "sha256": "3c1774299443caaa3110e45f96df17a06fa1e378e8f49c503bacb0f4641a7b8d",
+      "bytes": 15969,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/housi.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/housi.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/housi.svg",
+      "sha256": "a1b23dba42fca28b7285217a7f51689290d3e21c32ad2a6433df36da18bdc714",
+      "bytes": 3588,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/johnson-johnson.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/johnson-johnson.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/johnson-johnson.svg",
+      "sha256": "0dac8fb2d89fc09357b3fa9c7dcf384276947dd4b09c9917158f3a5a1dea99ab",
+      "bytes": 17138,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/lenovo-vector.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/lenovo-vector.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/lenovo-vector.svg",
+      "sha256": "a0b96d1d4875e51a49c6a65b43903bb0c82a5503c24b60e15bb94e3d4d5d8a9d",
+      "bytes": 2377,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/loft.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/loft.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/loft.svg",
+      "sha256": "0c6b89ea15fd0baaa83be20937024c97f761a4cf97321eb2c626c28a4fca444e",
+      "bytes": 4379,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/motorola.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/motorola.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/motorola.svg",
+      "sha256": "c2096f6c8633dc2ce364b2e2c12f78d605502cf68233042f8f7c313acd75a99c",
+      "bytes": 10850,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/novo-nordisk.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/novo-nordisk.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/novo-nordisk.svg",
+      "sha256": "efedbc112ef8fe90df93d0a4105c61996658be76a5a0ff7300a01a8bf1e7eaa1",
+      "bytes": 9253,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/omron.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/omron.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/omron.svg",
+      "sha256": "f6521229a1d2b887a017c142057b3ecb8f2797bf800f33e8ce4ee3e755cad31d",
+      "bytes": 1117,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/vale.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/vale.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/vale.svg",
+      "sha256": "208500c01c9c28fc59bb68e4ce4068d109cdf29fed597c87a8795140891f9faf",
+      "bytes": 1841,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/vallourec.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/vallourec.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/vallourec.svg",
+      "sha256": "2d3fd239fa712a2f755c8f36557ccf5bd11d4ecba60f23894d81538c32da76e0",
+      "bytes": 4105,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/vermeer.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/vermeer.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/vermeer.svg",
+      "sha256": "2cbccb2c1be6fca21cb8f21a2a5a69dea09bf2b7a94d40a8ad9cf16f9646f9a6",
+      "bytes": 25055,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/vivo.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/vivo.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/vivo.svg",
+      "sha256": "9b9eaec5a81ad036bca61b0ad7b5ab104f1359e8e822273d300873994f37f986",
+      "bytes": 5210,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/partner-clientes-tonal/weg.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/partner-clientes-tonal/weg.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/partner-clientes-tonal/weg.svg",
+      "sha256": "a00029971ae388f599931743726f82e766af770db9afddf919113212be070f21",
+      "bytes": 1682,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/video-apresentacao-thumb.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/video-apresentacao-thumb.jpg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/video-apresentacao-thumb.jpg",
+      "sha256": "6719d2d714a406218987b0105eaf00143252c93b114c33023aa3af9449ba896b",
+      "bytes": 51057,
+      "width": 848,
+      "height": 480,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/webinar/el-professor.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/webinar/el-professor.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/webinar/el-professor.png",
+      "sha256": "67774b88dfee9e6fd91c7ea2883793f964d30fd97dacabfd49562b99b0277d93",
+      "bytes": 27957,
+      "width": 372,
+      "height": 178,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/webinar/humanship.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/webinar/humanship.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/webinar/humanship.png",
+      "sha256": "544825540c5607a14cea6a5cac478a3aaf88af35df067a9bf8052ff7d3b11ce5",
+      "bytes": 19055,
+      "width": 352,
+      "height": 117,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/webinar/michigan.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/webinar/michigan.png",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/webinar/michigan.png",
+      "sha256": "dac77ffff4779a29c78e0878de3f0fb9d97700fba1bb4a9268e39645a912b2dc",
+      "bytes": 16689,
+      "width": 600,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/whatsapp-michigan-original.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor/assets/whatsapp-michigan-original.svg",
+      "scope": "professor",
+      "sourceUrl": "https://elprofessor.michiganidiomas.com.br/assets/whatsapp-michigan-original.svg",
+      "sha256": "8cf7e01d27c83f928620b93532b2f2323d127c7210a4b2416fce5a7cc10fe724",
+      "bytes": 2211,
+      "kind": "image"
+    }
+  ],
+  "webinar": [
+    {
+      "path": "/assets/calendar/apple.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/calendar/apple.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/calendar/apple.svg",
+      "sha256": "23e2b269431848196dff7567f9e84c7b8b4d73d07352c2466884b05b0d118fc1",
+      "bytes": 665,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/calendar/googlecalendar.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/calendar/googlecalendar.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/calendar/googlecalendar.svg",
+      "sha256": "f2262de215f33f5a3e75dbbdcfe4d1bf5788cf5590edf39e67135ee6dbf9416a",
+      "bytes": 1225,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/calendar/microsoftoutlook.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/calendar/microsoftoutlook.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/calendar/microsoftoutlook.svg",
+      "sha256": "345298ec7c2c078774953cae430987a6d094fd155e3932af847400d3f94cd74f",
+      "bytes": 1034,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwAT9nA2.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwAT9nA2.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwAT9nA2.woff2",
+      "sha256": "cd3d9beabd6f8b1fe8726281516753faf2b6abbc1b0c22e68d148f81a597d9eb",
+      "bytes": 32196,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+      "sha256": "c58f9d530baa7e96355f444502eca739d5eefa0f328f3d635b73648373214629",
+      "bytes": 79716,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwcT9nA2.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwcT9nA2.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwcT9nA2.woff2",
+      "sha256": "94fd1ce2533a7db49fac13877633836edee820d2af40a0f1929d30c06e9dcacb",
+      "bytes": 33184,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwgT9nA2.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwgT9nA2.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwgT9nA2.woff2",
+      "sha256": "f21ed36275ab20b74f0301ca70abf63cc3ab7addd294665486f946a09465e243",
+      "bytes": 18620,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwkT9nA2.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwkT9nA2.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwkT9nA2.woff2",
+      "sha256": "4ee1c3b9f5a9e1e6d0de25553e221995286c4f414d966ff88b044edbd2e2b44d",
+      "bytes": 43992,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwoT9nA2.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwoT9nA2.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwoT9nA2.woff2",
+      "sha256": "cd92c8740f77f482bcd39e831fa7b1445589e9203cc9edb39fd49435d8976257",
+      "bytes": 146460,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwsT9nA2.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwsT9nA2.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwsT9nA2.woff2",
+      "sha256": "d102ea2c86a59e30a0c647a30791e251bf6701492a50549d1cdcf8a643fbbc98",
+      "bytes": 16216,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvhYwYL8g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvhYwYL8g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvhYwYL8g.woff2",
+      "sha256": "93c5ac80e25cda1cf289206c724027eeb187c9d398106f0079a912cbe80616ce",
+      "bytes": 30200,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcviYwY.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcviYwY.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcviYwY.woff2",
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "bytes": 72920,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvmYwYL8g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvmYwYL8g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvmYwYL8g.woff2",
+      "sha256": "e1dea13a93c69f52837e370541ffe132508352666e9288ab910f2c422f4b9b50",
+      "bytes": 29636,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvsYwYL8g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvsYwYL8g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvsYwYL8g.woff2",
+      "sha256": "5e6d4fe9d9f4bff8b2a2469d25ab19576bb85331e22c6ed51398e16f95d56a9c",
+      "bytes": 133336,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvtYwYL8g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvtYwYL8g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvtYwYL8g.woff2",
+      "sha256": "935ab355938e6cd9b5fa39f2c3250ee16f3b08807c65dc4162356b50dbc8c7a2",
+      "bytes": 15268,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvuYwYL8g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvuYwYL8g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvuYwYL8g.woff2",
+      "sha256": "e0f32d9ee75a83f4031e1a7bc8926f962278e282d3535be7d8dbeb3bd62914b5",
+      "bytes": 17376,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvvYwYL8g.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvvYwYL8g.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvvYwYL8g.woff2",
+      "sha256": "e3a8d2d7497a325b85c2e0c9d931ba1741415d23d1f828ebc5ce8c116dab44e8",
+      "bytes": 41520,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/archivo-latin.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/archivo-latin.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/archivo-latin.woff2",
+      "sha256": "8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967",
+      "bytes": 34928,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/barlow-semicondensed-700.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-700.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-700.woff2",
+      "sha256": "fb958c8c20a05552ac8a85d925d96028d52565792650e941a5fe96b6997aa5cb",
+      "bytes": 23244,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/barlow-semicondensed-800.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-800.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-800.ttf",
+      "sha256": "a8096d0dc3ff22ea015d63f436a6856a69e402c12da9991f4a40f2c0bedf44ee",
+      "bytes": 112096,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/barlow-semicondensed-800.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-800.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-800.woff2",
+      "sha256": "a4f4f353506e6c61f9070de26d34a872ab32aeb1b9b318303732c22941755666",
+      "bytes": 23192,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/bricolage-grotesque-800.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/bricolage-grotesque-800.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/bricolage-grotesque-800.woff2",
+      "sha256": "38206b0a37563bb38ac239992d0e0f6cc4ccafba49f3357420995cddcee65126",
+      "bytes": 38884,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-italic-500.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-italic-500.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-italic-500.ttf",
+      "sha256": "f0f1d28363e3a64ef7ed59937b268494ad5e55e76b2c77eaab2f94c80cce17c9",
+      "bytes": 328764,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-italic-600.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-italic-600.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-italic-600.ttf",
+      "sha256": "5b6f0c6f26e5c554a64cdcc3a9b5d802b7f9aec6206f1dbcfcdcad7b5860a2a9",
+      "bytes": 329620,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-normal-400.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-400.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-400.ttf",
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "bytes": 324820,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-normal-500.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-500.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-500.ttf",
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "bytes": 325304,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-normal-600.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-600.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-600.ttf",
+      "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "bytes": 326048,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-normal-700.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-700.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-700.ttf",
+      "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+      "bytes": 326468,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/inter-normal-800.ttf",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-800.ttf",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/inter-normal-800.ttf",
+      "sha256": "eec66af7f2337bd34fe6e801cf92ededcb57a20c0d7bc40a61d4eefcbe3dd40c",
+      "bytes": 327324,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/source-sans-3-latin.woff2",
+      "url": "https://webinar.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2",
+      "sha256": "7a19a7027e125257d310c6dbd78ae3a30b5ea1e3794d60b12bb28227a003bfda",
+      "bytes": 28740,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/images/agis.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/agis.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/agis.png",
+      "sha256": "4bd38d1c5f7f5e88974c124da111198a6209bc7b92d3121e33545c8c43816ac8",
+      "bytes": 25895,
+      "width": 199,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/agrosalles.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/agrosalles.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/agrosalles.png",
+      "sha256": "da7962daf9e24e7e962fc1f79fbf9d1690f6976f8531ca2f2af159261844dc11",
+      "bytes": 7802,
+      "width": 223,
+      "height": 132,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/ambev.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/ambev.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/ambev.svg",
+      "sha256": "34f86e00d0c133953290b7f66e047927f638385355fcf611c3d9c1dceb1bb070",
+      "bytes": 1998,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/andre-contour-mask.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/andre-contour-mask.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/andre-contour-mask.svg",
+      "sha256": "e1b2b61c9023d9d9eed3a623e69fd3999670cd9e8e64c80ac994087805dc1323",
+      "bytes": 147454,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/andre-genovese.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/andre-genovese.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/andre-genovese.jpg",
+      "sha256": "ddd066df6361ec6b91711f6d653b63cf7cce4ef2ed0475d4073a6bda0c7f3221",
+      "bytes": 131202,
+      "width": 853,
+      "height": 1066,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/andre-hero-cutout.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/andre-hero-cutout.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/andre-hero-cutout.png",
+      "sha256": "3356cb49d88cf72d32ac948e8cd242fb2f3bc02ac47a314bbfa8d89b3829dd67",
+      "bytes": 1553854,
+      "width": 1088,
+      "height": 1445,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/andre-oval-mask.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/andre-oval-mask.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/andre-oval-mask.svg",
+      "sha256": "450d35db2eb8874878f1b9ccb27c91ac9ccd5e7ff9c4ff3cf2b9ced7a120b6eb",
+      "bytes": 4013,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/andre-tone.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/andre-tone.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/andre-tone.svg",
+      "sha256": "3bf13186f2686d721a4681293e630bdeb7e7ed10a02c9f2b97fc9bfefe507d6b",
+      "bytes": 882,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/basf.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/basf.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/basf.svg",
+      "sha256": "bd869ff667f014e015144790e4dea7a9540be61e0349ebca4d319973c40f3bb4",
+      "bytes": 1520,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/brascabos.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/brascabos.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/brascabos.png",
+      "sha256": "3adadbb0c490de694610d2360fabe236f1c5604f98d82d0d6741982f191aaa89",
+      "bytes": 45099,
+      "width": 306,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/brp.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/brp.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/brp.png",
+      "sha256": "b4ab7ef20d06363b1f460507d5843e0ea81a58f6d9a88aa46c95b07a6521249e",
+      "bytes": 18712,
+      "width": 120,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/chr-hansen.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/chr-hansen.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/chr-hansen.png",
+      "sha256": "f7837fa886e2a7c2523178f4e756e4e6fcbbb0826ad8942a4a6d7e739b076cbc",
+      "bytes": 35788,
+      "width": 401,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/ci-t.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/ci-t.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/ci-t.png",
+      "sha256": "5e8adbe1944359bb45791264b1cdedc9f2e8af9a14e96ee433551a07132abcde",
+      "bytes": 47188,
+      "width": 367,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/eagleburgmann.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/eagleburgmann.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/eagleburgmann.png",
+      "sha256": "063d0c1755f77eecf1e96a185f7dc8d2032eaafc142834df682fb9c36dc97ea2",
+      "bytes": 105812,
+      "width": 735,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/grupo-nc.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/grupo-nc.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/grupo-nc.png",
+      "sha256": "c07a3ede84840a1f8ea1f009058ba3b18edf4c3c77b1931aa9fd848c1c584e6c",
+      "bytes": 53897,
+      "width": 597,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/hero-xadrez.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/hero-xadrez.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/hero-xadrez.jpg",
+      "sha256": "5d07921e138714c2e6e6454da9ed33f96bf5d52e977ad643586cacc41576d290",
+      "bytes": 71699,
+      "width": 1508,
+      "height": 1515,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/kemin.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/kemin.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/kemin.png",
+      "sha256": "c6192d4579ef49cf160112a9aec68c66651424412d1ca60e0f21418221bfbbc9",
+      "bytes": 50179,
+      "width": 382,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/krebs.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/krebs.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/krebs.png",
+      "sha256": "98b76c947dbab2984ef22f8bb388275a2492672f0ddc13f678c4d52416de7092",
+      "bytes": 79601,
+      "width": 695,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/lenovo.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/lenovo.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/lenovo.svg",
+      "sha256": "e03f3fe4eef22406c97b56858878bedb68b840fa15605dd2fdb5fcfc2f4fd851",
+      "bytes": 2331,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/michigan-footer.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/michigan-footer.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/michigan-footer.png",
+      "sha256": "8a361f3367fd7ff8ca4207089d45b0d1cab26e8e82218d4c51f30be1e2981341",
+      "bytes": 27553,
+      "width": 561,
+      "height": 112,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/michigan-official.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/michigan-official.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/michigan-official.svg",
+      "sha256": "a8775d4d6df4e3d078e622e8731ae079b5c13daa3dd606948a5420d2f13343ae",
+      "bytes": 13875,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/michigan-webinar.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/michigan-webinar.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/michigan-webinar.png",
+      "sha256": "3344d7b7bbb0cdfa70ad37a37b394de3cee757a2a9d2439ccabff48592cbe51d",
+      "bytes": 37297,
+      "width": 739,
+      "height": 112,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/motorola.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/motorola.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/motorola.png",
+      "sha256": "79b9f0fcf6fcecec8b5f09d1461b6b48949479861e44a6d194432180bc6911e3",
+      "bytes": 68400,
+      "width": 476,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/novo-nordisk.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/novo-nordisk.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/novo-nordisk.svg",
+      "sha256": "3905d5134ec518c8b97b250e2f1eebea23ac7bf5ca99ea9e3e9097ce239615bd",
+      "bytes": 9253,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/omron.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/omron.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/omron.png",
+      "sha256": "3bce4caa3b80f7939246c8e029c8b9201349f938e5ce351cec952c88bddf71e2",
+      "bytes": 58090,
+      "width": 480,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/sidi.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/sidi.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/sidi.png",
+      "sha256": "49f6d44b6aa909acea951c94083155c785506a60b4db0dd36c5b5e71de681928",
+      "bytes": 45510,
+      "width": 479,
+      "height": 160,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/speaker-avatar.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/speaker-avatar.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/speaker-avatar.jpg",
+      "sha256": "a884299d60ca2fc29f8b7faaf62be941738048d570511e2179c97195c9aac112",
+      "bytes": 15826,
+      "width": 369,
+      "height": 369,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/tigabytes.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/tigabytes.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/tigabytes.png",
+      "sha256": "202ff5d0634e377c223895208fdc47e3e012dcc909b08900d604a4a4aaa6a609",
+      "bytes": 102358,
+      "width": 702,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/vale.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/vale.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/vale.svg",
+      "sha256": "87f7e219a4e42a43ce936d33dd5a4ca9e36eebcd8d58e475b2625d0e9548d90f",
+      "bytes": 1791,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/vallourec.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/vallourec.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/vallourec.svg",
+      "sha256": "6f65bdf6ba6e7416e832c309c2ba0eeffd0b9fa6004f97f855e23303f8c9493f",
+      "bytes": 18298,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/venturus.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/venturus.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/venturus.png",
+      "sha256": "d1deab22f7a24f7d6435f48b941e2d52b73e7352dd28906ce0929cb8c1c3f2d2",
+      "bytes": 19101,
+      "width": 230,
+      "height": 160,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/vermeer.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/vermeer.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/vermeer.png",
+      "sha256": "d4412c839148a89b18835782e631ea318199694e6a7197f003c73aae1cb2e1d2",
+      "bytes": 61740,
+      "width": 525,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/webinar-premium-seal.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/webinar-premium-seal.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/webinar-premium-seal.svg",
+      "sha256": "0e664a9fe687ba6bd2eb46c42dd3d3d80573562460d97273048e9dde27e6c26f",
+      "bytes": 3484,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/weidmann.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/weidmann.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/weidmann.png",
+      "sha256": "7ffc129d1c0fa2591d94eb41451c0ffaa6ad2802415e422da51895a1cee2a141",
+      "bytes": 123927,
+      "width": 789,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/westrock.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/images/westrock.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/images/westrock.png",
+      "sha256": "117aca4ea83bfc7696853a4d6617e3d886dc74b7766398106dd7fdd44364585a",
+      "bytes": 78716,
+      "width": 532,
+      "height": 120,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/ambev.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/ambev.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/ambev.svg",
+      "sha256": "34f86e00d0c133953290b7f66e047927f638385355fcf611c3d9c1dceb1bb070",
+      "bytes": 1998,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/basf.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/basf.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/basf.svg",
+      "sha256": "da88c387dbdf406254d087727e503335ddd6909afb8cf6d0d6a699cdf5ea23db",
+      "bytes": 1539,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/ci-and-t.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/ci-and-t.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/ci-and-t.svg",
+      "sha256": "17c117d82c248d0cb2b717ab46f818bd98b96e28cd96ea10c661d9493e5170d7",
+      "bytes": 28390,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/eagleburgmann.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/eagleburgmann.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/eagleburgmann.svg",
+      "sha256": "2037584a0427e307ffe83b350b5b8da1a4f4dd8394cec812994c3d1c682e918f",
+      "bytes": 6586,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/kemin.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/kemin.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/kemin.svg",
+      "sha256": "b566a1c4677ab38c61be1e9bd9168376c14c3f8e6edac19ee4845b9362f32d63",
+      "bytes": 2066,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/lenovo-vector.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/lenovo-vector.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/lenovo-vector.svg",
+      "sha256": "7cabca586acc778458ffe10624c5b73ccfbce5394fb72830a93610c4ac2b2bb6",
+      "bytes": 2377,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/motorola.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/motorola.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/motorola.svg",
+      "sha256": "078d717b242f751b231c70430bed3c8e6340973deaf4e8b728b2a9b311e0fa61",
+      "bytes": 4689,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/omron.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/omron.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/omron.svg",
+      "sha256": "28d6839616c1069ef3af37f6a9f9065ec8245195126eb11e95424cfbc967b7b9",
+      "bytes": 1117,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/vale.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/vale.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/vale.svg",
+      "sha256": "5df03df13dd9f5a0995189df0e0ebee12b6bf6f75adb62d2384ddbdcf7a21896",
+      "bytes": 1841,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/vallourec.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/vallourec.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/vallourec.svg",
+      "sha256": "7fb39879e0b9078a9ad280c77db8be7471b7545805c1b41a08b910c96002d76b",
+      "bytes": 18237,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/vermeer.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/vermeer.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/vermeer.svg",
+      "sha256": "eb82f81b2c1858aa46642b61f30efafede56cc5b7a0c60c9305c7fdca37a5e57",
+      "bytes": 25055,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-gold/weidmann.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-gold/weidmann.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-gold/weidmann.svg",
+      "sha256": "f9bb52f087270ccd4aec2a65ddfe2692856e659d9e082bec9af6905501bf694b",
+      "bytes": 1993,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/ambev.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/ambev.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/ambev.svg",
+      "sha256": "d2aae2faf72d9f7ca945e69ed347153c1aad9b15664dd111e8e4f1d42cf0064c",
+      "bytes": 1998,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/basf.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/basf.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/basf.svg",
+      "sha256": "97bf6aa337c69538513c3aca666222b5b49dac4b6db58ee242237f6cedd466cf",
+      "bytes": 1539,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/ci-and-t.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/ci-and-t.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/ci-and-t.svg",
+      "sha256": "0c953a74e5819821b777c1cc8a0f02e11df9455dca5708af0f400e178d4b24c6",
+      "bytes": 21324,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/eagleburgmann.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/eagleburgmann.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/eagleburgmann.svg",
+      "sha256": "079a839ea130260b05ced57d4f3757d0a7b0b239671a98ce386d97e041e0d83a",
+      "bytes": 6586,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/kemin.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/kemin.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/kemin.svg",
+      "sha256": "8f9bbe4fea43334d755f468de4fde75d3dc5f6c794cd56480821760d0a3c323f",
+      "bytes": 2066,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/lenovo-vector.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/lenovo-vector.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/lenovo-vector.svg",
+      "sha256": "a0b96d1d4875e51a49c6a65b43903bb0c82a5503c24b60e15bb94e3d4d5d8a9d",
+      "bytes": 2377,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/motorola.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/motorola.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/motorola.svg",
+      "sha256": "8999ab997ede676aaa91fab1117d9de8ce5468111c0f88b08abded890d672ac3",
+      "bytes": 4689,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/omron.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/omron.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/omron.svg",
+      "sha256": "f6521229a1d2b887a017c142057b3ecb8f2797bf800f33e8ce4ee3e755cad31d",
+      "bytes": 1117,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/vale.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/vale.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/vale.svg",
+      "sha256": "208500c01c9c28fc59bb68e4ce4068d109cdf29fed597c87a8795140891f9faf",
+      "bytes": 1841,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/vallourec.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/vallourec.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/vallourec.svg",
+      "sha256": "2d3fd239fa712a2f755c8f36557ccf5bd11d4ecba60f23894d81538c32da76e0",
+      "bytes": 4105,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/vermeer.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/vermeer.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/vermeer.svg",
+      "sha256": "2cbccb2c1be6fca21cb8f21a2a5a69dea09bf2b7a94d40a8ad9cf16f9646f9a6",
+      "bytes": 25055,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-clients-tonal/weidmann.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-clients-tonal/weidmann.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-clients-tonal/weidmann.svg",
+      "sha256": "0748743fb3be8e2d88b0db30d9853410279ff197b121e2cf3a2be3afdb5f95aa",
+      "bytes": 1993,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/facebook.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-footer/facebook.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-footer/facebook.svg",
+      "sha256": "4135f46ad45dab6f44385a517dbc50a1af6d93b035b326065cd0d1417f9cecd4",
+      "bytes": 471,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/instagram.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-footer/instagram.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-footer/instagram.svg",
+      "sha256": "ad2122daf319b09545b350a20a6ce41fd2ddcdcb3328a5ed253658a8639a26b9",
+      "bytes": 2222,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/linkedin.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-footer/linkedin.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-footer/linkedin.svg",
+      "sha256": "5de25415585c55aa4ced5b4d58ac101a7c029d026e834759cd4c3c68d6825231",
+      "bytes": 1023,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/tiktok.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-footer/tiktok.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-footer/tiktok.svg",
+      "sha256": "ac764828a0c6b53a7f36dc573044e0437e2f6c0c1752c3b92d960948eb0449e1",
+      "bytes": 1097,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/wordmark.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-footer/wordmark.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-footer/wordmark.svg",
+      "sha256": "a7c1fa928c57b4c1ceca51b920efc9aca57cc31f1e12ccc02fd9b0f93eb8886d",
+      "bytes": 22907,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/youtube.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/michigan-footer/youtube.svg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/michigan-footer/youtube.svg",
+      "sha256": "4ee636aba49955d73d160bde28b19038508f9a0e92f1428d5e929c1b6f92912d",
+      "bytes": 800,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/deise-barreto-art-v2.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/deise-barreto-art-v2.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/deise-barreto-art-v2.png",
+      "sha256": "f3fbfa13c6c5208c731e0311b73f580f9e68e3293764b1fb750c24c44623f8d6",
+      "bytes": 2283607,
+      "width": 1448,
+      "height": 1086,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/deise-barreto.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/deise-barreto.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/deise-barreto.png",
+      "sha256": "58537bb201803686dd3443f736332d9959c97d6d99d546214356d6e75eb821ed",
+      "bytes": 2205050,
+      "width": 1122,
+      "height": 1402,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/kleber-art-v2.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/kleber-art-v2.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/kleber-art-v2.png",
+      "sha256": "e07a985a5dcf760f1cdedd2abf0c4d378bb3c60ce7af11babd69d1fcd5426b9a",
+      "bytes": 1983596,
+      "width": 1448,
+      "height": 1086,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/kleber.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/kleber.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/kleber.png",
+      "sha256": "80e1a906007e5cb44343788f7e90f0f90599d800c0385ee421116b2e7e27bff8",
+      "bytes": 1952010,
+      "width": 1122,
+      "height": 1402,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/mariana-junqueira-art-v2.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/mariana-junqueira-art-v2.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/mariana-junqueira-art-v2.png",
+      "sha256": "5b0e833b6c7baff72c1cb62f905fb947b6bd9886198b9ef62f0157b26d51f323",
+      "bytes": 1900885,
+      "width": 1448,
+      "height": 1086,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/mariana-junqueira.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/mariana-junqueira.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/mariana-junqueira.png",
+      "sha256": "2ee3f480893b0f1a9bd8b4dc4d360a0cf2fbcb2b73e7068142a3a660f63fc77f",
+      "bytes": 1944345,
+      "width": 1122,
+      "height": 1402,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/nataly-art-v2.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/nataly-art-v2.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/nataly-art-v2.png",
+      "sha256": "cedaf3bc873dad350e48dda988cdebf036455f6f37b4685624d3fde420c6300f",
+      "bytes": 1973006,
+      "width": 1448,
+      "height": 1086,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/nataly.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/nataly.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/nataly.png",
+      "sha256": "ee0262d989508daa5b1e989c8604235733a1d19dadc1cf61af7d8b46394cd7b8",
+      "bytes": 1947784,
+      "width": 1122,
+      "height": 1402,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/renato-rocha-art-v2.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/renato-rocha-art-v2.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/renato-rocha-art-v2.png",
+      "sha256": "86d4cad75f4df9f52ca2482260c9f5a232b1e50558178ec3acd2589247300027",
+      "bytes": 1923410,
+      "width": 1448,
+      "height": 1086,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/artwork/renato-rocha.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/artwork/renato-rocha.png",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/artwork/renato-rocha.png",
+      "sha256": "6d4cd89a8a2c06f994e492d8e3506f63776588fd292f523f24ce42f4b4c739db",
+      "bytes": 1953503,
+      "width": 1122,
+      "height": 1402,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/deise-barreto-art-v1.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/deise-barreto-art-v1.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/deise-barreto-art-v1.webp",
+      "sha256": "1cc5f2cbf3ecfa6e00f6d9e4ec935df058ad332a634f7fdb895bb111b5748bf0",
+      "bytes": 81930,
+      "width": 900,
+      "height": 1124,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/deise-barreto-art-v2.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/deise-barreto-art-v2.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/deise-barreto-art-v2.webp",
+      "sha256": "bb31abd0acce50362315b429d6f950c291a0afe230875f8e25c923e228d9485e",
+      "bytes": 104404,
+      "width": 1200,
+      "height": 900,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/deise-barreto.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/deise-barreto.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/deise-barreto.jpg",
+      "sha256": "109d3cd6659877404f038ad246528b84bf398cebd3ee86c2b9bbc02148c4fcac",
+      "bytes": 31069,
+      "width": 640,
+      "height": 352,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/kleber-art-v1.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/kleber-art-v1.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/kleber-art-v1.webp",
+      "sha256": "1114488a863e2ad877c01b8ed11e85e8e03fcfb8fded809d430a00c2c533b51b",
+      "bytes": 66294,
+      "width": 900,
+      "height": 1124,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/kleber-art-v2.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/kleber-art-v2.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/kleber-art-v2.webp",
+      "sha256": "b235a88e319b3a40b85d34228eb396f0eb36c5120d9f80c8633f78f3fe901ed0",
+      "bytes": 61416,
+      "width": 1200,
+      "height": 900,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/kleber.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/kleber.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/kleber.jpg",
+      "sha256": "6772924827cc43ca082aa1d8682a814527279028c838d738db0a37689f4cf1ca",
+      "bytes": 232721,
+      "width": 1080,
+      "height": 1080,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/mariana-junqueira-art-v1.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/mariana-junqueira-art-v1.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/mariana-junqueira-art-v1.webp",
+      "sha256": "97828c4844b9ff6f374ab57e730b1551f8b5618d2bd516607a88b9ef0c99213b",
+      "bytes": 51194,
+      "width": 900,
+      "height": 1124,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/mariana-junqueira-art-v2.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/mariana-junqueira-art-v2.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/mariana-junqueira-art-v2.webp",
+      "sha256": "44d2d3d14488b0bf5255e91b4b17ed152f4516b3c1ce5b231979c413f64fb134",
+      "bytes": 57810,
+      "width": 1200,
+      "height": 900,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/mariana-junqueira.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/mariana-junqueira.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/mariana-junqueira.jpg",
+      "sha256": "57c723ba72356843ae16ba5abf826be7e3216bade2bbbd13f203f3c3e8f955a0",
+      "bytes": 98824,
+      "width": 1080,
+      "height": 1080,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/nataly-art-v1.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/nataly-art-v1.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/nataly-art-v1.webp",
+      "sha256": "b4bd67cdbf998d4e80f20bfa38d1e97ca1a969fd4c83a0f3c0a7ae3ef96e428c",
+      "bytes": 57438,
+      "width": 900,
+      "height": 1124,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/nataly-art-v2.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/nataly-art-v2.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/nataly-art-v2.webp",
+      "sha256": "ae92e8f272c3a01825ab39bb77fad6a3d718a184ab3b29886f26674d1371a6a3",
+      "bytes": 55260,
+      "width": 1200,
+      "height": 900,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/nataly.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/nataly.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/nataly.jpg",
+      "sha256": "41d1170e0e14a8e4942457f8fe2be6a53fd31e1e3151891f9fabd34bf934b959",
+      "bytes": 104012,
+      "width": 1080,
+      "height": 1080,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/renato-rocha-art-v1.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/renato-rocha-art-v1.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/renato-rocha-art-v1.webp",
+      "sha256": "211b920f84db50a7064bad31e82cff4da1969487d86fc44c8e47e92b155a6712",
+      "bytes": 50466,
+      "width": 900,
+      "height": 1124,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/renato-rocha-art-v2.webp",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/renato-rocha-art-v2.webp",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/renato-rocha-art-v2.webp",
+      "sha256": "dca042de6c1cc2291c0797b3d1101757dcc8282ce74f98ee3372d4ef2f9a2083",
+      "bytes": 74572,
+      "width": 1200,
+      "height": 900,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/testimonials/renato-rocha.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar/assets/testimonials/renato-rocha.jpg",
+      "scope": "webinar",
+      "sourceUrl": "https://webinar.michiganidiomas.com.br/assets/testimonials/renato-rocha.jpg",
+      "sha256": "65793dfbfecca520e527a3c5b9f3581d7c557633e7d3c7614657c531f10120df",
+      "bytes": 74543,
+      "width": 608,
+      "height": 1080,
+      "kind": "image"
+    }
+  ],
+  "roi": [
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+      "sha256": "c58f9d530baa7e96355f444502eca739d5eefa0f328f3d635b73648373214629",
+      "bytes": 79716,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCm3FwrK3iLTcvnUwoT9nA2.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwoT9nA2.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCm3FwrK3iLTcvnUwoT9nA2.woff2",
+      "sha256": "cd92c8740f77f482bcd39e831fa7b1445589e9203cc9edb39fd49435d8976257",
+      "bytes": 146460,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcviYwY.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcviYwY.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcviYwY.woff2",
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "bytes": 72920,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/UcCo3FwrK3iLTcvsYwYL8g.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvsYwYL8g.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/UcCo3FwrK3iLTcvsYwYL8g.woff2",
+      "sha256": "5e6d4fe9d9f4bff8b2a2469d25ab19576bb85331e22c6ed51398e16f95d56a9c",
+      "bytes": 133336,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/barlow-semicondensed-700.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-700.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-700.woff2",
+      "sha256": "fb958c8c20a05552ac8a85d925d96028d52565792650e941a5fe96b6997aa5cb",
+      "bytes": 23244,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/barlow-semicondensed-800.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-800.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/barlow-semicondensed-800.woff2",
+      "sha256": "a4f4f353506e6c61f9070de26d34a872ab32aeb1b9b318303732c22941755666",
+      "bytes": 23192,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/fonts/source-sans-3-latin.woff2",
+      "url": "https://materiais.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/fonts/source-sans-3-latin.woff2",
+      "sha256": "7a19a7027e125257d310c6dbd78ae3a30b5ea1e3794d60b12bb28227a003bfda",
+      "bytes": 28740,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/images/andre-hero-cutout.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/andre-hero-cutout.png",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/andre-hero-cutout.png",
+      "sha256": "3356cb49d88cf72d32ac948e8cd242fb2f3bc02ac47a314bbfa8d89b3829dd67",
+      "bytes": 1553854,
+      "width": 1088,
+      "height": 1445,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/andre-tone.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/andre-tone.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/andre-tone.svg",
+      "sha256": "3bf13186f2686d721a4681293e630bdeb7e7ed10a02c9f2b97fc9bfefe507d6b",
+      "bytes": 882,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/hero-xadrez.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/hero-xadrez.jpg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/hero-xadrez.jpg",
+      "sha256": "5d07921e138714c2e6e6454da9ed33f96bf5d52e977ad643586cacc41576d290",
+      "bytes": 71699,
+      "width": 1508,
+      "height": 1515,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/michigan-official.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/michigan-official.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/michigan-official.svg",
+      "sha256": "a8775d4d6df4e3d078e622e8731ae079b5c13daa3dd606948a5420d2f13343ae",
+      "bytes": 13875,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/reference-logo.png",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/reference-logo.png",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/reference-logo.png",
+      "sha256": "3344d7b7bbb0cdfa70ad37a37b394de3cee757a2a9d2439ccabff48592cbe51d",
+      "bytes": 37297,
+      "width": 739,
+      "height": 112,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/reference-speaker.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/reference-speaker.jpg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/reference-speaker.jpg",
+      "sha256": "3ebda9ecb65c47d74fe2154530497c3913b895338bb42014e1dd943f0ab6fc96",
+      "bytes": 5861,
+      "width": 168,
+      "height": 168,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/images/speaker-avatar.jpg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/images/speaker-avatar.jpg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/images/speaker-avatar.jpg",
+      "sha256": "a884299d60ca2fc29f8b7faaf62be941738048d570511e2179c97195c9aac112",
+      "bytes": 15826,
+      "width": 369,
+      "height": 369,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/facebook.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/michigan-footer/facebook.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/michigan-footer/facebook.svg",
+      "sha256": "4135f46ad45dab6f44385a517dbc50a1af6d93b035b326065cd0d1417f9cecd4",
+      "bytes": 471,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/instagram.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/michigan-footer/instagram.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/michigan-footer/instagram.svg",
+      "sha256": "ad2122daf319b09545b350a20a6ce41fd2ddcdcb3328a5ed253658a8639a26b9",
+      "bytes": 2222,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/linkedin.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/michigan-footer/linkedin.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/michigan-footer/linkedin.svg",
+      "sha256": "5de25415585c55aa4ced5b4d58ac101a7c029d026e834759cd4c3c68d6825231",
+      "bytes": 1023,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/tiktok.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/michigan-footer/tiktok.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/michigan-footer/tiktok.svg",
+      "sha256": "ac764828a0c6b53a7f36dc573044e0437e2f6c0c1752c3b92d960948eb0449e1",
+      "bytes": 1097,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/wordmark.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/michigan-footer/wordmark.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/michigan-footer/wordmark.svg",
+      "sha256": "a7c1fa928c57b4c1ceca51b920efc9aca57cc31f1e12ccc02fd9b0f93eb8886d",
+      "bytes": 22907,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/michigan-footer/youtube.svg",
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi/assets/michigan-footer/youtube.svg",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/michigan-footer/youtube.svg",
+      "sha256": "4ee636aba49955d73d160bde28b19038508f9a0e92f1428d5e929c1b6f92912d",
+      "bytes": 800,
+      "kind": "image"
+    },
+    {
+      "path": "/assets/pdf/source-sans-3-bold.ttf",
+      "url": "https://materiais.michiganidiomas.com.br/assets/pdf/source-sans-3-bold.ttf",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/pdf/source-sans-3-bold.ttf",
+      "sha256": "7533129d0395f3edaab9ade5205fcbe95461b99562fd716ca329b31b0ab32d85",
+      "bytes": 37172,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/pdf/source-sans-3-regular.ttf",
+      "url": "https://materiais.michiganidiomas.com.br/assets/pdf/source-sans-3-regular.ttf",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/pdf/source-sans-3-regular.ttf",
+      "sha256": "e0dae82d8920ae16d574c53fd682f49e7d8bfdab04936da317c2ed631d1b9d21",
+      "bytes": 37152,
+      "kind": "font"
+    },
+    {
+      "path": "/assets/pdf/source-sans-3-semibold.ttf",
+      "url": "https://materiais.michiganidiomas.com.br/assets/pdf/source-sans-3-semibold.ttf",
+      "scope": "roi",
+      "sourceUrl": "https://materiais.michiganidiomas.com.br/assets/pdf/source-sans-3-semibold.ttf",
+      "sha256": "513ab946eb3c9d6b64801245aa32c6f434d1a580109ed121323121d7d4f10650",
+      "bytes": 37168,
+      "kind": "font"
+    }
+  ],
+  "existingBlob": [
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/deise-barreto-art-v2.webp",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/deise-barreto.mp4",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/mariana-junqueira-art-v2.webp",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/mariana-junqueira.mp4",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/renato-rocha-art-v2.webp",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/renato-rocha.mp4",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/nataly-art-v2.webp",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/nataly.mp4",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/kleber-art-v2.webp",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/webinar/2026-10/depoimentos/kleber.mp4",
+      "scope": "webinar/depoimentos"
+    },
+    {
+      "url": "https://xznpi5kty6x3k52y.public.blob.vercel-storage.com/videos/michigan-el-professor-manifesto-desktop-v2.mp4",
+      "scope": "professor/teaser"
+    },
+    {
+      "url": "https://xznpi5kty6x3k52y.public.blob.vercel-storage.com/videos/michigan-el-professor-manifesto-mobile-v2.mp4",
+      "scope": "professor/teaser"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+/* The navbar's shared rolling digits, sized for the registration column. */
+.signup-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 24px;
+  width: min(100%, 360px);
+  margin-top: 32px;
+  color: #f3f3f0;
+  font-family: 'Source Sans 3', Arial, sans-serif;
+}
+.signup-countdown .nav-countdown-intro {
+  position: static;
+  grid-column: 1 / -1;
+  inset: auto;
+  width: auto;
+  transform: none;
+  font-size: 14px;
+  text-align: left;
+  white-space: normal;
+}
+.signup-countdown .nav-countdown-unit { min-width: 0; gap: 4px; }
+.signup-countdown .nav-countdown-value { font-size: clamp(32px, 2.7vw, 40px); }
+.signup-countdown .nav-countdown-label { font-size: 10px; letter-spacing: 1.5px; }
+.signup-countdown .nav-countdown-unit + .nav-countdown-unit::before {
+  left: -12px;
+  top: 3px;
+  transform: translateX(-50%);
+  font-size: 28px;
+}

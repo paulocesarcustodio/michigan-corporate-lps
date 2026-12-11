@@ -1,0 +1,126 @@
+/* Port of el-professor/site's executive-navbar, without its centered brand grid. */
+.executive-header {
+  height: 0;
+}
+.hero-kv {
+  /* Preserve the title position and extend the original artwork behind the navbar. */
+  padding-top: calc(clamp(56px, 8vw, 104px) + 75px);
+}
+.top.executive-navbar {
+  position: fixed;
+  inset: 12px 0 auto;
+  width: 100%;
+  max-width: 1336px;
+  margin-inline: auto;
+  padding-inline: 28px;
+  z-index: 40;
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition: transform .24s ease-out, opacity .24s ease-out;
+}
+.executive-navbar[data-hidden='true'] {
+  transform: translateY(-150%);
+  opacity: 0;
+  pointer-events: none;
+}
+.top .wrap.executive-nav-body {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1280px;
+  min-width: 0;
+  min-height: 76px;
+  margin-inline: auto;
+  padding: 14px 22px;
+  gap: 24px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #f3f3f0;
+  transition: background .25s, border-color .25s;
+}
+.top .wrap.executive-nav-body[data-compact='true'] {
+  background: #0b1533ed;
+  border-color: #c5a36538;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 24px rgba(34,42,53,.06), 0 1px 1px rgba(0,0,0,.05),
+    0 0 0 1px rgba(34,42,53,.04), 0 0 4px rgba(34,42,53,.08),
+    0 16px 68px rgba(47,48,55,.05), 0 1px 0 rgba(255,255,255,.1) inset;
+}
+.executive-nav-brand {
+  position: relative;
+  flex-shrink: 0;
+}
+.executive-nav-brand img {
+  display: block;
+  width: 190px;
+  height: auto;
+  transition: width 350ms cubic-bezier(.22,1,.36,1);
+}
+.executive-nav-body[data-compact='true'] .executive-nav-brand img {
+  width: 150px;
+}
+.executive-navbar .top-right {
+  margin-left: auto;
+  min-width: 0;
+  gap: 20px;
+}
+.executive-nav-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  flex-shrink: 0;
+  padding: 13px 18px;
+  border-radius: 6px;
+  background: #c5a365;
+  color: #0b1533;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.6;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .2s;
+}
+.executive-nav-cta:hover { background: #d5b579; }
+.executive-navbar a:focus-visible {
+  outline: 2px solid #e7c687;
+  outline-offset: 4px;
+}
+@media (min-width: 1600px) {
+  .top.executive-navbar { max-width: 1536px; }
+  .top .wrap.executive-nav-body { max-width: 1480px; }
+}
+@media (max-width: 1100px) {
+  .top .wrap.executive-nav-body { gap: 16px; padding-inline: 18px; }
+}
+@media (max-width: 800px) {
+  .top.executive-navbar { padding-inline: 20px; }
+}
+@media (max-width: 640px) {
+  .hero-kv { padding-top: calc(clamp(56px, 8vw, 104px) + 70px); }
+  .top.executive-navbar { top: max(8px, env(safe-area-inset-top)); padding-inline: 12px; }
+  .top .wrap.executive-nav-body { min-height: 68px; padding: 12px; gap: 8px; }
+  .executive-nav-brand img { width: clamp(110px, 34vw, 160px); }
+  .executive-nav-body[data-compact='true'] .executive-nav-brand img {
+    width: clamp(100px, 30vw, 135px);
+  }
+  .executive-nav-cta { padding: 11px 14px; font-size: 14px; }
+  .executive-navbar .top-right { gap: 0; }
+}
+@media (max-width: 380px) {
+  .top.executive-navbar { padding-inline: 8px; }
+  .top .wrap.executive-nav-body { padding-inline: 8px; }
+  .executive-nav-cta { padding-inline: 10px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .executive-navbar, .executive-nav-body, .executive-nav-brand img {
+    transition: none;
+  }
+}

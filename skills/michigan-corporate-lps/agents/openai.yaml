@@ -1,0 +1,4 @@
+interface:
+  display_name: "Landing pages Michigan Corporate"
+  short_description: "Monte e revise campanhas com os componentes originais."
+  default_prompt: "Use $michigan-corporate-lps para montar esta landing page com os componentes da biblioteca e conferir os imports, a stack e o resultado visual."

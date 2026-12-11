@@ -1,0 +1,34 @@
+/* Two static columns: explanation beside a compact list of six assumptions. */
+.method{background:var(--ivory);color:var(--ink);padding-block:56px;scroll-margin-top:110px}
+.method .premises-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(40px,5.5vw,80px);align-items:start;max-width:1200px}
+.method .eyebrow{margin:0 0 14px;color:var(--gold-deep);font-size:11px;font-weight:600;letter-spacing:.18em}
+.method h2{margin:0 0 24px;font:800 clamp(32px,3.3vw,44px)/1.1 var(--font);letter-spacing:-.04em;text-wrap:balance}
+.premises-title-accent{color:var(--gold-deep)}
+.premises-intro > p:not(.eyebrow){margin:0;font-size:17px;line-height:1.7;color:var(--muted)}
+.prem{display:grid;list-style:none;margin:0;padding:0}
+.premise-item{display:grid;grid-template-columns:82px minmax(0,1fr);column-gap:14px;row-gap:7px;align-content:center;min-width:0;border-top:1px solid #c5a36566;padding-block:15px}
+.premise-item:first-child{border-top:0;padding-top:0}
+.premise-item:last-child{padding-bottom:0}
+.premise-item h3{grid-column:2;margin:0;font:700 21px/1.15 'Barlow Semi Condensed',Arial,sans-serif;letter-spacing:-.015em}
+.premise-value{grid-column:1;grid-row:1 / span 2;align-self:center;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
+.premise-number{font:600 27px/1.1 var(--font);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.premise-suffix{font-size:.6em;letter-spacing:-.02em;margin-left:.08em}
+.premise-value-label{font-size:11px;font-weight:400;color:var(--muted)}
+.premise-description{grid-column:2;margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+.premises-notes{margin-top:28px;padding-top:20px;border-top:1px solid #c5a36540;color:var(--muted)}
+.premises-notes p{margin:0;font-size:13px;line-height:1.65}
+.premises-notes p+p{margin-top:12px}
+.method a{color:var(--ink);text-underline-offset:3px}
+@media(max-width:880px){
+  .method{padding-block:40px}
+  .method .premises-layout{grid-template-columns:minmax(0,1fr);gap:36px;max-width:690px}
+  .method h2{max-width:22ch}
+}
+@media(max-width:480px){
+  .method h2{font-size:30px}
+  .premise-item{grid-template-columns:76px minmax(0,1fr);column-gap:12px}
+  .premise-item h3{font-size:19px}
+  .premise-number{font-size:25px}
+  .premise-value-label{font-size:10px}
+  .premise-description{font-size:13px}
+}

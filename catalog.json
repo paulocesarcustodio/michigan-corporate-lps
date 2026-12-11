@@ -1,0 +1,3166 @@
+{
+  "version": "1.0.0",
+  "profiles": {
+    "professor": {
+      "repository": "https://github.com/paulocesarcustodio/michigan-el-professor",
+      "sourceRoot": "site/",
+      "commit": "31537f95a2084d47ce6dc711aef635142d1a5d37",
+      "assetOrigin": "https://elprofessor.michiganidiomas.com.br",
+      "styles": [
+        {
+          "file": "app/globals.css",
+          "hash": "817fa1afc90b06a0a08d4703b838136215438146be0e934d7209d68837b5d99d"
+        },
+        {
+          "file": "closing-surface.css",
+          "hash": "8fd668403f5e31435805894665ec9740d054d01ad64342d5ec090fe5a2a1ca12"
+        }
+      ],
+      "versions": {
+        "@base-ui/react": "1.7.0",
+        "@tailwindcss/postcss": "4.2.1",
+        "class-variance-authority": "0.7.1",
+        "clsx": "2.1.1",
+        "cobe": "0.6.5",
+        "gsap": "3.15.0",
+        "lenis": "1.3.26",
+        "lucide-react": "1.31.0",
+        "motion": "12.43.0",
+        "ogl": "1.0.11",
+        "react": "19.2.6",
+        "react-dom": "19.2.6",
+        "shadcn": "4.18.0",
+        "tailwind-merge": "3.6.0",
+        "tailwindcss": "4.2.1",
+        "three": "0.185.1",
+        "tw-animate-css": "1.4.0",
+        "vinext": "1.0.0-beta.5",
+        "vite": "8.0.13"
+      },
+      "routes": [
+        "app/page.tsx",
+        "app/bonus/page.tsx"
+      ],
+      "aliases": {
+        "next": "vinext · compatibilidade com Next no Vite"
+      },
+      "imageOrigin": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/professor",
+      "staticRoutes": {
+        "/3Cs": "public/3Cs.html"
+      }
+    },
+    "webinar": {
+      "repository": "https://github.com/paulocesarcustodio/webinar-michigan",
+      "sourceRoot": "",
+      "commit": "7e795859ac6faa3ae8aab8bf11dcd0ba90b84689",
+      "assetOrigin": "https://webinar.michiganidiomas.com.br",
+      "styles": [
+        {
+          "file": "fonts.css",
+          "hash": "fd46daaee736f32f52032383086e693318561bc7d104ca45686e7e9da6a63d7f"
+        },
+        {
+          "file": "styles.css",
+          "hash": "9eb4c325490da84340a0a1f6250ab7aad9d892ad16f7668be17776c4b94fa964"
+        },
+        {
+          "file": "navbar.css",
+          "hash": "638c8f69de295d9966624cb0136b8276ca9ce82b966ec234d2911d28f2719411"
+        },
+        {
+          "file": "components.css",
+          "hash": "13419d2399c5137bb4d0df74d1aa0fd0af4b18bc2e63b4565c3e2923ef9360a0"
+        },
+        {
+          "file": "hero.css",
+          "hash": "75998f2e4cbdcb65801c2cb57ccc3d9b5e137dd4ae56dd86eaee5f5c09eca020"
+        },
+        {
+          "file": "hero-buttons.css",
+          "hash": "8fa136e140ef2bc0480e677f6b1df026e547bf858c77656fb3f7821212cc33a5"
+        },
+        {
+          "file": "hero-typography.css",
+          "hash": "e6ccf5532c83cca1f304e755cf1d7294ab5484fcd1ef6fb0704a926b92603de5"
+        },
+        {
+          "file": "navbar-countdown.css",
+          "hash": "adace5410416fed204ad6dca6850aca0b1d2bfd9b669261d15b6135a1b28c8f8"
+        },
+        {
+          "file": "speaker-section.css",
+          "hash": "fe959346558ae0ba8ba73e46138b4c81e9b0bbc10ff03b1975ece0d9911ac384"
+        },
+        {
+          "file": "client-logos.css",
+          "hash": "81061d4a8ac590aed97b4e1dd621733f7d568b3c6dfa0190f3b8dcde8c2a2faf"
+        },
+        {
+          "file": "dividers.css",
+          "hash": "3a2a6f659a8986e665e526343f7de00e62832b1c7589bbbb2c1ba2e33b88d9b4"
+        },
+        {
+          "file": "hero-speaker.css",
+          "hash": "26415f25106f3a1257fd8654aa5d8017dbd3ab7681b44d7071b925c8906902fc"
+        },
+        {
+          "file": "audience-diagrams.css",
+          "hash": "ab4387e904fccc92edc08fb92c707bab44fa75570e4f798da7425856d8b3ec0a"
+        },
+        {
+          "file": "audience-section.css",
+          "hash": "dae22f60819dedef51c203b4300b697687699494ee5fe556f41b37295b2edf3d"
+        },
+        {
+          "file": "registration-cta.css",
+          "hash": "a39646fbaba8b7a83930f487f486a0ecfd12f274eb60257d52d18cc93d253410"
+        },
+        {
+          "file": "agenda-timeline.css",
+          "hash": "2adf47567bad52a53f4e3b027d014a609c2da5669e24936caa1acc4e57032c55"
+        },
+        {
+          "file": "hero-entrance.css",
+          "hash": "a47d6a1df421d24c84df2222d452e7af2d2364e61bfaa4b65edb53c0f7f4393a"
+        },
+        {
+          "file": "registration-countdown.css",
+          "hash": "aa001d3374e80aecbc5738e6e9161eb22797a1023c5741e3910a3174114b8745"
+        },
+        {
+          "file": "registration-calendar.css",
+          "hash": "dbc4c260094976d658c65eff76f217905194a1447cb63d2d60faadd1db22916c"
+        },
+        {
+          "file": "testimonials.css",
+          "hash": "ef796db262425019b48c58e8d21e576470a5b064ddaea5f59c429f43d0d5da45"
+        },
+        {
+          "file": "testimonial-modal.css",
+          "hash": "4ea701291470e1ae99908cd4d9acc4aad9b0c3a692446262cdf2b4fd5bc59067"
+        },
+        {
+          "file": "faq.css",
+          "hash": "6ae37a6e77bce414e7de15b628350c5af20588bf66cc2b8b01da1f8b955a9281"
+        },
+        {
+          "file": "registration-closed.css",
+          "hash": "cdd1939bc7216055b98f84db16963a06a7929e7a61b069b7c243dcc6498497aa"
+        },
+        {
+          "file": "closing-surface.css",
+          "hash": "4cb67a908d67fb12bf339cc15baec56ae6a3b579424e38b999f931ba66952145"
+        }
+      ],
+      "versions": {
+        "cobe": "0.6.5",
+        "gsap": "3.15.0",
+        "lenis": "1.3.26",
+        "motion": "12.43.0",
+        "next": "16.4.4",
+        "ogl": "1.0.11",
+        "react": "19.3.0",
+        "react-dom": "19.3.0"
+      },
+      "routes": [
+        "app/page.jsx"
+      ],
+      "imageOrigin": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/webinar"
+    },
+    "roi": {
+      "repository": "https://github.com/paulocesarcustodio/calculadora-roi-michigan",
+      "sourceRoot": "",
+      "commit": "14eadc4dc9463efd6217bdbc077c51db70373a22",
+      "assetOrigin": "https://materiais.michiganidiomas.com.br",
+      "styles": [
+        {
+          "file": "styles/bklit.css",
+          "hash": "45ab8a627185aff5e134b07d2495ebe87d939b73160f2c7456cb14fb3d235e79"
+        },
+        {
+          "file": "styles/fonts.css",
+          "hash": "5c79aad3d33153338a95b8bd313a1402edaeb2d679bf6926c3c594a576e51758"
+        },
+        {
+          "file": "styles/calculator.css",
+          "hash": "1e181670ea63d3a08d42d80738182463b5ac5baa290923258c36bf71bded23c8"
+        },
+        {
+          "file": "styles/calculator-controls.css",
+          "hash": "1fcb97bb9ccb8f8626917e5f15a08ff65770704a68dfaf4a43f49b4aab96acae"
+        },
+        {
+          "file": "styles/navbar.css",
+          "hash": "638c8f69de295d9966624cb0136b8276ca9ce82b966ec234d2911d28f2719411"
+        },
+        {
+          "file": "styles/hero-buttons.css",
+          "hash": "8fa136e140ef2bc0480e677f6b1df026e547bf858c77656fb3f7821212cc33a5"
+        },
+        {
+          "file": "styles/navbar-countdown.css",
+          "hash": "ee9f31c3afc6b81f9c547b8df13009f267b64b8c4fbeb40d62749be64b9819f3"
+        },
+        {
+          "file": "styles/registration-cta.css",
+          "hash": "a39646fbaba8b7a83930f487f486a0ecfd12f274eb60257d52d18cc93d253410"
+        },
+        {
+          "file": "styles/webinar-elements.css",
+          "hash": "4eb61bd795e9642a72d5fe16b049e20bfe2f46eec98a810f2d28b1539b01e856"
+        },
+        {
+          "file": "styles/page-ending.css",
+          "hash": "8ed775b6292a34c087a713c61b9833ab2233fd0d2412498f4c20addaf890ab21"
+        },
+        {
+          "file": "styles/footer.css",
+          "hash": "29bed20697d69b9c3ba832fbd47bb3f61ef864e5b3ba6113fd412467b4d7c998"
+        },
+        {
+          "file": "styles/hero-base.css",
+          "hash": "116b2d2b780567ad97a33dc4db590951f04bc9def44886bd58cd9ded2de9d613"
+        },
+        {
+          "file": "styles/hero.css",
+          "hash": "75998f2e4cbdcb65801c2cb57ccc3d9b5e137dd4ae56dd86eaee5f5c09eca020"
+        },
+        {
+          "file": "styles/hero-typography.css",
+          "hash": "e6ccf5532c83cca1f304e755cf1d7294ab5484fcd1ef6fb0704a926b92603de5"
+        },
+        {
+          "file": "styles/hero-speaker.css",
+          "hash": "3308127aa0c2c77a795d2fa181f2d902331976690ad5890159b62ee25aeb8e8d"
+        },
+        {
+          "file": "styles/hero-entrance.css",
+          "hash": "f6122f01f6990ebb40985a82d82ea577882e48f050deab7fa652632b0fafe30b"
+        },
+        {
+          "file": "styles/webinar-art.css",
+          "hash": "98f65c5440e3c81c23ea2d91d982c99dc843bd54d19959c5f98a43a09ef23419"
+        },
+        {
+          "file": "styles/calculator-hero.css",
+          "hash": "1d5b457b0830aaa024c298a46404da3f2beaa1b9a63cd5ffa58ac959620e3fc6"
+        },
+        {
+          "file": "styles/page-typography.css",
+          "hash": "18250c265c96e9fcf253c78eae4a0bf4b9838dc648bbc0731cb579c4239f9510"
+        },
+        {
+          "file": "styles/premises.css",
+          "hash": "31aa7f1fc3dd276decdb55a234a99553cb88f6080386867c6078120ea788bad9"
+        },
+        {
+          "file": "styles/title-entrance.css",
+          "hash": "c2d9b7e494d3834bf4e0382cdd6a76b1494a57b1acc87c58b8ec3ca8a9e7d0e1"
+        },
+        {
+          "file": "closing-surface.css",
+          "hash": "1158fd6c56cd8ccb60f0ba8bacceb931ce3f499f30bc73437cb3790800312124"
+        }
+      ],
+      "versions": {
+        "@number-flow/react": "0.6.2",
+        "@pdf-lib/fontkit": "1.1.1",
+        "@tailwindcss/postcss": "4.3.3",
+        "@visx/scale": "4.0.0",
+        "@visx/shape": "4.0.0",
+        "clsx": "2.1.1",
+        "lenis": "1.3.26",
+        "motion": "12.43.0",
+        "next": "16.4.0",
+        "ogl": "1.0.11",
+        "pdf-lib": "1.17.1",
+        "react": "19.3.0",
+        "react-dom": "19.3.0",
+        "tailwind-merge": "3.7.0",
+        "tailwindcss": "4.3.3"
+      },
+      "routes": [
+        "app/calculadora-roi-corporate/page.jsx"
+      ],
+      "imageOrigin": "https://zgv5demb91zbm2qk.public.blob.vercel-storage.com/corporate-lps/0dc7e686cd9b07c1/roi"
+    }
+  },
+  "modules": {
+    "professor/app/bonus/page.tsx": {
+      "sourceHash": "a637844d7be63b8683f7bf87e340f3fe1ee7dabbc8b14e2a306c1d690ba4e799",
+      "exports": [
+        "metadata",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/contact-form.tsx"
+      ],
+      "packages": [
+        "next"
+      ],
+      "hash": "eb304e0387df8191d76bb10075bbc9ef97b9489a35ad11f217b10baa50c4edae",
+      "snapshot": "commit"
+    },
+    "professor/app/page.tsx": {
+      "sourceHash": "e98dfdcb678aeb155f6ea9350a4916bfb067a30ff1eee5efc48b89cfa05c1f60",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/executive-navbar.tsx",
+        "professor/components/landing-sections.tsx",
+        "professor/components/hero-description.tsx",
+        "professor/components/hero-actions.tsx",
+        "professor/components/teaser-video.tsx",
+        "professor/components/site-interactions.tsx",
+        "professor/components/credentials-stats.tsx",
+        "professor/components/visual-experience.tsx"
+      ],
+      "packages": [],
+      "hash": "ed177316b9d66d7b66a05c36a554c389872077f44a2f5d8a28489582155bd836",
+      "snapshot": "commit"
+    },
+    "professor/components/BlurText.tsx": {
+      "sourceHash": "e18ca7ca80e0d6cdc0483bc5f31c241df0c057fb8ae901c867bf803bbc997aaa",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/CountUp.tsx": {
+      "sourceHash": "c45659b1cf2e50dc4b5956aba66c02ce7511dae04819f46f78955ca9d10fce10",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/GradientText.css": {
+      "sourceHash": "ea3c1eeb56c6ba341fc8e15925878d0fbd17b04f09d17541e88aa37e609dcfa2",
+      "exports": [],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/GradientText.tsx": {
+      "sourceHash": "6a058ed3c5ba88d00b452f0b7bcb0ddb881874271a1a60bc6a39ecd905e7698a",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "professor/components/GradientText.css"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/LightRays.css": {
+      "sourceHash": "99c675bf97ed23b24188df6c3aabe2524fae003167bfdac464b913b81538411e",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/LightRays.tsx": {
+      "sourceHash": "7c2bac2c740ec73aef7f190a1172039d9aa893fa4b5301806436bb35692c8d88",
+      "exports": [
+        "RaysOrigin",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/LightRays.css"
+      ],
+      "packages": [
+        "ogl",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/Noise.tsx": {
+      "sourceHash": "9394ee9ce8bbed7ccad38d0e91cabe674b79f2f1809c2c4cbf1e568aa80be8ef",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/Particles.tsx": {
+      "sourceHash": "bfdfdfc1fe862e987ecb861c6ef6ab97c88b96c41f1fd9da64795a6373be1302",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "ogl",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/ScrollReveal.css": {
+      "sourceHash": "b16de51475c3214ba7c11dc7a8c42f4ccd8436701b3e5d60c01489a663f05938",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/ScrollReveal.tsx": {
+      "sourceHash": "75200ea484e3c3b9f2ba04246f69c67db37a44590963d1d73c6adfc1766bf0bb",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ScrollReveal.css"
+      ],
+      "packages": [
+        "gsap",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/StarBorder.css": {
+      "sourceHash": "a131e112100678b8b1a9f37ef8ca78d50091cfde4135919deca259c1d6cff972",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/StarBorder.tsx": {
+      "sourceHash": "716d1ad5539874f68121215bd1822c2d339293a95502234368b49a578051b5ed",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/StarBorder.css"
+      ],
+      "packages": [
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/aceternity/hero-highlight.tsx": {
+      "sourceHash": "f708e9208e53c9971cefae937823b927e3b016286bad71ecc8a871fe4e2b803b",
+      "exports": [
+        "Highlight"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Aceternity UI",
+        "url": "https://ui.aceternity.com/licence"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/audience-guide.tsx": {
+      "sourceHash": "896caa938e1291e43ca9d8db65b3d629733d1dce1f34021aca5940e3aeb9595d",
+      "exports": [
+        "AudienceGuide"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/sora-ui/effects/tilt-card.tsx",
+        "professor/components/scrim-ui/voice-waveform.tsx",
+        "professor/components/leadership-promotion.tsx",
+        "professor/components/magic-ui/globe.tsx",
+        "professor/components/ui/card.tsx"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "fa5793ca5b89f763cd905a734a4e757898f7f5ca72a3d083753ac269e64d0779",
+      "snapshot": "commit"
+    },
+    "professor/components/brand.tsx": {
+      "sourceHash": "84547cd92dc9171b4f0b92aff05e08e737c8a64ae1dcf8ca0f84a3685088c0a9",
+      "exports": [
+        "Brand",
+        "MichiganBrand",
+        "ElProfessorBrand"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "84547cd92dc9171b4f0b92aff05e08e737c8a64ae1dcf8ca0f84a3685088c0a9",
+      "snapshot": "commit"
+    },
+    "professor/components/contact-form.tsx": {
+      "sourceHash": "fa2b74d3969839fc46bc701f6515ce0e627544827c7bb0d06844cc4e1ba2dd22",
+      "exports": [
+        "ContactForm"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/skeleton.tsx",
+        "professor/components/StarBorder.tsx",
+        "professor/lib/content.ts",
+        "professor/lib/rd-form-origin.ts"
+      ],
+      "packages": [
+        "lucide-react",
+        "react"
+      ],
+      "hash": "d53a437e8b38888c99e04d039d56615f11e8e277653d1ad30499060f5c777759",
+      "snapshot": "commit"
+    },
+    "professor/components/credentials-stats.tsx": {
+      "sourceHash": "d9cf4d1d115c7d99c12c7a6868bbd3a6e90b085e22adab546174da439278b448",
+      "exports": [
+        "CredentialsStats"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/CountUp.tsx"
+      ],
+      "packages": [
+        "lucide-react",
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "ScrollX UI",
+        "url": "https://github.com/Adityakishore0/ScrollX-UI/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/el-professor-client-logos.tsx": {
+      "sourceHash": "d4cc5ddef1ae61abfa2106b03319b5f236cb687431a577368e7fb3cb8635647d",
+      "exports": [
+        "ElProfessorClientLogos"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "professor/lib/el-professor-clients.ts"
+      ],
+      "packages": [],
+      "hash": "289e9c6094bde172a638e70f3888889dcd4e5501f73e19fd276dab137ad8bc3b",
+      "snapshot": "commit"
+    },
+    "professor/components/executive-navbar.tsx": {
+      "sourceHash": "eafb76f6f2d755e0b493662a5350fcc4ad594d5d851544ef6570fd4120d7a19a",
+      "exports": [
+        "ExecutiveNavbar"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/brand.tsx",
+        "professor/components/site-interactions.tsx",
+        "professor/components/ui/resizable-navbar.tsx"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "d15109bba73de7e7f2e485c64bc2ce6b1a35d16c18b8ca88bf0a49134e4360c9",
+      "snapshot": "commit"
+    },
+    "professor/components/hero-actions.tsx": {
+      "sourceHash": "a2962c386b175ea0875d3dfd951070e64206c6c425d0f9323861a81493f120aa",
+      "exports": [
+        "HeroActions"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/kokonutui/gradient-button.tsx",
+        "professor/components/ui/shiny-button.tsx"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "4859369931236165af2bbe2bcb19495ac3f396bcc90bf45d8dbdaf777cfe6de3",
+      "snapshot": "commit"
+    },
+    "professor/components/hero-description.tsx": {
+      "sourceHash": "b72d9f39a2168dca209a3ce9a297a3d07f7757a083045c59abb287cb968da328",
+      "exports": [
+        "HeroDescription"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/aceternity/hero-highlight.tsx"
+      ],
+      "packages": [
+        "motion"
+      ],
+      "hash": "53f71e859aff36ad76dc5b5c1375bcc1a17c0e2ac7cd5700084965e31d614328",
+      "snapshot": "commit"
+    },
+    "professor/components/kokonutui/gradient-button.tsx": {
+      "sourceHash": "275d6ec220269c8dc569a0b953449ec1e14d843df05817badd1fb76fb5975dc0",
+      "exports": [
+        "GradientButton"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "f05e4782c41c327e9ea6116f7dfdd62b4bae595cef3a2e9cc4b57c1bde7821dc",
+      "snapshot": "commit"
+    },
+    "professor/components/landing-sections.tsx": {
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "LandingSections",
+        "WhatsAppIcon",
+        "Footer"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/audience-guide.tsx",
+        "professor/components/brand.tsx",
+        "professor/components/partnership-story.tsx",
+        "professor/components/site-interactions.tsx",
+        "professor/components/contact-form.tsx",
+        "professor/components/visual-experience.tsx",
+        "professor/lib/content.ts",
+        "professor/components/partner-client-logos.tsx",
+        "professor/components/michigan-footer.tsx",
+        "professor/components/planning-faq.tsx",
+        "professor/components/training-formats.tsx"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "2dea0ee45e40a70042743c29a167faae3d7af88b56a698daa4a64e54871a624e",
+      "snapshot": "commit"
+    },
+    "professor/components/leadership-promotion-scene.ts": {
+      "sourceHash": "c0c90b97c179d734e9cca70c7886790badbfaa2cbaed52546271c879e6fb3e92",
+      "exports": [
+        "LeadershipSceneOptions",
+        "createLeadershipPromotionScene"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "three"
+      ],
+      "hash": "c0c90b97c179d734e9cca70c7886790badbfaa2cbaed52546271c879e6fb3e92",
+      "snapshot": "commit"
+    },
+    "professor/components/leadership-promotion.tsx": {
+      "sourceHash": "74aa2be3a97fcd869256fb1c8b1fb62076556c622a0c269f4c96224684ae7906",
+      "exports": [
+        "LeadershipPromotion"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/leadership-promotion.worker.ts",
+        "professor/components/leadership-promotion-scene.ts",
+        "professor/components/leadership-promotion.worker.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "74aa2be3a97fcd869256fb1c8b1fb62076556c622a0c269f4c96224684ae7906",
+      "snapshot": "commit"
+    },
+    "professor/components/leadership-promotion.worker.ts": {
+      "sourceHash": "95e931284c4e095c5d375ab656406de43ab6fd9ca09e5bf3831b3c7edddedf52",
+      "exports": [
+        "LeadershipWorkerMessage",
+        "LeadershipWorkerResponse"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/leadership-promotion-scene.ts"
+      ],
+      "packages": [],
+      "hash": "95e931284c4e095c5d375ab656406de43ab6fd9ca09e5bf3831b3c7edddedf52",
+      "snapshot": "commit"
+    },
+    "professor/components/magic-ui/globe.tsx": {
+      "sourceHash": "d6608e365e76c3ddb7bc49c2848e01b65305366f9d02d62550c34bf132823720",
+      "exports": [
+        "Globe"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "cobe",
+        "motion",
+        "react"
+      ],
+      "hash": "d3b85d0a8522eb18c1900104dd3e317222cf0e516ac0b69d42914aedc7fa94b3",
+      "snapshot": "commit"
+    },
+    "professor/components/michigan-footer.tsx": {
+      "sourceHash": "b4ac770b739b61322b7301fd6cf810362289f7ff587160f42da0c08364f94ba0",
+      "exports": [
+        "MichiganFooter"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/brand.tsx"
+      ],
+      "packages": [],
+      "hash": "90841bc01d91ac674564b57af50ce9b9ebfa85158eee48330320c68b479134ec",
+      "snapshot": "commit"
+    },
+    "professor/components/partner-client-hatch.tsx": {
+      "sourceHash": "c6e108313a08ae55761b647fef1a865928673ece27426a30dd628eb50b3b4e24",
+      "exports": [
+        "PartnerClientHatch"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "1f68822867bd1d3edac54a836c7bbfb22c1f8dca8e893b8e92fb3d2076b8a11b",
+      "snapshot": "commit"
+    },
+    "professor/components/partner-client-logos.tsx": {
+      "sourceHash": "173870b13629bbe5d46661a3814848415948668a45a8e8a138a6f7b9495663e4",
+      "exports": [
+        "PartnerClientLogos"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/partner-clients.ts"
+      ],
+      "packages": [],
+      "hash": "289552f5c6e5a6c15b6d858d6239b834bb069347eaf52672b1046de3357074de",
+      "snapshot": "commit"
+    },
+    "professor/components/partnership-story.tsx": {
+      "sourceHash": "6a23175301fa1a3b927809421270df17f6892678b07978f28f4c8e85cbe7a571",
+      "exports": [
+        "PartnershipStory"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/BlurText.tsx",
+        "professor/components/brand.tsx"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "6eb4a9b4ae8f77cd8c33aa6e176bdecffe3739e02aa6c479b80b1d80a558ed2c",
+      "snapshot": "commit"
+    },
+    "professor/components/planning-faq.tsx": {
+      "sourceHash": "060f5871a91c274cbe991bf6c1c54a6c19f64ccee6015b6dee2a183a1e85031f",
+      "exports": [
+        "PlanningFaq"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/accordion.tsx"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "c6eb227accdd30c7f6f8f3f17428eb1a30f1ca597e545035ea82c110808ccca3",
+      "snapshot": "commit"
+    },
+    "professor/components/scrim-ui/voice-waveform.tsx": {
+      "sourceHash": "99d0b4c40afa56e4d9ceaeaf8388e25e966746f9b221db6169046efdf5a1f3bd",
+      "exports": [
+        "WaveformState",
+        "VoiceWaveformProps",
+        "VoiceWaveform"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "snapshot": "commit",
+      "hash": "99d0b4c40afa56e4d9ceaeaf8388e25e966746f9b221db6169046efdf5a1f3bd",
+      "license": {
+        "provider": "Scrim UI",
+        "url": "https://scrimui.dev/pro",
+        "license": "MIT"
+      }
+    },
+    "professor/components/site-interactions.tsx": {
+      "sourceHash": "f31e0ede84d6bf8b3f8752930856fdef43dad50c3611ad5a463152cf7b05eee2",
+      "exports": [
+        "ReadingProgress",
+        "MobileMenu",
+        "Reveal",
+        "SignatureText"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/button.tsx",
+        "professor/components/ui/sheet.tsx",
+        "professor/components/BlurText.tsx"
+      ],
+      "packages": [
+        "lucide-react",
+        "motion",
+        "react"
+      ],
+      "hash": "f0df54bbad81bb90c2c11183ad22bf55b9a9c572f49cfb3f1640eef546935814",
+      "snapshot": "commit"
+    },
+    "professor/components/smooth-scroll.tsx": {
+      "sourceHash": "65bf0fbcfbca75a38ec7a5e796d8a5f05fd911ecdba654a923883d7015a4d03b",
+      "exports": [
+        "SmoothScroll"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "lenis",
+        "next",
+        "react"
+      ],
+      "hash": "65bf0fbcfbca75a38ec7a5e796d8a5f05fd911ecdba654a923883d7015a4d03b",
+      "snapshot": "commit"
+    },
+    "professor/components/sora-ui/effects/logo-carousel-swapper.tsx": {
+      "sourceHash": "4d5343a375366ec7ab232fca83b183e34a0fd559593c7d8ecc63e74742b21bd5",
+      "exports": [
+        "LogoCarouselSwapperItem",
+        "LogoCarouselSwapperRow",
+        "LogoCarouselSwapperProps",
+        "LogoCarouselSwapper"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "class-variance-authority",
+        "motion",
+        "react"
+      ],
+      "snapshot": "commit",
+      "hash": "b3284ee2b1c375abb25abb3b6d21606ade9d3d46d16f908f1804534dc2fdfbfe",
+      "license": {
+        "provider": "Sora UI",
+        "url": "https://github.com/SoraLabsOSS/ui/blob/main/LICENSE.md",
+        "license": "MIT"
+      }
+    },
+    "professor/components/sora-ui/effects/tilt-card.tsx": {
+      "sourceHash": "e41b184939f2b4d1351ec19da9259334528aa0f4cc933fb996d42fbd1335c4bd",
+      "exports": [
+        "TiltCardProps",
+        "TiltCard"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Sora UI · confirmar procedência da peça (MIT ou Animate UI)",
+        "url": "https://github.com/SoraLabsOSS/ui/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/sora-ui/effects/video-player.tsx": {
+      "sourceHash": "53242fd75a7bb0170cc9827242ca5e4d932d212a5f7461840838fae0c4596a76",
+      "exports": [
+        "VideoPlayerChapter",
+        "VideoPlayerProps",
+        "VideoPlayer"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Sora UI · confirmar procedência da peça (MIT ou Animate UI)",
+        "url": "https://github.com/SoraLabsOSS/ui/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/sora-ui/texts/text-effect.tsx": {
+      "sourceHash": "bc63de755319d9c3327c3e51c91411ae72ac5b229c7c9613cfb45f850f367e61",
+      "exports": [
+        "TextEffectPreset",
+        "TextEffectPer",
+        "TextEffectProps",
+        "blurRevealItemVariants",
+        "TextEffect"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Sora UI · confirmar procedência da peça (MIT ou Animate UI)",
+        "url": "https://github.com/SoraLabsOSS/ui/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/teaser-video.tsx": {
+      "sourceHash": "163b2c27e6c05afda3e93318138804dc7275ff2134d535a07593421f5631ea83",
+      "exports": [
+        "TeaserVideo"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/sora-ui/effects/video-player.tsx"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "64e37133d5df798432b396a8474e5b47e4459ec67ac8b22622961521aac9f39a",
+      "snapshot": "commit"
+    },
+    "professor/components/training-formats.tsx": {
+      "sourceHash": "6ba8504a1c8689dc82b20c1be1657e6eeeb6c9a398e3bbc0253ce69b340d8e8b",
+      "exports": [
+        "TrainingFormats"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/badge.tsx",
+        "professor/components/site-interactions.tsx",
+        "professor/components/kokonutui/gradient-button.tsx"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "90d80576585b73eb2d70b3de333fc4de62a6aea41023b459053c08faa8dc60f5",
+      "snapshot": "commit"
+    },
+    "professor/components/ui/accordion.tsx": {
+      "sourceHash": "33e1c60ba503f4eb36f9a8b1f68b236174b11656d8efea6bac65abddda2f9019",
+      "exports": [
+        "Accordion",
+        "AccordionItem",
+        "AccordionTrigger",
+        "AccordionContent"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "hash": "efb419290166b4edf0c0a8247e0459b386e715a201066a47f08b11370fdae7c7",
+      "snapshot": "commit"
+    },
+    "professor/components/ui/badge.tsx": {
+      "sourceHash": "5706189b86e8670499fb33f37147dd6f65c39d59eef5211e34157f2952c35e32",
+      "exports": [
+        "Badge",
+        "badgeVariants"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "hash": "82365d737f39133a160943ebd018e9f2e787be4af53012eaa6ab0a9d32f6d7d0",
+      "snapshot": "commit"
+    },
+    "professor/components/ui/button.tsx": {
+      "sourceHash": "081d2a1cb4f3aec636a6894d9eff4e90d476d5db85b82d0399c1f4d18517112e",
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "hash": "14d76cae62c30c74503eb50c01bb15ee9b395fb41ea88f9c3ed3317be320c88a",
+      "snapshot": "commit"
+    },
+    "professor/components/ui/card.tsx": {
+      "sourceHash": "625fce5e16577a45108a86d7afcd70b8931cb2032abe0d6a3faf1010f666d672",
+      "exports": [
+        "Card",
+        "CardHeader",
+        "CardFooter",
+        "CardTitle",
+        "CardAction",
+        "CardDescription",
+        "CardContent"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "990212e03f721f2fab046c04855d518ab378a830055d2f7e235721d4800f0627",
+      "snapshot": "commit"
+    },
+    "professor/components/ui/glowing-effect.tsx": {
+      "sourceHash": "4344898107e1cf752642812eb88b2aeb5f2691224f888bd813ad9137f235c4d3",
+      "exports": [
+        "GlowingEffect"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Aceternity UI",
+        "url": "https://ui.aceternity.com/licence"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/ui/resizable-navbar.tsx": {
+      "sourceHash": "0b048f09abd94b251d4c04be95b132d4a44a1ebe0a571aec6bbecd90d9b04941",
+      "exports": [
+        "Navbar",
+        "NavBody",
+        "NavItems",
+        "MobileNav",
+        "MobileNavHeader",
+        "MobileNavMenu",
+        "MobileNavToggle",
+        "NavbarLogo",
+        "NavbarButton"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "lucide-react",
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Aceternity UI",
+        "url": "https://ui.aceternity.com/licence"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/ui/sheet.tsx": {
+      "sourceHash": "adb432b6f9d7a4733caa45ba8bf510a8a7ff0f6d0dd3aa1f013959fb61268234",
+      "exports": [
+        "Sheet",
+        "SheetTrigger",
+        "SheetClose",
+        "SheetContent",
+        "SheetHeader",
+        "SheetFooter",
+        "SheetTitle",
+        "SheetDescription"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts",
+        "professor/components/ui/button.tsx"
+      ],
+      "packages": [
+        "@base-ui/react",
+        "lucide-react",
+        "react"
+      ],
+      "hash": "82a383aa19e4bf489c7e851c305ab6202681e473d84571a3e11b96714fbcbc4c",
+      "snapshot": "commit"
+    },
+    "professor/components/ui/shiny-button.tsx": {
+      "sourceHash": "ef22d54a75d33411d2bf5eeaf446b1b9a8ea3abc33e0c6ef783d731358408226",
+      "exports": [
+        "ShinyButton"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "ScrollX UI",
+        "url": "https://github.com/Adityakishore0/ScrollX-UI/blob/main/LICENSE.md",
+        "styles": "app/globals.css",
+        "styleHash": "dadbc19af379f602e8b5b6e910b39a5735c63942beb9552ac285b5fcba617a17"
+      },
+      "snapshot": "commit"
+    },
+    "professor/components/ui/skeleton.tsx": {
+      "sourceHash": "4c342102b2bbf5bd8c04fa151fe5c13c42faee2f9587a3586c27322020ca35d1",
+      "exports": [
+        "Skeleton"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/utils.ts"
+      ],
+      "packages": [],
+      "hash": "247c7cb5bec1023d8ef9dad23da57ab738995aff433ed06f4cc9c77937161669",
+      "snapshot": "commit"
+    },
+    "professor/components/visual-experience.tsx": {
+      "sourceHash": "5d17654a99efa38df6581613d7b9a922d4e675f188d5814aaaa0ed0b9dbd4464",
+      "exports": [
+        "HeroAtmosphere",
+        "HeroTitle",
+        "GoldGlow",
+        "LeadershipStatement",
+        "ExecutivePortrait"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/glowing-effect.tsx",
+        "professor/components/ScrollReveal.tsx",
+        "professor/components/BlurText.tsx",
+        "professor/components/LightRays.tsx",
+        "professor/components/Noise.tsx",
+        "professor/components/Particles.tsx"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "1d06e44c51c67e6f269cc6144111ad5e3a1b21ac1017f19f15755b7af3a3735e",
+      "snapshot": "commit"
+    },
+    "professor/lib/content.ts": {
+      "sourceHash": "26d567f243a5451ce7fa225403fafda7830e37f75be0b898c9d27336c4b90e76",
+      "exports": [
+        "whatsapp"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "26d567f243a5451ce7fa225403fafda7830e37f75be0b898c9d27336c4b90e76",
+      "snapshot": "commit"
+    },
+    "professor/lib/el-professor-clients.ts": {
+      "sourceHash": "bb0d98a3d2599f1945814c5278468f2998a0fefdebacaa631b286715ccc52d8c",
+      "exports": [
+        "elProfessorClients"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "bb0d98a3d2599f1945814c5278468f2998a0fefdebacaa631b286715ccc52d8c",
+      "snapshot": "commit"
+    },
+    "professor/lib/michigan-clients.ts": {
+      "sourceHash": "1d33fc4760058e74597ff53b92447f3c3c7f661a58abba14369969c124321703",
+      "exports": [
+        "michiganClients"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "1d33fc4760058e74597ff53b92447f3c3c7f661a58abba14369969c124321703",
+      "snapshot": "commit"
+    },
+    "professor/lib/partner-clients.ts": {
+      "sourceHash": "c7965bc7f31814ab872af30dc2678c49c92e0e0a0335339e8f05667b22e0f049",
+      "exports": [
+        "partnerClientRows",
+        "partnerClients",
+        "featuredPartnerClients"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/lib/el-professor-clients.ts",
+        "professor/lib/michigan-clients.ts"
+      ],
+      "packages": [],
+      "hash": "36abc182798437b2ab4b205b50444937087dbea4d3683b8afb43d31fa9da68e2",
+      "snapshot": "commit"
+    },
+    "professor/lib/rd-form-origin.ts": {
+      "sourceHash": "fd5ed431833919284a3a1a6ebb803a4c289e135b913a3cffc05233796076c277",
+      "exports": [
+        "BONUS_LEAD_TAG",
+        "BONUS_FORM_ID",
+        "LANDING_FORM_ID",
+        "applyBonusOrigin"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "external": {
+        "provider": "Integração de campanha configurada no aplicativo"
+      },
+      "snapshot": "commit"
+    },
+    "professor/lib/utils.ts": {
+      "sourceHash": "9304a861c8673bee09e0f12de31773abbde503b02e59dfd74763ddec2e37cf05",
+      "exports": [
+        "cn"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "hash": "9304a861c8673bee09e0f12de31773abbde503b02e59dfd74763ddec2e37cf05",
+      "snapshot": "commit"
+    },
+    "webinar/app/page.jsx": {
+      "sourceHash": "4e3a4c8b082bf102f81643e48769b270d054d711725106b6dc4c4ee414f7c832",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/RuntimeEffects.jsx",
+        "webinar/components/Header.jsx",
+        "webinar/components/Hero.jsx",
+        "webinar/components/Evidence.jsx",
+        "webinar/components/Audience.jsx",
+        "webinar/components/Agenda.jsx",
+        "webinar/components/Speaker.jsx",
+        "webinar/components/VideoTestimonials.jsx",
+        "webinar/components/Registration.jsx",
+        "webinar/components/Footer.jsx"
+      ],
+      "packages": [],
+      "hash": "4e3a4c8b082bf102f81643e48769b270d054d711725106b6dc4c4ee414f7c832",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/Agenda.jsx": {
+      "sourceHash": "bc4f1f9619fec54667c6901e50fe5ad78bebe43089b5ce321597b5028c9b2db2",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/AgendaEntrance.jsx"
+      ],
+      "packages": [],
+      "hash": "bc4f1f9619fec54667c6901e50fe5ad78bebe43089b5ce321597b5028c9b2db2",
+      "snapshot": "commit"
+    },
+    "webinar/components/AgendaEntrance.jsx": {
+      "sourceHash": "0002dfb0a25f88289f5f09325441fe1529f96bd87949470b2df2c83db8303772",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/AgendaTimeline.jsx"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "0002dfb0a25f88289f5f09325441fe1529f96bd87949470b2df2c83db8303772",
+      "snapshot": "commit"
+    },
+    "webinar/components/AgendaTimeline.jsx": {
+      "sourceHash": "8660c866cffb383bec2bf11fdf5675c428ecaa6ca989dd32bc173fb1f6098857",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "8660c866cffb383bec2bf11fdf5675c428ecaa6ca989dd32bc173fb1f6098857",
+      "snapshot": "commit"
+    },
+    "webinar/components/AnimatedArtwork.jsx": {
+      "sourceHash": "ef180860bd2e0bb26a2990ca0488b2b98f1fca0dc1b0f3af38f3676d65097cbf",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "ef180860bd2e0bb26a2990ca0488b2b98f1fca0dc1b0f3af38f3676d65097cbf",
+      "snapshot": "commit"
+    },
+    "webinar/components/Audience.jsx": {
+      "sourceHash": "bc6a6983e64e37e358ba347ab1ed6fac53fe0ba18dc3c4d29f8dcd27bea0a118",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/AudienceGlobe.jsx",
+        "webinar/components/AudienceDiagrams.jsx"
+      ],
+      "packages": [],
+      "hash": "bc6a6983e64e37e358ba347ab1ed6fac53fe0ba18dc3c4d29f8dcd27bea0a118",
+      "snapshot": "commit"
+    },
+    "webinar/components/AudienceDiagrams.jsx": {
+      "sourceHash": "b615daa7b73ff5c06d80bb0976fb766be801a4768ca2e8f3ac2d7e8ba6d6e281",
+      "exports": [
+        "InvestmentVisual",
+        "PeopleVisual"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/AnimatedArtwork.jsx"
+      ],
+      "packages": [],
+      "hash": "b615daa7b73ff5c06d80bb0976fb766be801a4768ca2e8f3ac2d7e8ba6d6e281",
+      "snapshot": "commit"
+    },
+    "webinar/components/AudienceGlobe.jsx": {
+      "sourceHash": "8a2e38bb02f38fe9a8db9c51f4a120f92d066d71710318c46b0f85ddda7288ea",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "cobe",
+        "react"
+      ],
+      "hash": "8a2e38bb02f38fe9a8db9c51f4a120f92d066d71710318c46b0f85ddda7288ea",
+      "snapshot": "commit"
+    },
+    "webinar/components/CalendarActions.jsx": {
+      "sourceHash": "3750d638b2fc896cbb50d85620c9e6289cd9c780f2ec2cc7d4db6810e623755f",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "3750d638b2fc896cbb50d85620c9e6289cd9c780f2ec2cc7d4db6810e623755f",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/Closing.jsx": {
+      "sourceHash": "8313276c57a21106d6c0cc4fcc381844de39ac14102427bed318a0de7b14b151",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [],
+      "hash": "8313276c57a21106d6c0cc4fcc381844de39ac14102427bed318a0de7b14b151",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/CompactHeroSpeaker.jsx": {
+      "sourceHash": "307bf47c12fd7e4c28e41282184f326161e4f21aa0b68b224d6fc8948c23c381",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/HeroSpeakerIdentity.jsx",
+        "webinar/components/WebinarSeal.jsx",
+        "webinar/components/HeroImage.jsx"
+      ],
+      "packages": [],
+      "hash": "307bf47c12fd7e4c28e41282184f326161e4f21aa0b68b224d6fc8948c23c381",
+      "snapshot": "commit"
+    },
+    "webinar/components/CountUp.jsx": {
+      "sourceHash": "e419c7176bcb8fc78e1ca17e9d4f2561350685143556445075bf8543d88b6ef5",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "e419c7176bcb8fc78e1ca17e9d4f2561350685143556445075bf8543d88b6ef5",
+      "snapshot": "commit"
+    },
+    "webinar/components/DesktopHeroSpeaker.jsx": {
+      "sourceHash": "8411f6097e90b8d6d5e7b4b6abda8402a2bf3cebcc708206248660570515562b",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/HeroAtmosphere.jsx",
+        "webinar/components/HeroImage.jsx"
+      ],
+      "packages": [],
+      "hash": "8411f6097e90b8d6d5e7b4b6abda8402a2bf3cebcc708206248660570515562b",
+      "snapshot": "commit"
+    },
+    "webinar/components/EventClock.jsx": {
+      "sourceHash": "5264cfddb2fa562fe323a90e615406e0914f03b02a011f6fe47fdbdf62c15554",
+      "exports": [
+        "EventClockProvider",
+        "NavCountdown",
+        "SignupCountdown"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "webinar/event-time.mjs"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "working-tree"
+    },
+    "webinar/components/Evidence.jsx": {
+      "sourceHash": "102da8e9c6d8fed528a3483227ee14d5b2433f4973cb5fe8320219b3bafc2ecd",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/CountUp.jsx"
+      ],
+      "packages": [],
+      "hash": "102da8e9c6d8fed528a3483227ee14d5b2433f4973cb5fe8320219b3bafc2ecd",
+      "snapshot": "commit"
+    },
+    "webinar/components/Faq.jsx": {
+      "sourceHash": "24a30a00b28842bf544e490b9666aa88c45df45f403383947b8483b87be0f897",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "24a30a00b28842bf544e490b9666aa88c45df45f403383947b8483b87be0f897",
+      "snapshot": "commit"
+    },
+    "webinar/components/Footer.jsx": {
+      "sourceHash": "aa13a4c8bb6bfb2df4a0f02ed2406aafa73e01495ea28056ed82f53706790dde",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "aa13a4c8bb6bfb2df4a0f02ed2406aafa73e01495ea28056ed82f53706790dde",
+      "snapshot": "commit"
+    },
+    "webinar/components/Header.jsx": {
+      "sourceHash": "43c945c00848ddaf8dd55837c72e0a7a6d0c88cabc9cb247b70a68265968c3a5",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "43c945c00848ddaf8dd55837c72e0a7a6d0c88cabc9cb247b70a68265968c3a5",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/Hero.jsx": {
+      "sourceHash": "75708712cd4573f81f8dd63c2e235c9d87d17a75fe97ea02898514eeeb141c87",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/ResponsiveHeroSpeaker.jsx",
+        "webinar/components/HeroHighlight.jsx"
+      ],
+      "packages": [],
+      "hash": "75708712cd4573f81f8dd63c2e235c9d87d17a75fe97ea02898514eeeb141c87",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/HeroAtmosphere.jsx": {
+      "sourceHash": "b3fb75948cf2a06a850a4244127bd6d96ff7787d7c36b065bd4d71d28267c38f",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/reactbits/Grainient.jsx"
+      ],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "webinar/components/HeroHighlight.jsx": {
+      "sourceHash": "c76be031384d5dba53cff524e2f8405d79de5ef7c058bb847aa2ae0fb9820478",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Aceternity UI",
+        "url": "https://ui.aceternity.com/licence"
+      },
+      "snapshot": "commit"
+    },
+    "webinar/components/HeroImage.jsx": {
+      "sourceHash": "3a89a58a24318191605698476dc112331f966365e84eb09e69e08ab2ffc15905",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "3a89a58a24318191605698476dc112331f966365e84eb09e69e08ab2ffc15905",
+      "snapshot": "commit"
+    },
+    "webinar/components/HeroParticles.jsx": {
+      "sourceHash": "a940e6a593d54a48cf6313a0d14491f6778a26a79da4cdc61ae7ae7656ef1d93",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "ogl",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "webinar/components/HeroSpeakerIdentity.jsx": {
+      "sourceHash": "a3899927a7ad786388d16083f1dc7280329b18934e53c5bf4114401f6b83530d",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "a3899927a7ad786388d16083f1dc7280329b18934e53c5bf4114401f6b83530d",
+      "snapshot": "commit"
+    },
+    "webinar/components/MichiganClients.jsx": {
+      "sourceHash": "9474137e802761daa4a5bf24f5d2e9c556b3dfedd807d4baea29804ff7e67422",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/lib/michigan-clients.js"
+      ],
+      "packages": [],
+      "hash": "9474137e802761daa4a5bf24f5d2e9c556b3dfedd807d4baea29804ff7e67422",
+      "snapshot": "commit"
+    },
+    "webinar/components/Registration.jsx": {
+      "sourceHash": "f963e34a0d126cbd1b53daff33ef500a14e06a4f7c421027f289e2855ebf8ff9",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "f963e34a0d126cbd1b53daff33ef500a14e06a4f7c421027f289e2855ebf8ff9",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/RegistrationAction.jsx": {
+      "sourceHash": "a43db077ecc6baf34151b3c46f18cd25f5060ae1ff074bcf43adcc8b9caa7d2b",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [],
+      "hash": "a43db077ecc6baf34151b3c46f18cd25f5060ae1ff074bcf43adcc8b9caa7d2b",
+      "snapshot": "commit"
+    },
+    "webinar/components/RegistrationFlip.jsx": {
+      "sourceHash": "9b92b3503f30fcc5d6e8f400d7f60aa799934975b576fe43721dd59cee6ba0c1",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+        "styles": "registration-flip.css",
+        "styleHash": "c97e536003958e0b004dde499807a27fb7a4edce12dc2c0039c72985d06b24d0"
+      },
+      "snapshot": "commit"
+    },
+    "webinar/components/ResponsiveHeroSpeaker.jsx": {
+      "sourceHash": "e76fd73c7874bef2a898d0ced1dbc4576ce14c1a890e3cdba0432101a1b39d04",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/CompactHeroSpeaker.jsx",
+        "webinar/components/DesktopHeroSpeaker.jsx"
+      ],
+      "packages": [
+        "next",
+        "react"
+      ],
+      "hash": "e76fd73c7874bef2a898d0ced1dbc4576ce14c1a890e3cdba0432101a1b39d04",
+      "snapshot": "commit"
+    },
+    "webinar/components/RuntimeEffects.jsx": {
+      "sourceHash": "e6055812f0fdd47fa0ae696ddc5e6d4ae73387365380c69720e3d50af33e1948",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/lib/visual-effects.js",
+        "webinar/lib/smooth-scroll.js",
+        "webinar/lib/reveal.js"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "e6055812f0fdd47fa0ae696ddc5e6d4ae73387365380c69720e3d50af33e1948",
+      "snapshot": "working-tree"
+    },
+    "webinar/components/Speaker.jsx": {
+      "sourceHash": "dab4ae6b020d12e4848677eb44a8c31cddb0adde74910e7e334fd8c4b9c53de8",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/MichiganClients.jsx"
+      ],
+      "packages": [],
+      "hash": "dab4ae6b020d12e4848677eb44a8c31cddb0adde74910e7e334fd8c4b9c53de8",
+      "snapshot": "commit"
+    },
+    "webinar/components/VideoTestimonialModal.jsx": {
+      "sourceHash": "0c3cb42b49696e1055f86719f7921af33f249b884314043ff55aca4f17bac6a5",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react",
+        "react-dom"
+      ],
+      "hash": "0c3cb42b49696e1055f86719f7921af33f249b884314043ff55aca4f17bac6a5",
+      "snapshot": "commit"
+    },
+    "webinar/components/VideoTestimonials.jsx": {
+      "sourceHash": "063ec7149fcfe7d4ed4e8ec9749f1bcc3e0b0fcf2e579f78dba545b7fc1cf458",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/components/reactbits/TestimonialAccordion.jsx",
+        "webinar/components/VideoTestimonialModal.jsx"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "57525318cce088b7ac25a93827cca6633eb0f96459b8f061e95d4e0953207fc8",
+      "snapshot": "commit"
+    },
+    "webinar/components/WebinarSeal.jsx": {
+      "sourceHash": "c8145dc556611fb912eca382d4e4c68ee4f15bc2ca51377f72a124b9da1cbcac",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/lib/hero-seal.js"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "c8145dc556611fb912eca382d4e4c68ee4f15bc2ca51377f72a124b9da1cbcac",
+      "snapshot": "commit"
+    },
+    "webinar/components/reactbits/Grainient.jsx": {
+      "sourceHash": "4f418035cc6bf1f78949a6fa8a00fb050b4bd5b63b216f6738ac12edcfe4e536",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "ogl",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "webinar/components/reactbits/TestimonialAccordion.jsx": {
+      "sourceHash": "08b794c78c8fb89aaed7045f88ac425886be5a8e244136426fc1a926cf754d73",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "gsap",
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+        "styles": "testimonials.css",
+        "styleHash": "f8cf0226bb20c3f8dfb9dffb6a7520f6512c8ac4a85a11c162e4747a9e40c1d9"
+      },
+      "snapshot": "commit"
+    },
+    "webinar/event-time.mjs": {
+      "sourceHash": "3da726e204fbd22ac9842b43edbeea8938b7f0958e44594ca88cff4533f2e351",
+      "exports": [
+        "remainingTime"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [],
+      "hash": "3da726e204fbd22ac9842b43edbeea8938b7f0958e44594ca88cff4533f2e351",
+      "snapshot": "commit"
+    },
+    "webinar/lib/hero-seal.js": {
+      "sourceHash": "8b245e0560021c102f97debb7571e017713525848ca4adbe636de2647b117224",
+      "exports": [
+        "mountHeroSeal"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "8b245e0560021c102f97debb7571e017713525848ca4adbe636de2647b117224",
+      "snapshot": "commit"
+    },
+    "webinar/lib/michigan-clients.js": {
+      "sourceHash": "86e6f69b1c303ccffa4f946263fe53d2a11dc1159b2a929b1e44956d52b6038a",
+      "exports": [
+        "michiganClients"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "86e6f69b1c303ccffa4f946263fe53d2a11dc1159b2a929b1e44956d52b6038a",
+      "snapshot": "commit"
+    },
+    "webinar/lib/reveal.js": {
+      "sourceHash": "5c7666157a90ba6c24a13da937467cefafa63ac29c116b97141023e36a6143d7",
+      "exports": [
+        "mountReveals"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "5c7666157a90ba6c24a13da937467cefafa63ac29c116b97141023e36a6143d7",
+      "snapshot": "commit"
+    },
+    "webinar/lib/scope.js": {
+      "sourceHash": "2823bfd1fa8cf98935108ff33e42b2be53144a69fc0c90fcda33ae26ce2f7358",
+      "exports": [
+        "createScope"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "2823bfd1fa8cf98935108ff33e42b2be53144a69fc0c90fcda33ae26ce2f7358",
+      "snapshot": "commit"
+    },
+    "webinar/lib/smooth-scroll.js": {
+      "sourceHash": "da9351f51105523133b95c31a670ef097b67359976fbb0122e059ef576e860bc",
+      "exports": [
+        "mountSmoothScroll"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/lib/scope.js"
+      ],
+      "packages": [
+        "lenis"
+      ],
+      "hash": "da9351f51105523133b95c31a670ef097b67359976fbb0122e059ef576e860bc",
+      "snapshot": "commit"
+    },
+    "webinar/lib/visual-effects.js": {
+      "sourceHash": "b449ce43242c47bcff74d747c2c3591e19590c7663eab8f298192c832b2bd0b7",
+      "exports": [
+        "mountNavbar",
+        "mountGoldGlow",
+        "mountHeroButtons",
+        "mountHeroHighlight",
+        "mountSpeakerMagnet"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "webinar/lib/scope.js"
+      ],
+      "packages": [
+        "motion"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/app/calculadora-roi-corporate/page.jsx": {
+      "sourceHash": "6efbe51cf2e2cfcb55aab693a505f7c4ae105abc2d8e14f540794206bbd5fab7",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/AnimatedTitle.jsx",
+        "roi/components/Header.jsx",
+        "roi/components/NavbarEffects.jsx",
+        "roi/components/EventClock.jsx",
+        "roi/components/Calculator.jsx",
+        "roi/components/Premises.jsx",
+        "roi/components/WebinarSection.jsx",
+        "roi/components/Footer.jsx",
+        "roi/components/CalculatorHeroBackground.jsx"
+      ],
+      "packages": [],
+      "hash": "6efbe51cf2e2cfcb55aab693a505f7c4ae105abc2d8e14f540794206bbd5fab7",
+      "snapshot": "commit"
+    },
+    "roi/app/page.jsx": {
+      "sourceHash": "ae7d32a0a278638b2665b768b1f978c9544a8a8462baca4ef15d8665610ea77f",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "next"
+      ],
+      "hash": "ae7d32a0a278638b2665b768b1f978c9544a8a8462baca4ef15d8665610ea77f",
+      "snapshot": "commit"
+    },
+    "roi/components/AnimatedTitle.jsx": {
+      "sourceHash": "9b4acb15b6a620881d2ca9d5ed1e2bd10f07e0680c7a2463f2afab9bd225edea",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits · Split Text",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/Calculator.jsx": {
+      "sourceHash": "c0c23c049a553d0f6e75a4afcf636f0e2e20fccf1f7e353663c2ce638ebacd66",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/AnimatedTitle.jsx",
+        "roi/lib/calculator.js",
+        "roi/lib/calculator-controls.js",
+        "roi/components/CalculatorNumber.jsx",
+        "roi/components/CalculatorSlider.jsx",
+        "roi/components/PricingToggle.jsx",
+        "roi/components/InvestmentStackedBar.jsx",
+        "roi/lib/simulation-pdf.js"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "df797f9fca0ff67db4ecc0bea4b7d11ff6c2fe33d6c53e0eee53fa32b6c41f96",
+      "snapshot": "commit"
+    },
+    "roi/components/CalculatorHeroBackground.jsx": {
+      "sourceHash": "fcbeabaf7fcd33b0c9ee15338c1737b233b5fca8f82fdb25a7c44c5542b25713",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/reactbits/Threads.jsx"
+      ],
+      "packages": [
+        "next",
+        "react"
+      ],
+      "hash": "fcbeabaf7fcd33b0c9ee15338c1737b233b5fca8f82fdb25a7c44c5542b25713",
+      "snapshot": "commit"
+    },
+    "roi/components/CalculatorNumber.jsx": {
+      "sourceHash": "621e6ce818125208c99da85432630c742b068d23a403fa630015eeb0cdda46f8",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "@number-flow/react",
+        "react"
+      ],
+      "hash": "621e6ce818125208c99da85432630c742b068d23a403fa630015eeb0cdda46f8",
+      "snapshot": "commit"
+    },
+    "roi/components/CalculatorSlider.jsx": {
+      "sourceHash": "001256934747170a3c8bb654e64fb914518eef01612b291a837ea6d8a4934647",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/calculator-controls.js"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "001256934747170a3c8bb654e64fb914518eef01612b291a837ea6d8a4934647",
+      "snapshot": "commit"
+    },
+    "roi/components/CompactHeroSpeaker.jsx": {
+      "sourceHash": "fd4f14c1697498cc0888787e0a5db7147a6a4edecc081c23f84b4d91ad521a19",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/HeroSpeakerIdentity.jsx",
+        "roi/components/WebinarSeal.jsx",
+        "roi/components/HeroImage.jsx"
+      ],
+      "packages": [],
+      "hash": "fd4f14c1697498cc0888787e0a5db7147a6a4edecc081c23f84b4d91ad521a19",
+      "snapshot": "commit"
+    },
+    "roi/components/DesktopHeroSpeaker.jsx": {
+      "sourceHash": "8411f6097e90b8d6d5e7b4b6abda8402a2bf3cebcc708206248660570515562b",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/HeroAtmosphere.jsx",
+        "roi/components/HeroImage.jsx"
+      ],
+      "packages": [],
+      "hash": "8411f6097e90b8d6d5e7b4b6abda8402a2bf3cebcc708206248660570515562b",
+      "snapshot": "commit"
+    },
+    "roi/components/EventClock.jsx": {
+      "sourceHash": "95ac08fc3a69a70e68d635cf7cfd542ffa6091bd57b3dfef4b3d885b842886b8",
+      "exports": [
+        "EventClockProvider",
+        "EventPromotion",
+        "NavCountdown",
+        "SignupCountdown"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/event-time.mjs"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/Footer.jsx": {
+      "sourceHash": "cd779d88330590309d0d1d9943dc6cc999e9176a0b940cea063ce27cc28a6972",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "cd779d88330590309d0d1d9943dc6cc999e9176a0b940cea063ce27cc28a6972",
+      "snapshot": "commit"
+    },
+    "roi/components/FormatControl.jsx": {
+      "sourceHash": "cc1e194244ef365d5da41381ace9232a3a99c311edd476963a4c9ad266dacc0c",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/Header.jsx": {
+      "sourceHash": "ec3c317ee618b639d386941e625b318c5fdeac4b3c7eadf93090143f5bc7d207",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/EventClock.jsx",
+        "roi/components/RegistrationAction.jsx"
+      ],
+      "packages": [],
+      "hash": "ec3c317ee618b639d386941e625b318c5fdeac4b3c7eadf93090143f5bc7d207",
+      "snapshot": "commit"
+    },
+    "roi/components/Hero.jsx": {
+      "sourceHash": "78c56b56b7d51190984e29b5e1e0c942329a60f3491c401ddd3072161e7f54b6",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/components/ResponsiveHeroSpeaker.jsx",
+        "roi/components/HeroHighlight.jsx",
+        "roi/components/RegistrationAction.jsx"
+      ],
+      "packages": [],
+      "hash": "78c56b56b7d51190984e29b5e1e0c942329a60f3491c401ddd3072161e7f54b6",
+      "snapshot": "working-tree"
+    },
+    "roi/components/HeroAtmosphere.jsx": {
+      "sourceHash": "b3fb75948cf2a06a850a4244127bd6d96ff7787d7c36b065bd4d71d28267c38f",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/reactbits/Grainient.jsx"
+      ],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/HeroHighlight.jsx": {
+      "sourceHash": "c76be031384d5dba53cff524e2f8405d79de5ef7c058bb847aa2ae0fb9820478",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "Aceternity UI",
+        "url": "https://ui.aceternity.com/licence"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/HeroImage.jsx": {
+      "sourceHash": "3a89a58a24318191605698476dc112331f966365e84eb09e69e08ab2ffc15905",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "3a89a58a24318191605698476dc112331f966365e84eb09e69e08ab2ffc15905",
+      "snapshot": "commit"
+    },
+    "roi/components/HeroSpeakerIdentity.jsx": {
+      "sourceHash": "a3899927a7ad786388d16083f1dc7280329b18934e53c5bf4114401f6b83530d",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "a3899927a7ad786388d16083f1dc7280329b18934e53c5bf4114401f6b83530d",
+      "snapshot": "commit"
+    },
+    "roi/components/InvestmentRingChart.jsx": {
+      "sourceHash": "cd7c3271f95c45fdc3c33c2f197387c9bee1d7046049ff2e9cebba183065497f",
+      "exports": [
+        "INVESTMENT_CATEGORIES",
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/lib/calculator.js",
+        "roi/lib/investment-chart.js",
+        "roi/lib/result-animation.js",
+        "roi/components/ResultAnimation.jsx"
+      ],
+      "packages": [
+        "@visx/shape",
+        "motion",
+        "react"
+      ],
+      "hash": "cd7c3271f95c45fdc3c33c2f197387c9bee1d7046049ff2e9cebba183065497f",
+      "snapshot": "commit"
+    },
+    "roi/components/InvestmentStackedBar.jsx": {
+      "sourceHash": "5719f978f798b2a334b962c688fc3b963fb9ddce840f02a19e1d2ed79896edc7",
+      "exports": [
+        "ALLOCATION_CATEGORIES",
+        "InvestmentLegend",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/charts/chart-context.jsx",
+        "roi/components/charts/tooltip/chart-tooltip.jsx",
+        "roi/lib/calculator.js",
+        "roi/components/CalculatorNumber.jsx"
+      ],
+      "packages": [
+        "motion",
+        "react",
+        "react-dom"
+      ],
+      "hash": "5719f978f798b2a334b962c688fc3b963fb9ddce840f02a19e1d2ed79896edc7",
+      "snapshot": "commit"
+    },
+    "roi/components/NavbarEffects.jsx": {
+      "sourceHash": "05a4cc94c2e06bdd9a029b74085ac98565f7e54b9f407803aa989add75b30a7c",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/navbar.js"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "05a4cc94c2e06bdd9a029b74085ac98565f7e54b9f407803aa989add75b30a7c",
+      "snapshot": "commit"
+    },
+    "roi/components/PremiseItem.jsx": {
+      "sourceHash": "81d919a99e220af0b0e35b54905038c12e0c6c17acb7b749c43e7fc8489b0f3e",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "81d919a99e220af0b0e35b54905038c12e0c6c17acb7b749c43e7fc8489b0f3e",
+      "snapshot": "commit"
+    },
+    "roi/components/Premises.jsx": {
+      "sourceHash": "9cf761807ff88b1383a3a5c6f98e648ccd02bc078437027c836db31f019bca8a",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/PremiseItem.jsx",
+        "roi/lib/calculator.js"
+      ],
+      "packages": [],
+      "hash": "9cf761807ff88b1383a3a5c6f98e648ccd02bc078437027c836db31f019bca8a",
+      "snapshot": "commit"
+    },
+    "roi/components/PricingToggle.jsx": {
+      "sourceHash": "0568a5aa00fbffdc82c1ed5edd18f86e6678962961f96b3c080c03b9e5120cee",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "0568a5aa00fbffdc82c1ed5edd18f86e6678962961f96b3c080c03b9e5120cee",
+      "snapshot": "commit"
+    },
+    "roi/components/RegistrationAction.jsx": {
+      "sourceHash": "a43db077ecc6baf34151b3c46f18cd25f5060ae1ff074bcf43adcc8b9caa7d2b",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "a43db077ecc6baf34151b3c46f18cd25f5060ae1ff074bcf43adcc8b9caa7d2b",
+      "snapshot": "commit"
+    },
+    "roi/components/ResponsiveHeroAtmosphere.jsx": {
+      "sourceHash": "6f7de289736b6255772243fa9ec381616d3ea849b4d1dad67c4ad8f873f2070c",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/components/HeroAtmosphere.jsx"
+      ],
+      "packages": [
+        "next",
+        "react"
+      ],
+      "hash": "6f7de289736b6255772243fa9ec381616d3ea849b4d1dad67c4ad8f873f2070c",
+      "snapshot": "commit"
+    },
+    "roi/components/ResponsiveHeroSpeaker.jsx": {
+      "sourceHash": "e76fd73c7874bef2a898d0ced1dbc4576ce14c1a890e3cdba0432101a1b39d04",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/CompactHeroSpeaker.jsx",
+        "roi/components/DesktopHeroSpeaker.jsx"
+      ],
+      "packages": [
+        "next",
+        "react"
+      ],
+      "hash": "e76fd73c7874bef2a898d0ced1dbc4576ce14c1a890e3cdba0432101a1b39d04",
+      "snapshot": "commit"
+    },
+    "roi/components/ResultAnimation.jsx": {
+      "sourceHash": "c449583a20e7b4e22ea182c3738d6a6c04252e51e86f94ee66360a717b339003",
+      "exports": [
+        "useResultTransition",
+        "ResultAnimationProvider",
+        "ResultSurface",
+        "AnimatedNumber"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/lib/result-animation.js"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/ResultComposition.jsx": {
+      "sourceHash": "a017f8dd23796303c1afb2b7dc118d9be89a543b512f249d0a293798163b075a",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/lib/calculator.js",
+        "roi/components/ResultAnimation.jsx",
+        "roi/components/InvestmentRingChart.jsx",
+        "roi/lib/investment-chart.js"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "a017f8dd23796303c1afb2b7dc118d9be89a543b512f249d0a293798163b075a",
+      "snapshot": "commit"
+    },
+    "roi/components/SmoothScroll.jsx": {
+      "sourceHash": "f0dd45a866f3dfc54d2e8b13113efd5fedf8143884daec76f45043d60168a950",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "lenis",
+        "react"
+      ],
+      "hash": "f0dd45a866f3dfc54d2e8b13113efd5fedf8143884daec76f45043d60168a950",
+      "snapshot": "commit"
+    },
+    "roi/components/WebinarHeroScene.jsx": {
+      "sourceHash": "d41d28f82f3c83898e6baecd43f891d5eb650d36e2fbe2ef3683f4648dce3102",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/components/EventClock.jsx",
+        "roi/components/HeroImage.jsx",
+        "roi/components/WebinarSeal.jsx"
+      ],
+      "packages": [],
+      "hash": "d41d28f82f3c83898e6baecd43f891d5eb650d36e2fbe2ef3683f4648dce3102",
+      "snapshot": "commit"
+    },
+    "roi/components/WebinarSeal.jsx": {
+      "sourceHash": "eae36323a0d42f474ac21c59a5e032f04f2d87f78fb587a156c656d51bc63535",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/hero-seal.js"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "eae36323a0d42f474ac21c59a5e032f04f2d87f78fb587a156c656d51bc63535",
+      "snapshot": "commit"
+    },
+    "roi/components/WebinarSection.jsx": {
+      "sourceHash": "caaff933d8bcae2c7813255a03b11030925cbdc21d452543795c3241f70046d4",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/AnimatedTitle.jsx",
+        "roi/components/ResponsiveHeroSpeaker.jsx",
+        "roi/components/EventClock.jsx",
+        "roi/components/RegistrationAction.jsx"
+      ],
+      "packages": [],
+      "hash": "caaff933d8bcae2c7813255a03b11030925cbdc21d452543795c3241f70046d4",
+      "snapshot": "working-tree"
+    },
+    "roi/components/charts/chart-config-context.jsx": {
+      "sourceHash": "770d0b1aa8f4d8b40be68e9158b871f177bddab5a286f4d2f83dbaf1ca85ce33",
+      "exports": [
+        "DEFAULT_CHART_CONFIG",
+        "ChartConfigProvider",
+        "useChartConfig",
+        "resolveTooltipBoxMotion"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "770d0b1aa8f4d8b40be68e9158b871f177bddab5a286f4d2f83dbaf1ca85ce33",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/chart-context.jsx": {
+      "sourceHash": "1677e3a4aa9ef658aafd7665a9a43989f1a54d884a1b09d21593db12f1caddb8",
+      "exports": [
+        "chartCssVars",
+        "defaultScatterColors",
+        "ChartProvider",
+        "useChartStable",
+        "useYScale",
+        "useChartHover",
+        "useChart",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/charts/y-axis-scales.js"
+      ],
+      "packages": [
+        "react"
+      ],
+      "hash": "1677e3a4aa9ef658aafd7665a9a43989f1a54d884a1b09d21593db12f1caddb8",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/chart-formatters.js": {
+      "sourceHash": "5044fb8e7e6cfaba51d4d3a1d961ecb53e95d3fdd733cb4b1666cb285bd96821",
+      "exports": [
+        "shortDateFmt",
+        "weekdayDateFmt",
+        "hmsTimeFmt",
+        "intFmt"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "5044fb8e7e6cfaba51d4d3a1d961ecb53e95d3fdd733cb4b1666cb285bd96821",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/indicator-fade.js": {
+      "sourceHash": "ed613478e9a3117c7d327e5ef9d212347fad44319fbdb4b9bd427a6b1169896a",
+      "exports": [
+        "resolveVerticalFadeSides",
+        "indicatorFadeGradientStops"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "ed613478e9a3117c7d327e5ef9d212347fad44319fbdb4b9bd427a6b1169896a",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/tooltip/chart-tooltip.jsx": {
+      "sourceHash": "6bac2d03aa662469743f93b9d554ddb9320f6f6d79e43d3beacbbbb74bbaf982",
+      "exports": [
+        "ChartTooltip",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/charts/chart-config-context.jsx",
+        "roi/components/charts/chart-context.jsx",
+        "roi/components/charts/chart-formatters.js",
+        "roi/components/charts/tooltip/date-ticker.jsx",
+        "roi/components/charts/tooltip/tooltip-box.jsx",
+        "roi/components/charts/tooltip/tooltip-content.jsx",
+        "roi/components/charts/tooltip/tooltip-dot.jsx",
+        "roi/components/charts/tooltip/tooltip-indicator.jsx"
+      ],
+      "packages": [
+        "motion",
+        "react",
+        "react-dom"
+      ],
+      "hash": "6bac2d03aa662469743f93b9d554ddb9320f6f6d79e43d3beacbbbb74bbaf982",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/tooltip/date-ticker.jsx": {
+      "sourceHash": "8eba439459acea53c2dfac8f828a9330f0fa12bc1b211c835c48253268386185",
+      "exports": [
+        "DateTicker",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "8eba439459acea53c2dfac8f828a9330f0fa12bc1b211c835c48253268386185",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/tooltip/tooltip-box.jsx": {
+      "sourceHash": "c0cfb3996dd38504c61343185ba5cfe7883205381cc32bf3dab20251c8bffb5a",
+      "exports": [
+        "TooltipBox",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/utils.js",
+        "roi/components/charts/chart-config-context.jsx",
+        "roi/components/charts/chart-context.jsx"
+      ],
+      "packages": [
+        "motion",
+        "react",
+        "react-dom"
+      ],
+      "hash": "3055779df6b957a8b8cc68ec408b6a88ae8019381345f79fe9260ef3ff9ae9c4",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/tooltip/tooltip-content.jsx": {
+      "sourceHash": "6e9d5a67581cd854cbbcefd1ab5c4820cc15214814e1595ac05f947bb73d6456",
+      "exports": [
+        "TooltipHeader",
+        "TooltipContent",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/utils.js",
+        "roi/components/charts/chart-formatters.js"
+      ],
+      "packages": [],
+      "hash": "6763cce9115a21a94e49970a49890a6ba3671b49232f3cc43a423591a749b472",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/tooltip/tooltip-dot.jsx": {
+      "sourceHash": "38ec338dc423e1c9a3c831f2cf3800e7f44cae7e2e2fe70d9912d72fc4123f80",
+      "exports": [
+        "TooltipDot",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/charts/chart-config-context.jsx",
+        "roi/components/charts/chart-context.jsx"
+      ],
+      "packages": [
+        "motion"
+      ],
+      "hash": "38ec338dc423e1c9a3c831f2cf3800e7f44cae7e2e2fe70d9912d72fc4123f80",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/tooltip/tooltip-indicator.jsx": {
+      "sourceHash": "7cd8382066c30d13d9b0f93ae0776bec5616a6f0be50437bb325f4056da65024",
+      "exports": [
+        "TooltipIndicator",
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/charts/chart-config-context.jsx",
+        "roi/components/charts/chart-context.jsx",
+        "roi/components/charts/indicator-fade.js"
+      ],
+      "packages": [
+        "motion",
+        "react"
+      ],
+      "hash": "7cd8382066c30d13d9b0f93ae0776bec5616a6f0be50437bb325f4056da65024",
+      "snapshot": "commit"
+    },
+    "roi/components/charts/y-axis-scales.js": {
+      "sourceHash": "091f1ebc9ebd1c1ff37ffc60101e833fa2a44ddaaf57a31d65b15e56c8d4744e",
+      "exports": [
+        "DEFAULT_Y_AXIS_ID",
+        "normalizeYAxisId",
+        "groupLinesByYAxisId",
+        "getPrimaryYScale",
+        "buildYScalesForLines",
+        "buildYScalesFromDomains",
+        "wrapSingleYScale"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "@visx/scale"
+      ],
+      "hash": "091f1ebc9ebd1c1ff37ffc60101e833fa2a44ddaaf57a31d65b15e56c8d4744e",
+      "snapshot": "commit"
+    },
+    "roi/components/reactbits/Grainient.jsx": {
+      "sourceHash": "adf1a382edb8a415cb3985c43baee911bad309500cd76c28603b004913acb7ae",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "ogl",
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/reactbits/Threads.css": {
+      "sourceHash": "a4034ff61a926629f95188bb0d1c79a8c1d445b0f24df083c2a839da103f3189",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/components/reactbits/Threads.jsx": {
+      "sourceHash": "98d9f7a942985a11554b0d8211a31469e29810b06b34d5d3c738db19d42b71ee",
+      "exports": [
+        "default"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/components/reactbits/Threads.css"
+      ],
+      "packages": [
+        "react"
+      ],
+      "external": {
+        "provider": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      },
+      "snapshot": "commit"
+    },
+    "roi/event-time.mjs": {
+      "sourceHash": "6cab3d93b4a19ee6f41162ac40129212d8c0f20757d52c81a6609ec8cc5cdeac",
+      "exports": [
+        "WEBINAR_EVENT_AT",
+        "WEBINAR_EVENT_TIME",
+        "remainingTime",
+        "webinarState",
+        "startEventClock"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "6cab3d93b4a19ee6f41162ac40129212d8c0f20757d52c81a6609ec8cc5cdeac",
+      "snapshot": "working-tree"
+    },
+    "roi/lib/calculator-controls.js": {
+      "sourceHash": "a75d7b195d8192aa53c6509a4778d1d19c278e99e01f5a15f0f74ce9054c6f33",
+      "exports": [
+        "CALCULATOR_LIMITS",
+        "normalizeCalculatorInput"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "a75d7b195d8192aa53c6509a4778d1d19c278e99e01f5a15f0f74ce9054c6f33",
+      "snapshot": "commit"
+    },
+    "roi/lib/calculator.js": {
+      "sourceHash": "ca4367666e8d737417bcd596c9c2cdcff02084a52d5a40023b2cf56d8b33c424",
+      "exports": [
+        "PREMISES",
+        "FORMAT_NAMES",
+        "formatCurrency",
+        "formatPercentage",
+        "formatCount",
+        "formatRoi",
+        "readValue",
+        "calculateScenario",
+        "simulate",
+        "buildSummary"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "ca4367666e8d737417bcd596c9c2cdcff02084a52d5a40023b2cf56d8b33c424",
+      "snapshot": "commit"
+    },
+    "roi/lib/hero-seal.js": {
+      "sourceHash": "8b245e0560021c102f97debb7571e017713525848ca4adbe636de2647b117224",
+      "exports": [
+        "mountHeroSeal"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "8b245e0560021c102f97debb7571e017713525848ca4adbe636de2647b117224",
+      "snapshot": "commit"
+    },
+    "roi/lib/investment-chart.js": {
+      "sourceHash": "52cf2776e789fd69d229b0de878767d7b418c1de6e6d6ead7993dab84c1ff788",
+      "exports": [
+        "investmentScale",
+        "ringProgress"
+      ],
+      "usedOnRoute": false,
+      "imports": [],
+      "packages": [],
+      "hash": "52cf2776e789fd69d229b0de878767d7b418c1de6e6d6ead7993dab84c1ff788",
+      "snapshot": "commit"
+    },
+    "roi/lib/michigan-logo-paths.json": {
+      "sourceHash": "9a2b07a6f82dab38807951d6d8f1951d3c286eba704f408ae4f571575f500455",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "9a2b07a6f82dab38807951d6d8f1951d3c286eba704f408ae4f571575f500455",
+      "snapshot": "commit"
+    },
+    "roi/lib/navbar.js": {
+      "sourceHash": "8ad858d0ea43122d5da4ad6763e8ac95bec9f7673595332974c0ff2875238f61",
+      "exports": [
+        "mountNavbar"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/scope.js"
+      ],
+      "packages": [
+        "motion"
+      ],
+      "hash": "810a3a42bde5955cc34157405afefb9491e40430e9c937c02de93e0fc5d98175",
+      "snapshot": "commit"
+    },
+    "roi/lib/result-animation.js": {
+      "sourceHash": "14f94062c9eb7197440c0382e704022ae2b1a2a7fe4292ed03ce603e8042d9e2",
+      "exports": [
+        "FLASH_MS",
+        "ROLL_MS",
+        "stepInput",
+        "digitDestination",
+        "changedSurfaces",
+        "createResultSequence"
+      ],
+      "usedOnRoute": false,
+      "imports": [
+        "roi/lib/calculator.js"
+      ],
+      "packages": [],
+      "hash": "14f94062c9eb7197440c0382e704022ae2b1a2a7fe4292ed03ce603e8042d9e2",
+      "snapshot": "commit"
+    },
+    "roi/lib/scope.js": {
+      "sourceHash": "2823bfd1fa8cf98935108ff33e42b2be53144a69fc0c90fcda33ae26ce2f7358",
+      "exports": [
+        "createScope"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "hash": "2823bfd1fa8cf98935108ff33e42b2be53144a69fc0c90fcda33ae26ce2f7358",
+      "snapshot": "commit"
+    },
+    "roi/lib/simulation-pdf.js": {
+      "sourceHash": "d1fa20343bfb12e508b089765b98acd0b508744311115a35c1fd8063b8e76f4d",
+      "exports": [
+        "createSimulationPdf",
+        "downloadSimulationPdf"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "roi/lib/michigan-logo-paths.json",
+        "roi/lib/calculator.js"
+      ],
+      "packages": [
+        "@pdf-lib/fontkit",
+        "pdf-lib"
+      ],
+      "hash": "d1fa20343bfb12e508b089765b98acd0b508744311115a35c1fd8063b8e76f4d",
+      "snapshot": "commit"
+    },
+    "roi/lib/utils.js": {
+      "sourceHash": "eda3beb73fdfba01f4aacb1b6c1913b02238bc20254793bc9c6ef3c0dc5e72ea",
+      "exports": [
+        "cn"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "hash": "eda3beb73fdfba01f4aacb1b6c1913b02238bc20254793bc9c6ef3c0dc5e72ea",
+      "snapshot": "commit"
+    },
+    "professor/static/3Cs.html": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "e43e0d6d430520fc94e54a418bfec89dd7d6b143de6d42464fbcd1c35ea6f9dd",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/ReadingProgress.tsx": {
+      "sourceFile": "components/site-interactions.tsx",
+      "sourceHash": "f31e0ede84d6bf8b3f8752930856fdef43dad50c3611ad5a463152cf7b05eee2",
+      "exports": [
+        "ReadingProgress"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "motion"
+      ],
+      "hash": "48debff14a5fab8b2b0f53fb54e4e2f5441cb2ccfeec8bebabe37c17bc303072",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/MobileMenu.tsx": {
+      "sourceFile": "components/site-interactions.tsx",
+      "sourceHash": "f31e0ede84d6bf8b3f8752930856fdef43dad50c3611ad5a463152cf7b05eee2",
+      "exports": [
+        "MobileMenu"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/button.tsx",
+        "professor/components/ui/sheet.tsx"
+      ],
+      "packages": [
+        "react",
+        "lucide-react"
+      ],
+      "hash": "a405b04b237fef717f991e30ea2be9e0b811f64caf8d35746d7854123a7e443e",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/Reveal.tsx": {
+      "sourceFile": "components/site-interactions.tsx",
+      "sourceHash": "f31e0ede84d6bf8b3f8752930856fdef43dad50c3611ad5a463152cf7b05eee2",
+      "exports": [
+        "Reveal"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react",
+        "motion"
+      ],
+      "hash": "f17ce09fa60e800547ee53aebddac894a6ac0ed2a86ff4a708870ce98701dccd",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/SignatureText.tsx": {
+      "sourceFile": "components/site-interactions.tsx",
+      "sourceHash": "f31e0ede84d6bf8b3f8752930856fdef43dad50c3611ad5a463152cf7b05eee2",
+      "exports": [
+        "SignatureText"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/BlurText.tsx"
+      ],
+      "packages": [
+        "motion"
+      ],
+      "hash": "c73ee850247aea686a9224e95dbfe084146045b710236748578ffed0ec9e5e64",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/HeroAtmosphere.tsx": {
+      "sourceFile": "components/visual-experience.tsx",
+      "sourceHash": "5d17654a99efa38df6581613d7b9a922d4e675f188d5814aaaa0ed0b9dbd4464",
+      "exports": [
+        "HeroAtmosphere"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "ee7d170d19d3919b08e5b8b46be1e13124479f3e47a4c26ffe712e5e5d44bfe8",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/HeroTitle.tsx": {
+      "sourceFile": "components/visual-experience.tsx",
+      "sourceHash": "5d17654a99efa38df6581613d7b9a922d4e675f188d5814aaaa0ed0b9dbd4464",
+      "exports": [
+        "HeroTitle"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/BlurText.tsx"
+      ],
+      "packages": [],
+      "hash": "47de399864aee7a933f319cb7051a5910f535e04e6f592fb94ef918551cd724d",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/GoldGlow.tsx": {
+      "sourceFile": "components/visual-experience.tsx",
+      "sourceHash": "5d17654a99efa38df6581613d7b9a922d4e675f188d5814aaaa0ed0b9dbd4464",
+      "exports": [
+        "GoldGlow"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ui/glowing-effect.tsx"
+      ],
+      "packages": [
+        "motion"
+      ],
+      "hash": "63a11108a2da94f5791dbfbe393b65ff1eeb4226bde8ff3d55f1202c7bcf508c",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/LeadershipStatement.tsx": {
+      "sourceFile": "components/visual-experience.tsx",
+      "sourceHash": "5d17654a99efa38df6581613d7b9a922d4e675f188d5814aaaa0ed0b9dbd4464",
+      "exports": [
+        "LeadershipStatement"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/ScrollReveal.tsx"
+      ],
+      "packages": [],
+      "hash": "415c5fcc2bcf12bc4ca45cd389c8123a6661aa70ddba600d2afd3ce860980311",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/ExecutivePortrait.tsx": {
+      "sourceFile": "components/visual-experience.tsx",
+      "sourceHash": "5d17654a99efa38df6581613d7b9a922d4e675f188d5814aaaa0ed0b9dbd4464",
+      "exports": [
+        "ExecutivePortrait"
+      ],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [
+        "react"
+      ],
+      "hash": "444080caf61c3aa540d339b52965e22a0a490ad69babf7c9261d7f2e6c00f625",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/LeadershipGap.tsx": {
+      "sourceFile": "components/landing-sections.tsx",
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "LeadershipGap"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/parts/Reveal.tsx",
+        "professor/components/parts/LeadershipStatement.tsx"
+      ],
+      "packages": [],
+      "hash": "0a5eba1f697e399d1ce8cddbf47ed4f1d02459f8d505ef6a7b9a622e871afb22",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/Partnership.tsx": {
+      "sourceFile": "components/landing-sections.tsx",
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "Partnership"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/audience-guide.tsx",
+        "professor/components/partnership-story.tsx"
+      ],
+      "packages": [],
+      "hash": "38873b70e96cf89afcecbb0937e04c48fcb13c862eb5d4d12521bcd82eeaaec4",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/Competencies.tsx": {
+      "sourceFile": "components/landing-sections.tsx",
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "Competencies"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/parts/Reveal.tsx",
+        "professor/components/parts/GoldGlow.tsx"
+      ],
+      "packages": [],
+      "hash": "2d79e368c074c1540eee8c69d221bd4b82c42e8a3f2caaa9023363f3d0932c4e",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/Authority.tsx": {
+      "sourceFile": "components/landing-sections.tsx",
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "Authority"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/brand.tsx",
+        "professor/components/parts/Reveal.tsx",
+        "professor/components/parts/ExecutivePortrait.tsx",
+        "professor/components/partner-client-logos.tsx"
+      ],
+      "packages": [],
+      "hash": "30472cf200f76a4805bb5026fa5ed290fd52e5ca07fe0060770e17666e3e9e90",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/Planning.tsx": {
+      "sourceFile": "components/landing-sections.tsx",
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "Planning"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/planning-faq.tsx"
+      ],
+      "packages": [],
+      "hash": "ac47bad2ee974d1d10dc0543ced386851c834e416df850ab89f77aff61450330",
+      "snapshot": "commit"
+    },
+    "professor/components/parts/Contact.tsx": {
+      "sourceFile": "components/landing-sections.tsx",
+      "sourceHash": "f38c59873f9840aeea5fd4ea2feddffb91f8273f8e19c7395d9b81dce89e647a",
+      "exports": [
+        "Contact"
+      ],
+      "usedOnRoute": true,
+      "imports": [
+        "professor/components/parts/Reveal.tsx",
+        "professor/components/contact-form.tsx",
+        "professor/lib/content.ts"
+      ],
+      "packages": [
+        "lucide-react"
+      ],
+      "hash": "d9fbacec17719fd8d37ac9f6c864fcee99007832016413911b8cad91072ba8cf",
+      "snapshot": "commit"
+    },
+    "professor/static/3cs/header.html": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "dc6eb9d04ce3e1a1800f9ead5c68aacc8cec8aa7d11bd29cfa58c883aa498000",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    },
+    "professor/static/3cs/start.html": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "df1ba93d53f8c16108afaa1c8005a85429f99fcc00d4b410262a8cbd06fce1e1",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    },
+    "professor/static/3cs/result.html": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "1f19b71259874342d9139bfdc453d58c4f7d6a051e24344c7f7b36a1c2290189",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    },
+    "professor/static/3cs/program.html": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "9072002d8a4c04d85acfcd5a55b59bea3f93b14b484f78a937903155de4dd7ef",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    },
+    "professor/static/3cs/footer.html": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "f8c93f43166584ad144dda9a0cb89419e46a716310f917fb396e53b0ceda9843",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    },
+    "professor/static/3cs/style.css": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "d3aa29014781dbe7298ac4b71cfab17845230dbde9c06d0eeea3f3d0474cace7",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    },
+    "professor/static/3cs/flow.js": {
+      "sourceHash": "f2b8a293162cf26413aa4a52d8f82b84037d07bcf8d718da663e3e46d21a5121",
+      "hash": "6a92c52776fd16ab45b488754a844ac734f29ab958cc22bfa401147b88e7eb77",
+      "exports": [],
+      "usedOnRoute": true,
+      "imports": [],
+      "packages": [],
+      "sourceFile": "public/3Cs.html",
+      "snapshot": "commit",
+      "fragmentOf": "professor/static/3Cs.html"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+/* Footer reused from webinar/components.css, scoped to this component. */
+.michigan-footer { color: #f1f1f1; background: var(--night); padding: 104px 0 46px; }
+.michigan-footer .container { width: min(1280px,calc(100% - 112px)); margin-inline: auto; }
+.michigan-footer-columns { display: grid; grid-template-columns: 1.2fr 1fr 1.2fr 1.3fr; gap: 40px; font-size: 16px; line-height: 1.55; }
+.michigan-footer-columns > * { min-width: 0; }
+.michigan-footer h2 { margin: 0 0 24px; font: inherit; color: #b6c2d7; }
+.michigan-footer-company > a { display: inline-block; margin-bottom: 36px; }
+.michigan-footer-company .michigan-official-brand { display: block; width: 145px; height: auto; }
+.michigan-footer-company p { margin: 0 0 22px; }
+.michigan-footer ul { list-style: none; padding: 0; margin: 0; }
+.michigan-footer li + li { margin-top: 10px; }
+.michigan-footer-social-columns { display: grid; grid-template-columns: minmax(0,1fr); gap: 24px; }
+.michigan-footer-social-columns h3 { margin: 0 0 18px; color: var(--gold); font-size: 16px; line-height: 1.55; font-weight: 600; }
+.michigan-footer-socials a { display: inline-flex; align-items: center; gap: 9px; }
+.michigan-footer-socials img { flex: 0 0 24px; width: 24px; height: 24px; }
+.michigan-footer-contact > a { display: block; width: fit-content; }
+.michigan-footer-contact > a + a { margin-top: 16px; }
+.michigan-footer a { text-decoration-color: transparent; text-underline-offset: 5px; transition: color 180ms ease, text-decoration-color 180ms ease; }
+.michigan-footer a:hover { color: #d7b66f; text-decoration: underline; }
+.michigan-footer a:focus-visible { outline: 2px solid #d7b66f; outline-offset: 5px; border-radius: 2px; }
+.michigan-footer-watermark { display: block; width: 100%; height: auto; margin-top: 54px; pointer-events: none; user-select: none; }
+@media (min-width: 1600px) { .michigan-footer .container { width: min(1480px,calc(100% - 160px)); } }
+@media (max-width: 1100px) { .michigan-footer-columns { grid-template-columns: 1fr 1.4fr; gap: 44px 60px; } }
+@media (max-width: 800px) { .michigan-footer .container { width: calc(100% - 64px); } }
+@media (max-width: 640px) { .michigan-footer .container { width: calc(100% - 40px); } }
+@media (max-width: 600px) {
+  .michigan-footer { padding: 64px 0 30px; }
+  .michigan-footer-columns { grid-template-columns: 1fr; gap: 32px; }
+  .michigan-footer h2 { margin-bottom: 18px; }
+  .michigan-footer-company > a { margin-bottom: 26px; }
+  .michigan-footer-watermark { margin-top: 44px; }
+  .michigan-footer a { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) { .michigan-footer .container { width: calc(100% - 32px); } }
+
+#rodape{scroll-margin-top:110px}
+.michigan-footer a{color:inherit}
+.michigan-footer a:hover{color:#d7b66f}
+.michigan-footer h2,.michigan-footer h3{letter-spacing:-.025em;text-wrap:balance}

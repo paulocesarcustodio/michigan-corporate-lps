@@ -1,0 +1,38 @@
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  src: url('/assets/fonts/barlow-semicondensed-700.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  src: url('/assets/fonts/barlow-semicondensed-800.woff2') format('woff2');
+  font-weight: 800; font-style: normal; font-display: swap;
+}
+.hero-kv { --font-kv: 'Barlow Semi Condensed', Arial, sans-serif; }
+.hero-kv .kv-title { font-family: 'Inter', Arial, sans-serif; font-weight: 800; font-size: clamp(58px,7.7vh,72px); line-height: 1.04; letter-spacing: -.045em; }
+.hero-kv .kv-sub { font-weight: 700; font-size: clamp(24px,3.2vh,29px); }
+.hero-kv .kv-tag { font-weight: 700; }
+@media (min-width: 1001px) and (max-height: 720px) {
+  .hero-kv .kv-title { font-size: 60px; }
+  .hero-kv .kv-sub { font-size: 24px; }
+}
+@media (max-width: 1000px) {
+  .hero-kv .kv-title { font-size: 64px; }
+  .hero-kv .kv-sub { font-size: 27px; }
+}
+@media (min-width: 641px) and (max-width: 767px) {
+  .hero-kv .kv-title { font-size: 52px; }
+}
+@media (max-width: 640px) {
+  .hero-kv .kv-title { font-size: 39px; line-height: 1.02; letter-spacing: -.035em; }
+  .hero-kv .kv-sub { font-size: 20px; }
+}
+@media (max-width: 360px) {
+  .hero-kv .kv-title { font-size: 33px; }
+  .hero-kv .kv-sub { font-size: 18px; }
+}
+
+/* Exact two-layer Highlight mask from el-professor's final globals.css.
+ * Font weight inherits the new bold subtitle; reference colors stay scoped here. */
+@media (prefers-reduced-motion: reduce) {
+}
